@@ -11,7 +11,10 @@
    "en": "Confused by mixed advice? It's okay to ask for clarity.",
    "hi": "उलझन में हो तो साफ़ जवाब माँगना बिल्कुल ठीक है।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt",
+   "duty"
+  ],
   "commentary": "Arjuna asks the question many of us have: should I renounce action or engage in it? Krishna has praised both paths, which seems contradictory. This honest confusion is relatable—we often receive mixed messages about whether to withdraw or participate actively."
  },
  {
@@ -26,7 +29,10 @@
    "en": "Don't run from your life; growing through it is the better path.",
    "hi": "ज़िंदगी से भागो मत, उसे निभाते हुए बढ़ना ही बेहतर राह है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus"
+  ],
   "commentary": "Both renunciation and engaged action lead to the highest good, but engaged action (karma yoga) is easier and more practical for most people. You don't have to abandon your responsibilities to grow spiritually—in fact, fulfilling them mindfully may be the better path."
  },
  {
@@ -41,7 +47,9 @@
    "en": "Letting go isn't leaving; it's releasing what you hate and crave.",
    "hi": "छोड़ना दुनिया से भागना नहीं, नफ़रत और लालसा से मुक्त होना है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment"
+  ],
   "commentary": "A true renunciate is known not by external withdrawal but by freedom from hatred and craving. Without these mental afflictions, one easily transcends bondage. Real renunciation is internal: you can live in the world while being free from what typically entangles people."
  },
  {
@@ -56,7 +64,11 @@
    "en": "Stop debating which path is right; walk one fully and arrive.",
    "hi": "कौन-सा रास्ता सही है, इस बहस में मत उलझो; एक को पूरे मन से अपनाओ, मंज़िल मिल जाएगी।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "duty",
+   "detachment"
+  ],
   "commentary": "Only the immature see knowledge and action as separate paths; the wise know they lead to the same goal. Being established in either one properly brings the fruit of both. Stop debating theory—commit to one approach wholeheartedly and the truth will reveal itself."
  },
  {
@@ -71,7 +83,11 @@
    "en": "Thinking deeply or acting wholeheartedly, both paths lead to the same place.",
    "hi": "गहरी समझ हो या सच्चे मन से किया कर्म, दोनों राहें एक ही मंज़िल तक जाती हैं।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus",
+   "wisdom"
+  ],
   "commentary": "What knowledge-seekers attain is also reached by those who practice engaged action—they're ultimately the same destination. The person who sees this unity sees truly. The paths may look different, but the summit is one. Choose your route based on your nature, not on abstract superiority."
  },
  {
@@ -86,7 +102,11 @@
    "en": "Letting go comes naturally once you've built it through steady practice.",
    "hi": "सच्चा त्याग अभ्यास से आता है, सीढ़ियाँ छोड़कर नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "wisdom",
+   "courage"
+  ],
   "commentary": "True renunciation is hard to achieve without the foundation of yoga practice. The disciplined practitioner quickly reaches the ultimate truth. This practical insight resolves the debate: don't try to skip steps. Build your capacity through practice, and genuine detachment will naturally develop."
  },
  {
@@ -101,7 +121,11 @@
    "en": "See yourself in everyone, and you can act fully without being stained.",
    "hi": "जब तुम सबमें खुद को देखते हो, तो कर्म करते हुए भी तुम पर कोई दाग नहीं लगता।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "self-mastery",
+   "wisdom"
+  ],
   "commentary": "When you realize that the same consciousness exists in all beings, your actions no longer create personal karma. This isn't about doing less—it's about doing with expanded awareness. Even while fully engaged in the world, you remain untouched because your sense of separation has dissolved."
  },
  {
@@ -116,7 +140,10 @@
    "en": "Your senses keep moving; the real you quietly watches, free.",
    "hi": "इंद्रियाँ अपना काम करती हैं, असली तुम बस शांत साक्षी हो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "self-mastery"
+  ],
   "commentary": "The enlightened person sees, hears, touches, smells, eats, walks, sleeps, and breathes—yet knows 'I do nothing.' This isn't denial but deep understanding: the body functions, nature operates, but the true Self is the uninvolved witness. This perspective brings profound freedom."
  },
  {
@@ -131,7 +158,10 @@
    "en": "Let your senses do their work; you can simply watch, unburdened.",
    "hi": "इंद्रियाँ अपना काम करती हैं, तुम बस शांत होकर देखो।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "duty"
+  ],
   "commentary": "Speaking, releasing, grasping, opening and closing the eyes—the wise person understands these as simply senses interacting with their objects. You are not the doer; you are awareness witnessing this natural dance. Recognizing this takes the burden off every small action."
  },
  {
@@ -146,7 +176,11 @@
    "en": "Offer your work, release the clinging, and stay untouched like a lotus leaf.",
    "hi": "कर्म अर्पित करो, आसक्ति छोड़ो, कमल के पत्ते-सा अछूते रहो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "devotion",
+   "duty"
+  ],
   "commentary": "Like a lotus leaf that water cannot wet, one who offers all actions to the Divine and releases attachment remains unstained by sin. This beautiful image shows that you can live fully in the world without the world's negativity sticking to you—through dedication and detachment."
  },
  {
@@ -161,7 +195,11 @@
    "en": "Work without clinging, and every task quietly makes you clearer inside.",
    "hi": "बिना मोह के काम करो, तो हर काम तुम्हें भीतर से निर्मल करता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment",
+   "self-mastery"
+  ],
   "commentary": "Yogis use their body, mind, intellect, and senses for action, but having abandoned attachment, their purpose is self-purification. Every task becomes a means of inner cleansing when done without selfish motive. This transforms ordinary work into spiritual practice."
  },
  {
@@ -176,7 +214,10 @@
    "en": "Let go of the outcome, and peace stays; cling, and you're bound.",
    "hi": "नतीजे की पकड़ छोड़ो, तो शांति टिकती है; जकड़ो, तो बंध जाते हो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "peace"
+  ],
   "commentary": "The balanced person who releases attachment to results attains lasting peace, while the unbalanced one, driven by desire and clinging to outcomes, becomes bound. This contrast is clear: peace comes from how you relate to results, not from the results themselves."
  },
  {
@@ -191,7 +232,11 @@
    "en": "Let the body do its work; rest inside, free from playing the doer.",
    "hi": "शरीर को अपना काम करने दो, तुम भीतर शांत होकर सुख से रहो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "self-mastery",
+   "detachment"
+  ],
   "commentary": "The self-controlled person mentally renounces all actions and rests happily in the body—the 'nine-gated city'—neither acting nor causing action from ego. This is internal renunciation: your body continues functioning, but you've stepped back from the illusion of being the doer."
  },
  {
@@ -206,7 +251,10 @@
    "en": "Life isn't punishing or favoring you; nature simply runs its course.",
    "hi": "ज़िंदगी तुम्हें सज़ा या इनाम नहीं दे रही, प्रकृति बस अपना काम करती है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "The Divine doesn't create doership, actions, or their fruits—nature does all this automatically. Blaming or crediting God for outcomes misunderstands how reality works. This frees you from resentment: the universe operates by its own laws, not by divine favoritism or punishment."
  },
  {
@@ -221,7 +269,10 @@
    "en": "Your confusion isn't punishment; it's just a fog that clarity can lift.",
    "hi": "तुम्हारी उलझन कोई सज़ा नहीं, बस एक धुंध है जो समझ से छँट जाती है।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt",
+   "wisdom"
+  ],
   "commentary": "The Divine doesn't take on anyone's sins or merits—we're confused because ignorance covers our understanding. This is profound: you're not being judged by a cosmic scorekeeper. The consequences of actions follow natural law, and confusion lifts when knowledge dawns."
  },
  {
@@ -236,7 +287,10 @@
    "en": "When confusion clears, the light you already carry shines through.",
    "hi": "जब भ्रम हटता है, तुम्हारे भीतर का उजाला खुद चमक उठता है।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt",
+   "wisdom"
+  ],
   "commentary": "When self-knowledge destroys ignorance, wisdom illuminates the Supreme like the sun reveals everything. This isn't gaining something new but removing what obscures what was always there. Your true nature is already luminous; ignorance is just a temporary cloud."
  },
  {
@@ -251,7 +305,10 @@
    "en": "When your whole heart points one way, real change stays.",
    "hi": "जब तुम्हारा मन, विचार और लक्ष्य एक ही ओर हों, बदलाव स्थायी हो जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "wisdom"
+  ],
   "commentary": "Those whose intellect, mind, faith, and ultimate goal are all established in the Divine—purified by knowledge—reach the state of no return. Complete alignment matters: when everything in you points the same direction, transformation becomes irreversible."
  },
  {
@@ -266,7 +323,9 @@
    "en": "Look deeper, and you'll see the same light in everyone.",
    "hi": "गहराई से देखो, तो हर किसी में वही एक रोशनी दिखेगी।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The wise see the same essence in a learned scholar, a cow, an elephant, a dog, and an outcast. This radical equality isn't about ignoring differences but recognizing the one consciousness animating all forms. Such vision dissolves prejudice at its root."
  },
  {
@@ -281,7 +340,10 @@
    "en": "A mind at peace with everyone has already found freedom, here and now.",
    "hi": "जो मन सबको समान देखता है, वह यहीं, अभी मुक्त है।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "wisdom"
+  ],
   "commentary": "Those whose minds rest in equality have conquered creation itself. Since Brahman—the ultimate reality —is flawless and equal, those established in equanimity are actually established in Brahman. Inner balance isn't just psychological health; it's spiritual attainment."
  },
  {
@@ -296,7 +358,11 @@
    "en": "Let your peace stay steady, whether life brings what you want or not.",
    "hi": "जो चाहा वो मिले या न मिले, तुम्हारा मन शांत और स्थिर रहे।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "wisdom",
+   "peace"
+  ],
   "commentary": "The knower of Brahman, with steady intellect and free from delusion, neither rejoices at pleasant things nor grieves at unpleasant ones. This isn't emotional numbness but profound stability—your peace no longer depends on circumstances going your way."
  },
  {
@@ -311,7 +377,11 @@
    "en": "Joy that comes from within you never runs out.",
    "hi": "जो सुख तुम्हारे भीतर से आता है, वह कभी खत्म नहीं होता।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "focus",
+   "wisdom"
+  ],
   "commentary": "When you're not attached to external contacts, you find happiness within yourself. United with Brahman through meditation, you experience inexhaustible joy. External pleasures are limited and temporary; internal happiness, once accessed, never runs out."
  },
  {
@@ -326,7 +396,10 @@
    "en": "Pleasures that begin and end can't hold you; don't build on them.",
    "hi": "जो सुख आकर चला जाता है, उस पर अपना सहारा मत टिकाओ।"
   },
-  "themes": [],
+  "themes": [
+   "resilience",
+   "wisdom"
+  ],
   "commentary": "Pleasures born from sense contact are actually sources of suffering because they have a beginning and an end. The wise don't get caught up in them—not because joy is bad, but because chasing temporary pleasures creates dependency and inevitable disappointment."
  },
  {
@@ -341,7 +414,10 @@
    "en": "Riding out the surge of craving or anger is where real happiness begins.",
    "hi": "चाह या गुस्से की लहर को थाम लेना ही, तुम्हारी असली खुशी की शुरुआत है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "self-mastery"
+  ],
   "commentary": "The person who can withstand the urges born of desire and anger before leaving the body is truly a yogi and truly happy. This is a practical test: can you manage these powerful impulses while still alive? That capacity defines real mastery and genuine contentment."
  },
  {
@@ -356,7 +432,9 @@
    "en": "When your joy and light come from within, you become truly free.",
    "hi": "जब तुम्हारा सुख और रोशनी भीतर से आती है, तुम सच में मुक्त हो जाते हो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The one whose happiness, delight, and light are all within—that yogi becomes Brahman and attains complete liberation. Everything you're seeking externally actually exists inside you. Turning inward isn't escapism; it's discovering the unlimited source."
  },
  {
@@ -371,7 +449,10 @@
    "en": "Inner peace grows when you clear your mind and care for everyone.",
    "hi": "मन साफ़ करो, सबका भला चाहो — यहीं से सच्ची शांति मिलती है।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "self-mastery"
+  ],
   "commentary": "Sages attain liberation who have destroyed sins, cut through doubts, mastered themselves, and delight in the welfare of all beings. Notice this combination: inner purification and outer compassion go together. True realization naturally expresses as care for others."
  },
  {
@@ -386,7 +467,11 @@
    "en": "Let go of craving and anger, and peace is all around you.",
    "hi": "चाह और गुस्से को छोड़ दो, सुकून तुम्हारे चारों ओर है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "detachment",
+   "peace"
+  ],
   "commentary": "For those free from desire and anger, with controlled minds and self-knowledge, liberation exists all around them. It's not somewhere else to reach—it's present here and now for those who have done the inner work. Freedom surrounds you when you're ready to see it."
  },
  {
@@ -401,7 +486,9 @@
    "en": "Shut out the noise, steady your gaze, and let your breath even out.",
    "hi": "बाहर का शोर छोड़ो, नज़र को टिकाओ, और साँसों को सम होने दो।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "This verse begins meditation instructions: shutting out external contacts, fixing the gaze between the eyebrows, and balancing the breath flowing through the nostrils. These are practical techniques that prepare the body and mind for deeper inner work."
  },
  {
@@ -416,7 +503,11 @@
    "en": "Master your mind, release craving, fear and anger — and you're free.",
    "hi": "मन को साध लो, चाह, डर और गुस्सा छोड़ दो — तुम सचमुच मुक्त हो।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "detachment",
+   "courage"
+  ],
   "commentary": "With senses, mind, and intellect controlled, focused on liberation, free from desire, fear, and anger— such a sage is always liberated. This describes the culmination: complete mastery over the entire inner apparatus results in permanent freedom, not just temporary peace."
  },
  {
@@ -431,7 +522,11 @@
    "en": "Peace comes when you know the Lord of everything is your friend. ध्यानयोग",
    "hi": "जब तुम जान लेते हो कि सबका स्वामी तुम्हारा मित्र है, तब शांति मिलती है। अध्याय 5 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। ध्यानयोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "self-mastery",
+   "duty"
+  ],
   "commentary": "Knowing the Divine as the receiver of all sacrifices, the Lord of all worlds, and the friend of all beings brings peace. This three-fold understanding covers the cosmic, universal, and personal dimensions— God receives your offerings, governs reality, and cares about you personally. CHAPTER 6 Here the Gita turns inward to the practice of meditation. Krishna gives practical guidance — a steady seat, moderation in food, sleep and effort, a still and one-pointed mind — and describes the disciplined person who has made the self a friend rather than an enemy. The goal is a mind as steady as a lamp in a windless place. When Arjuna protests that the mind is as hard to hold as the wind, Krishna agrees, but insists it can be trained through practice (abhyasa) and non-attachment (vairagya). And he offers reassurance: no sincere effort is ever lost — a seeker who falls short in this life takes up the path again in the next."
  }
 ]

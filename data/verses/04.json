@@ -11,7 +11,9 @@
    "en": "This wisdom is ancient; countless seekers walked this path before you.",
    "hi": "यह ज्ञान सदियों पुराना है, तुमसे पहले भी अनगिनत लोग इसी राह चले हैं।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Krishna reveals that this wisdom isn't new—it has been passed down through ages from the divine to great teachers. This reminds us that spiritual knowledge has always existed to guide humanity. You're not alone in seeking clarity; countless seekers before you walked this same path."
  },
  {
@@ -26,7 +28,9 @@
    "en": "Wisdom fades when no one lives it, but it can always be found again.",
    "hi": "जिस ज्ञान को कोई जीता नहीं, वह खो जाता है, पर उसे फिर पाया जा सकता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Ancient wisdom can get lost when generations stop practicing and transmitting it sincerely. This happens in families, cultures, and traditions—valuable lessons fade if not actively preserved. Krishna is about to revive this lost knowledge, showing that truth can always be rediscovered."
  },
  {
@@ -41,7 +45,11 @@
    "en": "The deepest wisdom is shared where there is trust and friendship.",
    "hi": "सबसे गहरी सीख वहीं मिलती है, जहाँ भरोसा और दोस्ती हो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "self-mastery",
+   "wisdom"
+  ],
   "commentary": "Krishna shares this profound teaching with Arjuna because of their genuine relationship—devotion and friendship. Real wisdom flows best through trust and connection, not just formal instruction. The deepest lessons in your life likely came from those who truly cared about you."
  },
  {
@@ -56,7 +64,10 @@
    "en": "It's okay to question even those you trust deeply.",
    "hi": "जिन पर तुम्हें पूरा भरोसा है, उनसे भी सवाल पूछना ठीक है।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt",
+   "devotion"
+  ],
   "commentary": "Arjuna asks a logical question: how could Krishna, standing before him now, have taught the sun god ages ago? This shows it's healthy to question and seek clarity even from those we trust. Genuine spirituality welcomes sincere doubt—it leads to deeper understanding."
  },
  {
@@ -71,7 +82,9 @@
    "en": "You are more than what you remember; your story runs deeper.",
    "hi": "तुम उतने ही नहीं जितना तुम्हें याद है, तुम्हारी कहानी बहुत गहरी है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Krishna explains the difference between divine and ordinary memory: He remembers all past lives while Arjuna doesn't. This isn't about superiority—it points to a level of awareness beyond our usual forgetfulness. Our limited memory often keeps us repeating patterns; awareness helps break them."
  },
  {
@@ -86,7 +99,9 @@
    "en": "Even the eternal chooses to show up. Engage by choice, not compulsion.",
    "hi": "जो अजन्मा है, वह भी अपनी इच्छा से आता है। तुम भी मजबूरी से नहीं, अपने चुनाव से कदम उठाओ।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Though eternal and unchanging, the Divine chooses to appear in the world through its own power. This teaches that true strength includes choosing when and how to engage. You too can learn to act from a place of centered choice rather than compulsion or reaction."
  },
  {
@@ -120,7 +135,10 @@
    "en": "Goodness is never abandoned; help keeps arriving, age after age.",
    "hi": "अच्छाई कभी अकेली नहीं छूटती, हर दौर में सहारा आता है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "The Divine appears to protect the good, remove harmful forces, and restore balance. This isn't just cosmic—it applies to your life too. Sometimes help arrives in unexpected forms; sometimes you become that protective force for others who need support."
  },
  {
@@ -135,7 +153,10 @@
    "en": "Truly understanding the divine sets you free and brings you home.",
    "hi": "जब तुम ईश्वर को सच में समझ लेते हो, तो मुक्त होकर उसी तक पहुँचते हो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "devotion"
+  ],
   "commentary": "Understanding that divine actions are beyond ordinary cause and effect can free you from the cycle of birth and death. More practically, when you see events not as random but as part of a larger meaning, it changes how you face life's challenges—with less fear and more trust."
  },
  {
@@ -150,7 +171,11 @@
    "en": "Many before you let go of fear and anger, and found peace.",
    "hi": "तुमसे पहले भी कई लोग डर और गुस्सा छोड़कर शांति तक पहुँचे हैं।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "courage",
+   "peace"
+  ],
   "commentary": "Freedom from attachment, fear, and anger—combined with sincere devotion—purifies the mind and leads to spiritual realization. Notice these aren't impossible standards but directions to move toward. Each small step away from reactive emotions brings more peace and clarity."
  },
  {
@@ -165,7 +190,9 @@
    "en": "However you sincerely reach for the divine, you will be met there.",
    "hi": "तुम जिस भी राह से सच्चे मन से आओ, तुम्हें वहीं अपनाया जाएगा।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "However you approach the Divine—through devotion, service, knowledge, or meditation—you are met accordingly. There's no single 'right' path; what matters is sincerity. This is liberating: your unique way of connecting is valid and will be honored."
  },
  {
@@ -180,7 +207,10 @@
    "en": "Wanting quick results is human; effort does bring them here.",
    "hi": "जल्दी नतीजे चाहना स्वाभाविक है, और कर्म से वे मिलते भी हैं।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "People often worship various deities seeking quick results in worldly matters—and results do come through action. This isn't criticized; it's simply described. The verse acknowledges that most people are motivated by immediate needs, which is natural even if higher aspirations exist."
  },
  {
@@ -195,7 +225,9 @@
    "en": "Your nature and your work shape your path, not your birth.",
    "hi": "तुम्हारा रास्ता तुम्हारे स्वभाव और कर्म से बनता है, जन्म से नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "The four-fold social order was created based on people's natural qualities and work, not by birth alone. More importantly, Krishna says even as the creator, He remains unattached to the outcome. This teaches that you can organize and act without being bound by results."
  },
  {
@@ -210,7 +242,10 @@
    "en": "It's the clinging to results, not the work, that weighs you down.",
    "hi": "तुम्हें काम नहीं, नतीजों से चिपकना बाँधता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "Actions don't stain Krishna because He has no personal craving for their fruits. This principle applies to you too: when you work without desperate attachment to outcomes, the work itself doesn't create stress or bondage. It's the clinging, not the doing, that binds."
  },
  {
@@ -225,7 +260,10 @@
    "en": "The wise before you didn't run from life—they acted. So can you.",
    "hi": "तुमसे पहले के समझदार लोग जीवन से भागे नहीं, कर्म करते रहे। तुम भी कर सकते हो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Ancient seekers who understood this secret of non-attached action still performed their duties—they didn't retreat from life. You're encouraged to follow their example: engage fully with your responsibilities while holding outcomes lightly. Action with wisdom is the proven path."
  },
  {
@@ -240,7 +278,11 @@
    "en": "Even the wise get confused about what to do; clarity frees you.",
    "hi": "क्या करें, क्या न करें—इसमें ज्ञानी भी उलझते हैं; समझ ही तुम्हें मुक्त करेगी।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom",
+   "overcoming-doubt"
+  ],
   "commentary": "Even wise people get confused about what constitutes right action, wrong action, and non-action. Krishna promises to clarify this, knowing that understanding liberates us from suffering. If you've ever felt paralyzed not knowing what to do, you're in good company—clarity is coming."
  },
  {
@@ -255,7 +297,10 @@
    "en": "Doing right isn't always obvious; take time to understand your actions.",
    "hi": "सही कर्म हमेशा साफ़ नहीं दिखता, अपने कर्मों को समझने का समय लो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "You must understand action, forbidden action, and inaction—the path of karma is subtle. Sometimes what looks like doing nothing is actually significant action, and busy activity can be spiritually empty. Learning to discern this is key to navigating life wisely."
  },
  {
@@ -270,7 +315,11 @@
    "en": "Stay calm inside while you work, and aware while you rest.",
    "hi": "काम करते हुए भीतर शांत रहो, और रुककर भी सजग रहो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "peace",
+   "wisdom"
+  ],
   "commentary": "The truly wise see stillness within activity and activity within stillness. This isn't wordplay—it means staying centered while engaged, and being dynamically aware while resting. Such a person accomplishes everything because they're never internally disturbed by what they do."
  },
  {
@@ -285,7 +334,11 @@
    "en": "Act from clarity, not craving, and your work sets you free.",
    "hi": "चाहत से नहीं, समझ से काम करो, तब काम तुम्हें बाँधता नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment",
+   "wisdom"
+  ],
   "commentary": "A true sage undertakes action without desire-driven planning or selfish goals. When knowledge burns away the compulsive quality of karma, actions become pure and free. This doesn't mean being passive— it means acting from clarity rather than craving."
  },
  {
@@ -300,7 +353,11 @@
    "en": "Let go of the outcome, find contentment within, and act freely.",
    "hi": "नतीजे की पकड़ छोड़ दो, भीतर संतोष पाओ, फिर मन से काम करो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "peace",
+   "duty"
+  ],
   "commentary": "When you let go of attachment to results, find contentment within, and depend on nothing external for your peace, you act without accumulating karma. This state of inner freedom allows you to be fully engaged with life while remaining fundamentally untouched by it."
  },
  {
@@ -315,7 +372,10 @@
    "en": "Do what's needed without grasping, and your actions won't weigh you down.",
    "hi": "बिना पकड़ और लालच के अपना काम करो, तो कोई काम तुम पर बोझ नहीं बनेगा।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "Living without desperate hopes, with a controlled mind, and free from possessiveness—such a person performs necessary physical actions without incurring negative consequences. The key is internal attitude: even mundane tasks done with detachment don't create bondage."
  },
  {
@@ -330,7 +390,11 @@
    "en": "Be content with what comes, free of envy, steady through success or failure.",
    "hi": "जो मिले उसमें संतोष रखो, ईर्ष्या छोड़ो, जीत-हार में एक जैसे रहो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "peace",
+   "resilience"
+  ],
   "commentary": "Being satisfied with whatever comes naturally, free from jealousy, and balanced in success and failure— such a person isn't bound even while acting. This teaches practical resilience: accept what arrives, release comparisons, and don't let outcomes define your inner state."
  },
  {
@@ -345,7 +409,11 @@
    "en": "Work as an offering, unattached, and your actions stop weighing you down.",
    "hi": "बिना आसक्ति, सेवा समझकर काम करो, तो कर्म तुम्हें बाँधते नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment",
+   "wisdom"
+  ],
   "commentary": "When attachment dissolves and wisdom stabilizes the mind, all actions performed as service lose their binding power. Working for something greater than yourself—call it God, truth, or the greater good— transforms ordinary effort into something liberating."
  },
  {
@@ -360,7 +428,10 @@
    "en": "See the sacred in every part of what you do.",
    "hi": "जो भी करो, उसके हर हिस्से में दिव्यता देखो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "duty"
+  ],
   "commentary": "When you see the Divine in every aspect of action—the act, the offering, the one who offers—everything becomes sacred. This isn't religious ritual but a way of perceiving: when you recognize the same essence everywhere, ordinary life becomes a continuous meditation."
  },
  {
@@ -375,7 +446,11 @@
    "en": "There are many sincere paths inward; honor yours, stay open to more.",
    "hi": "भीतर जाने के कई सच्चे रास्ते हैं; अपना रास्ता अपनाओ, आगे के लिए खुले रहो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom",
+   "devotion"
+  ],
   "commentary": "Different spiritual practitioners approach the Divine differently—some through worship of deities, others by offering the self into pure awareness. There's room for various temperaments and stages of growth. Honor where you are while remaining open to deeper understanding."
  },
  {
@@ -390,7 +465,11 @@
    "en": "Hold back or engage mindfully—both paths work when done with intention.",
    "hi": "चाहे इंद्रियों को थामो या सजगता से जियो, नीयत साफ़ हो तो दोनों राहें सही हैं।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "devotion",
+   "self-mastery"
+  ],
   "commentary": "Some offer their senses into the fire of self-control; others offer sense objects into the fire of the senses. Both approaches work—restraining the senses or consciously engaging them. The key is awareness and intentionality, not blind suppression or indulgence."
  },
  {
@@ -405,7 +484,11 @@
    "en": "Let understanding light your self-control, and every breath becomes an offering.",
    "hi": "समझ से जगा संयम तुम्हारी हर साँस को अर्पण बना देता है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "devotion",
+   "duty"
+  ],
   "commentary": "Advanced practitioners offer all sense activities and life-force functions into the fire of self-discipline, illuminated by knowledge. This represents complete integration: every breath, every action becomes part of spiritual practice. Life itself transforms into continuous offering."
  },
  {
@@ -420,7 +503,11 @@
    "en": "Some give, some study, some practice—your sincere path counts too.",
    "hi": "कोई देता है, कोई पढ़ता है, कोई साधना करता है—तुम्हारा सच्चा रास्ता भी मायने रखता है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "duty",
+   "devotion"
+  ],
   "commentary": "Different seekers practice different disciplines—some give charity, some practice austerity, some do yoga, some study scriptures, some pursue knowledge. All are valid forms of sacrifice when done with sincerity and dedication. Find the practice that resonates with your nature."
  },
  {
@@ -435,7 +522,11 @@
    "en": "Your breath, held with attention, can become an offering of calm.",
    "hi": "ध्यान से ली गई हर साँस को तुम अर्पण बना सकते हो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "devotion",
+   "duty"
+  ],
   "commentary": "Pranayama practitioners offer inhalation into exhalation and vice versa, controlling the breath with focused attention. Breath regulation is one of the most accessible and powerful tools for calming the mind—it's been practiced for millennia because it works."
  },
  {
@@ -450,7 +541,11 @@
    "en": "Many paths, one truth: steady discipline quietly clears what weighs you down.",
    "hi": "रास्ते कई हैं, पर सच्चा अनुशासन तुम्हें भीतर से निखार देता है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Others regulate their diet and offer the life-force into itself through disciplined living. All these practitioners understand sacrifice and have purified themselves through their chosen practice. The common thread is intentional discipline that burns away impurities."
  },
  {
@@ -465,7 +560,10 @@
    "en": "What you enjoy after giving tastes sweetest; a life without giving feels empty.",
    "hi": "जो देने के बाद मिलता है, वही सबसे मीठा है; बिना दिए जीवन खाली रहता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Those who enjoy the sacred remnants of sacrifice—the fruits of selfless action—attain eternal truth. But one who performs no sacrifice gains nothing, not even worldly success, let alone spiritual fulfillment. Some form of giving and offering is essential to a meaningful life."
  },
  {
@@ -480,7 +578,10 @@
    "en": "There are many paths; each begins with how you act. Know this, be free.",
    "hi": "राहें कई हैं, पर हर राह कर्म से ही जन्म लेती है। यह समझ लो, तुम मुक्त हो जाओगे।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Many types of sacrifice are described in the scriptures, all born from action. Knowing that all these paths stem from purposeful action, you can find liberation. Don't get lost in comparing methods— understand that sincere, conscious action is the universal key."
  },
  {
@@ -495,7 +596,10 @@
    "en": "Giving matters, but understanding why you give takes you further.",
    "hi": "देना अच्छा है, पर क्यों देते हो, यह समझना तुम्हें आगे ले जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "The sacrifice of knowledge is superior to material sacrifices because all action ultimately culminates in wisdom. Giving money or time is valuable, but understanding why you give and what it all means takes you further. Knowledge transforms everything else."
  },
  {
@@ -510,7 +614,11 @@
    "en": "Learn with humility, honest questions, and service; the wise will teach you.",
    "hi": "विनम्र रहो, सच्चे सवाल पूछो, सेवा करो, ज्ञानी तुम्हें राह दिखाएँगे।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "duty",
+   "overcoming-doubt"
+  ],
   "commentary": "Seek knowledge through humility, sincere questioning, and service to those who have realized truth. This practical advice still applies: approach learning with respect, ask genuine questions, and offer something in return. Wisdom flows to receptive, earnest seekers."
  },
  {
@@ -525,7 +633,9 @@
    "en": "Once you truly see, you'll find everyone connected to you—and to the Divine.",
    "hi": "जब तुम सच में देख लोगे, हर प्राणी तुम्हें अपने और ईश्वर में ही दिखेगा।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Once you gain true knowledge, confusion will never return—you'll see all beings as part of yourself and the Divine. This isn't abstract philosophy but a shift in perception that changes everything. Separation dissolves; connection becomes the lived reality."
  },
  {
@@ -540,7 +650,9 @@
    "en": "No past is too heavy; true understanding can carry you across.",
    "hi": "कोई भी अतीत इतना भारी नहीं, सच्ची समझ तुम्हें पार ले जाएगी।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Even if you consider yourself the worst sinner, knowledge can carry you across all wrongdoing like a raft across water. This is deeply reassuring: no matter your past, understanding and transformation remain possible. The door to growth is never permanently closed."
  },
  {
@@ -555,7 +667,10 @@
    "en": "True understanding burns away the weight of your past, like fire.",
    "hi": "सच्ची समझ आग की तरह तुम्हारे अतीत का बोझ जला देती है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Just as fire reduces fuel to ash, the fire of knowledge burns all accumulated karma to nothing. This powerful image suggests that wisdom doesn't just manage your past actions—it completely transforms their binding power. Understanding liberates at the root."
  },
  {
@@ -570,7 +685,11 @@
    "en": "Keep practicing sincerely; real understanding will rise within you in time.",
    "hi": "सच्चे मन से लगे रहो, सही समझ समय आने पर तुम्हारे भीतर खुद जागेगी।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "focus",
+   "self-mastery"
+  ],
   "commentary": "Nothing in this world purifies like knowledge. Those who perfect themselves through practice find this wisdom naturally arising within. Patience matters: spiritual understanding ripens in its own time when the ground has been prepared through sincere effort."
  },
  {
@@ -585,7 +704,11 @@
    "en": "Trust, commit, stay steady — and real understanding brings deep peace soon.",
    "hi": "भरोसा रखो, लगे रहो, मन को साधो — समझ आएगी और जल्द गहरी शांति मिलेगी।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "peace",
+   "self-mastery"
+  ],
   "commentary": "Faith, dedication, and mastery over the senses lead to knowledge, which quickly brings supreme peace. These three qualities work together: trust opens the door, commitment keeps you walking, and self-control keeps you on the path. Peace follows naturally."
  },
  {
@@ -600,7 +723,11 @@
    "en": "Endless doubt steals your peace; trust enough to take a step.",
    "hi": "हर बात पर शक तुम्हारा सुकून छीन लेता है, थोड़ा भरोसा करके आगे बढ़ो।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt",
+   "devotion",
+   "peace"
+  ],
   "commentary": "The ignorant, faithless, and perpetually doubting person destroys themselves—finding happiness neither here nor hereafter. Healthy questioning is good, but endless cynicism paralyzes. At some point, you must trust something enough to move forward and test it through living."
  },
  {
@@ -615,7 +742,11 @@
    "en": "With a clear, steady mind, your actions stop weighing you down.",
    "hi": "जब मन साफ़ और स्थिर हो, तो तुम्हारे काम तुम्हें बाँधते नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus",
+   "wisdom"
+  ],
   "commentary": "When yoga dissolves the compulsive quality of action and knowledge cuts through doubt, you become truly self-possessed—and actions no longer bind. This is the integrated state: doing what needs to be done from a place of clarity, without inner conflict or residue."
  },
  {
@@ -630,7 +761,11 @@
    "en": "Cut through your doubt with understanding, then stand up and act. कर्मसंन्यासयोग",
    "hi": "समझ से अपने संदेह को काटो, फिर उठो और आगे बढ़ो। अध्याय 4 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। कर्मसंन्यासयोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt",
+   "courage",
+   "devotion"
+  ],
   "commentary": "Cut the doubt born of ignorance with the sword of knowledge, take refuge in yoga, and arise ready for action. This is the chapter's rousing conclusion: don't remain stuck in confusion. Equip yourself with understanding, commit to practice, and engage with life. CHAPTER 5 Arjuna is caught between two teachings — renounce action, or act without attachment? Chapter 5 resolves the tension: both lead to the same place, but action in the right spirit is the surer path. The truly free person renounces not action but the sense of 'I am the doer,' offering everything to the divine like a lotus leaf untouched by the water it rests on. Krishna describes the peace of one who is equal-minded toward all, at home everywhere, whose happiness is found within rather than in passing pleasures. It is a portrait of inner freedom lived out in the middle of an active life."
  }
 ]

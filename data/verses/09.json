@@ -11,7 +11,9 @@
    "en": "An open, unenvious heart is ready for the deepest truths.",
    "hi": "जो मन खुला और ईर्ष्या से मुक्त है, वही गहरे सत्य को पाता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Krishna begins a new chapter, promising to reveal the most secret knowledge combined with realization to the non-envious Arjuna, knowing which he'll be freed from all that's inauspicious. This sets up the 'royal knowledge'—supreme spiritual teaching for those ready to receive it."
  },
  {
@@ -26,7 +28,11 @@
    "en": "The deepest wisdom isn't far away — you can live it, joyfully.",
    "hi": "सबसे गहरा ज्ञान दूर नहीं — तुम इसे सहजता और आनंद से जी सकते हो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "duty",
+   "self-mastery"
+  ],
   "commentary": "This is the king of sciences, the king of secrets—supreme purifier, directly perceivable, righteous, easy to practice, and imperishable. Notice the qualities: it's the highest knowledge, yet accessible and practical, not requiring extreme austerity."
  },
  {
@@ -41,7 +47,10 @@
    "en": "Without trust enough to begin, you keep circling the same old paths.",
    "hi": "शुरुआत करने जितना भरोसा न हो, तो तुम उन्हीं पुराने रास्तों पर घूमते रहते हो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty"
+  ],
   "commentary": "Those without faith in this dharma fail to reach Krishna and continue wandering in the cycle of death and rebirth. Faith is essential—not blind belief, but trust sufficient to begin practice. Without openness, even the best teaching cannot transform you."
  },
  {
@@ -56,7 +65,9 @@
    "en": "You are held within something vast that no single thing can contain.",
    "hi": "तुम एक ऐसी अनंत उपस्थिति में थामे हुए हो, जिसे कोई सीमा बाँध नहीं सकती।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "The entire universe is pervaded by Krishna's unmanifest form; all beings exist in Him, yet He doesn't dwell in them. This paradox points to transcendence: the Divine contains everything without being limited by anything. You exist within infinite awareness."
  },
  {
@@ -71,7 +82,9 @@
    "en": "What holds everything up is never limited by what it holds.",
    "hi": "जो सबको थामे है, वह किसी में बँधा नहीं है।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "And yet beings don't really exist in Krishna—behold His divine yoga. He sustains all beings yet isn't contained in them. This deepens the mystery: the relationship between Divine and creation transcends ordinary logic. The source both includes and exceeds its expressions."
  },
  {
@@ -86,7 +99,10 @@
    "en": "Like wind held by open sky, you are always held.",
    "hi": "जैसे हवा खुले आकाश में टिकी रहती है, वैसे ही तुम भी हमेशा थामे हुए हो।"
   },
-  "themes": [],
+  "themes": [
+   "courage",
+   "peace"
+  ],
   "commentary": "Just as the mighty wind moves everywhere while always resting in space, know that all beings rest in Krishna. This analogy makes the abstract concrete: space contains wind without being affected by it. Similarly, awareness contains experience without being disturbed."
  },
  {
@@ -101,7 +117,9 @@
    "en": "Every ending folds into a new beginning; nothing is truly lost.",
    "hi": "हर अंत एक नई शुरुआत में बदल जाता है, कुछ भी सच में खोता नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "At the end of a cosmic cycle, all beings return to Krishna's nature; at the beginning of the next, He projects them forth again. This cosmic rhythm of emanation and return continues eternally—but you can step out of the cycle through realization."
  },
  {
@@ -116,7 +134,9 @@
    "en": "Life moves in cycles; you are carried by forces larger than you.",
    "hi": "जीवन चक्रों में चलता है, तुम अपने से बड़ी शक्तियों के साथ बहते हो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Taking hold of His own nature, Krishna sends forth this entire multitude of beings again and again, helpless under nature's power. Creation isn't arbitrary but follows natural law. Beings are helpless until they awaken—then they can cooperate consciously with cosmic forces."
  },
  {
@@ -131,7 +151,10 @@
    "en": "Do the work fully, but let go of clinging to it.",
    "hi": "काम पूरे मन से करो, पर उससे चिपके मत रहो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "These acts of creation don't bind Krishna, who sits like one indifferent, unattached to those actions. The Divine creates without being invested in outcomes. This models the ideal: full engagement without attachment, presence without anxiety about results."
  },
  {
@@ -146,7 +169,9 @@
    "en": "Even when life feels chaotic, a deeper order is quietly holding everything.",
    "hi": "जब सब बिखरा लगे, तब भी एक गहरी व्यवस्था सब कुछ संभाले हुए है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Under Krishna's supervision, nature produces all moving and non-moving things; because of this, the world revolves. Krishna is the overseer, not the micromanager. Nature operates according to its laws under divine supervision—there's order in the apparent chaos."
  },
  {
@@ -161,7 +186,9 @@
    "en": "What looks ordinary may hold the divine; look deeper than appearances.",
    "hi": "जो साधारण दिखता है, उसमें भी ईश्वर हो सकता है; ज़रा गहराई से देखो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Fools disregard Krishna dwelling in human form, not knowing His higher nature as the great Lord of all beings. Mistaking the limited appearance for the full reality is a common error. The Divine comes close in accessible forms, but shallow vision misses the depth."
  },
  {
@@ -176,7 +203,10 @@
    "en": "Hopes and efforts built on illusion leave you empty. Ground them in truth.",
    "hi": "भ्रम पर टिकी उम्मीदें और मेहनत खोखली रह जाती हैं, उन्हें सच पर टिकाओ।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "duty"
+  ],
   "commentary": "Those of vain hopes, vain actions, and vain knowledge—senseless ones—embrace the deluding nature of demons and undivine beings. When actions aren't grounded in truth, everything becomes empty. Demonic nature isn't supernatural evil but ordinary delusion magnified."
  },
  {
@@ -191,7 +221,10 @@
    "en": "Greatness grows when your heart rests wholly on the eternal source.",
    "hi": "जब तुम्हारा मन पूरी तरह उस अविनाशी स्रोत में टिकता है, वहीं सच्ची महानता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "devotion"
+  ],
   "commentary": "Great souls, partaking of divine nature, worship Krishna with undivided mind, knowing Him as the imperishable source of all beings. Mahatmas recognize the Divine as origin and sustainer of everything. This recognition, combined with single-pointed devotion, defines spiritual greatness."
  },
  {
@@ -206,7 +239,10 @@
    "en": "Steady love shows up daily: in praise, effort, and humble bowing.",
    "hi": "सच्ची भक्ति रोज़ दिखती है: याद में, मेहनत में, झुकने में।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "focus"
+  ],
   "commentary": "Always glorifying Krishna, striving with firm vows, bowing down with devotion, they worship with constant dedication. This describes the devoted life: continuous remembrance through praise, disciplined effort, humble reverence, and unwavering focus."
  },
  {
@@ -221,7 +257,11 @@
    "en": "There's more than one way to seek the truth; yours counts too.",
    "hi": "सत्य तक पहुँचने के कई रास्ते हैं, तुम्हारा रास्ता भी सच्चा है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "devotion",
+   "duty"
+  ],
   "commentary": "Others worship through the sacrifice of knowledge, seeing Krishna as one, as distinct, as manifold, as facing everywhere. There are many valid approaches: some see unity, some see the Divine as separate and personal, some see multiplicity. All paths can lead home."
  },
  {
@@ -236,7 +276,9 @@
    "en": "The sacred isn't just the goal; it's every step along the way.",
    "hi": "पवित्रता सिर्फ़ मंज़िल में नहीं, हर छोटे कदम में भी है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Krishna is the ritual, the sacrifice, the offering to ancestors, the herbs, the mantra, the ghee, the fire, and the oblation. Every element of sacred ritual is a form of the Divine. When you understand this, ordinary worship becomes recognition of the sacred everywhere."
  },
  {
@@ -251,7 +293,9 @@
    "en": "The Divine holds you like a parent and is all worth knowing.",
    "hi": "ईश्वर तुम्हें माता-पिता की तरह थामे है, और वही जानने योग्य है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery"
+  ],
   "commentary": "Krishna is the father, mother, sustainer, and grandfather of the universe; the sacred knowledge, the purifier, Om, and the three Vedas. Every fundamental relationship and sacred sound traces back to the same source. The Divine is both intimate family and cosmic principle."
  },
  {
@@ -266,7 +310,10 @@
    "en": "You are never alone: the Divine is your shelter, friend and destination.",
    "hi": "तुम कभी अकेले नहीं हो, ईश्वर ही तुम्हारा सहारा, मित्र और मंज़िल है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "wisdom"
+  ],
   "commentary": "Krishna is the goal, supporter, lord, witness, abode, shelter, friend, origin, dissolution, foundation, treasure, and imperishable seed. This comprehensive list covers every possible role and function. Whatever you need, the Divine fulfills—destination and journey, shelter and companion."
  },
  {
@@ -281,7 +328,9 @@
    "en": "Sun and rain, endings and beginnings—all of it holds the sacred.",
    "hi": "धूप और बारिश, अंत और आरंभ—सब में वही दिव्य है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Krishna gives heat as the sun, withholds and releases rain, is both immortality and death, existence and non-existence. The Divine encompasses all opposites—life and death, being and non-being. Nothing falls outside this totality, not even apparent contradictions."
  },
  {
@@ -296,7 +345,11 @@
    "en": "Rewards earned are real, but even heavenly pleasures don't last forever.",
    "hi": "मेहनत का फल सच्चा है, पर स्वर्ग का सुख भी हमेशा नहीं रहता।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty",
+   "self-mastery"
+  ],
   "commentary": "Those who know the three Vedas, drink soma, and become purified worship Krishna through sacrifice, seeking heaven. Reaching the holy world of Indra, they enjoy divine pleasures. Ritual worship yields real results—but those results are temporary, not ultimate liberation."
  },
  {
@@ -311,7 +364,10 @@
    "en": "Pleasure earned always runs out; chasing it keeps you circling back.",
    "hi": "कमाया हुआ सुख भी खत्म होता है, उसकी चाह तुम्हें घुमाती रहती है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "devotion"
+  ],
   "commentary": "Having enjoyed the vast heavenly world, when merit is exhausted, they return to the mortal realm. Following Vedic rituals while desiring pleasures, they attain the state of coming and going. Desire-driven worship keeps you in the cycle. Even heaven has checkout time."
  },
  {
@@ -326,7 +382,9 @@
    "en": "Hold to the Divine wholeheartedly; what you need and have will be cared for.",
    "hi": "पूरे मन से ईश्वर से जुड़े रहो, जो चाहिए वह मिलेगा, जो है वह बचा रहेगा।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "For those who worship Krishna alone with undivided mind, thinking of nothing else, He carries their yoga-kshema—securing what they lack and preserving what they have. This beautiful promise of divine care applies to those who've surrendered completely. Total devotion invites total protection."
  },
  {
@@ -341,7 +399,9 @@
    "en": "Sincere faith, whatever path it takes, still reaches the same source.",
    "hi": "सच्चे मन की श्रद्धा, किसी भी राह से हो, एक ही स्रोत तक पहुँचती है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Even those who worship other deities with faith are actually worshipping Krishna, just through an indirect method. All sincere devotion ultimately reaches the same source. This validates diverse paths while pointing to their underlying unity—your worship isn't wasted, even if misdirected."
  },
  {
@@ -356,7 +416,10 @@
    "en": "Every offering reaches the Divine; knowing this truly changes everything.",
    "hi": "तुम्हारा हर अर्पण ईश्वर तक ही पहुँचता है, यह सच में जान लो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty"
+  ],
   "commentary": "Krishna is the enjoyer and lord of all sacrifices, but those who don't recognize this fall back into worldly cycles. Knowing the ultimate recipient of worship matters—partial knowledge yields partial results. Complete understanding leads to complete liberation."
  },
  {
@@ -371,7 +434,10 @@
    "en": "You become what you devote yourself to, so choose wisely.",
    "hi": "तुम जिसे अपना मन सौंपते हो, वही बन जाते हो, सोच-समझकर चुनो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "wisdom"
+  ],
   "commentary": "Worshippers of gods go to gods; ancestor worshippers go to ancestors; spirit worshippers go to spirits; but Krishna's devotees come to Krishna. You reach what you worship. Choose your object of devotion wisely, for it determines your ultimate destination."
  },
  {
@@ -386,7 +452,10 @@
    "en": "Even the smallest offering matters when it's given with love.",
    "hi": "प्यार से दी गई छोटी-सी भेंट भी बहुत मायने रखती है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "detachment"
+  ],
   "commentary": "Krishna accepts even a leaf, flower, fruit, or water offered with devotion by a pure-hearted person. The offering's value lies in the love behind it, not its material worth. This democratizes worship—everyone can approach the Divine regardless of wealth or status."
  },
  {
@@ -401,7 +470,10 @@
    "en": "Whatever you do today, even eating, offer it with love.",
    "hi": "तुम जो भी करो, खाना भी, उसे प्रेम से अर्पण कर दो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty"
+  ],
   "commentary": "Whatever you do, eat, offer, give, or practice as austerity—offer it all to Krishna. This transforms every action into worship. Your entire life becomes devotion when each activity is consciously dedicated. Nothing is too mundane to offer."
  },
  {
@@ -416,7 +488,11 @@
    "en": "Offer your actions to something higher, and their results stop binding you.",
    "hi": "अपने कर्म ईश्वर को अर्पित कर दो, फिर उनके फल तुम्हें नहीं बाँधेंगे।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty",
+   "detachment"
+  ],
   "commentary": "By offering everything to Krishna, you'll be freed from the bondage of both good and bad karma. United in the yoga of renunciation, liberated, you'll come to Krishna. This is the practical path: not stopping action but changing its orientation from self to Divine."
  },
  {
@@ -431,7 +507,9 @@
    "en": "No one is left out; open your heart, and love meets you there.",
    "hi": "कोई भी पराया नहीं है, दिल खोलो तो प्रेम तुम्हें वहीं मिल जाएगा।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Krishna is equal to all beings—none is hated or favored. Yet those who worship with devotion are in Him and He in them. Divine neutrality doesn't mean indifference; those who open to connection experience connection. The door is always open from God's side."
  },
  {
@@ -446,7 +524,11 @@
    "en": "Your past doesn't define you; a sincere new direction does.",
    "hi": "तुम्हारा अतीत तुम्हें तय नहीं करता, सच्चे मन से चुनी नई राह करती है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty",
+   "courage"
+  ],
   "commentary": "Even the most sinful person, if they worship Krishna with exclusive devotion, should be considered righteous—they have made the right decision. Past actions don't determine present worth when genuine turning occurs. The direction you're facing matters more than where you've been."
  },
  {
@@ -461,7 +543,11 @@
    "en": "Turn toward the divine sincerely, and change comes fast. You won't be lost.",
    "hi": "सच्चे मन से ईश्वर की ओर मुड़ो, बदलाव जल्दी आएगा। तुम खोओगे नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty",
+   "peace"
+  ],
   "commentary": "Such a person quickly becomes righteous and attains eternal peace. Arjuna is told to proclaim boldly: Krishna's devotee never perishes. This powerful guarantee encourages those who doubt their worthiness. Transformation is swift for the truly devoted."
  },
  {
@@ -476,7 +562,9 @@
    "en": "No birth or label can keep you from the highest path.",
    "hi": "कोई जन्म या पहचान तुम्हें सबसे ऊँची राह से दूर नहीं रख सकती।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Those considered of lesser birth—women, merchants, servants—all attain the supreme goal by taking refuge in Krishna. In an era of rigid hierarchy, this was revolutionary: spiritual liberation is available to everyone regardless of social category. The Divine doesn't discriminate."
  },
  {
@@ -491,7 +579,10 @@
    "en": "This world won't last, so turn toward what truly matters now.",
    "hi": "यह दुनिया हमेशा नहीं रहेगी, इसलिए अभी उसकी ओर मुड़ो जो सच में मायने रखता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "resilience"
+  ],
   "commentary": "How much more easily then do holy brahmins and devoted royal sages attain the goal! Having obtained this impermanent, joyless world, worship Krishna. The message is urgent: life is short and uncertain— use this precious opportunity for devotion while you can."
  },
  {
@@ -506,7 +597,10 @@
    "en": "Give your whole heart to the Divine, and you will arrive home. विभूतियोग",
    "hi": "अपना मन, प्रेम और कर्म ईश्वर को सौंप दो, तुम उन्हीं तक पहुँचोगे। अध्याय 9 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। विभूतियोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty"
+  ],
   "commentary": "Fix your mind on Krishna, be His devotee, worship Him, bow to Him—uniting your whole self with Him as the supreme goal, you'll reach Him. This chapter's concluding instruction summarizes everything: total orientation toward the Divine in thought, feeling, and action leads home. CHAPTER 10 How do you contemplate the infinite? Chapter 10 offers a way in. At Arjuna's request, Krishna names his vibhutis — the glories through which his presence can be glimpsed: among lights he is the sun, among mountains the Himalaya, among words the sacred syllable Om, among rivers the Ganges, the radiance in everything radiant. These are not a complete list but a doorway; wherever there is beauty, power or excellence, a spark of the divine is there. The chapter trains the eye to see the sacred woven through the ordinary world, and ends with Krishna holding all of it with a single fragment of himself."
  }
 ]

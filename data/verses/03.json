@@ -11,7 +11,11 @@
    "en": "When advice feels contradictory, ask honestly. Clarity begins with your question.",
    "hi": "जब बातें उलझी लगें, खुलकर पूछो। स्पष्टता तुम्हारे सवाल से शुरू होती है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "overcoming-doubt",
+   "wisdom"
+  ],
   "commentary": "Arjuna voices a confusion many feel: if wisdom and inner knowledge are superior, why engage in difficult worldly action at all? This honest question sets up Krishna's crucial teaching on the relationship between knowledge and action."
  },
  {
@@ -26,7 +30,9 @@
    "en": "When advice feels mixed, it's okay to ask for one clear path.",
    "hi": "जब सलाह उलझी लगे, तो एक साफ़ रास्ता पूछना ठीक है।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt"
+  ],
   "commentary": "When guidance seems contradictory, it's natural to feel confused. Arjuna asks for clarity—tell me one definite path. This teaches us it's okay to seek clear direction when teachings seem to pull us in different directions."
  },
  {
@@ -41,7 +47,10 @@
    "en": "There's more than one path forward; find the one that fits you.",
    "hi": "आगे बढ़ने का एक ही रास्ता नहीं, तुम्हें जो जँचे वही अपनाओ।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Krishna clarifies there are two valid paths: knowledge (for the contemplative) and action (for the active). Different temperaments need different approaches—there's no one-size-fits-all in spiritual growth."
  },
  {
@@ -56,7 +65,10 @@
    "en": "Running from your work won't free you; real peace comes from within.",
    "hi": "काम से भागकर तुम मुक्त नहीं होगे, असली शांति भीतर से आती है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "peace"
+  ],
   "commentary": "Simply avoiding action doesn't make you free from action's effects. And merely giving up activities externally doesn't bring perfection. True freedom requires a deeper transformation than just stopping work."
  },
  {
@@ -71,7 +83,9 @@
    "en": "You can't stop acting, so choose to act well.",
    "hi": "कर्म से तुम बच नहीं सकते, तो उसे अच्छे से करो।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Complete inaction is impossible—even for a moment. Your body, mind, and nature's forces keep you acting whether you choose to or not. The question isn't whether to act, but how to act wisely."
  },
  {
@@ -86,7 +100,10 @@
    "en": "Holding back your hands means little if your mind keeps chasing it.",
    "hi": "हाथ रोक लेने से क्या होगा, अगर मन अब भी उसी के पीछे भाग रहा है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "self-mastery"
+  ],
   "commentary": "Suppressing your actions externally while fantasizing about pleasures internally is self-deception. Someone who restrains their body but lets their mind dwell on sense objects is called a hypocrite."
  },
  {
@@ -101,7 +118,11 @@
    "en": "Steady your mind, then act fully, without clinging to results.",
    "hi": "पहले मन को थामो, फिर बिना मोह के पूरे मन से काम करो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty",
+   "focus"
+  ],
   "commentary": "The truly excellent person controls the mind first, then engages in action through the body—without attachment. Internal mastery combined with external engagement is superior to forced external renunciation."
  },
  {
@@ -116,7 +137,9 @@
    "en": "Do what's yours to do — doing beats standing still.",
    "hi": "जो तुम्हारा काम है, उसे करो — रुके रहने से करना बेहतर है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Do your duty—action is better than inaction. Even basic survival requires effort. This verse cuts through philosophical paralysis: you must act to maintain even your physical existence."
  },
  {
@@ -131,7 +154,11 @@
    "en": "Work done as an offering frees you; work done for grasping binds.",
    "hi": "जो काम अर्पण बनकर करते हो, वो तुम्हें मुक्त करता है; लालच से किया काम बाँधता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "devotion",
+   "detachment"
+  ],
   "commentary": "Work done for selfish gain binds you; work done as an offering frees you. The same action can imprison or liberate depending on the spirit behind it. Act for contribution, not just acquisition."
  },
  {
@@ -146,7 +173,10 @@
    "en": "You were made to give, and giving is how life flourishes.",
    "hi": "तुम देने के लिए बने हो, और देने से ही जीवन फलता-फूलता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "Creation itself was designed with mutual giving built in. Sacrifice and contribution aren't just duties— they're the mechanism through which prosperity flows. Give, and the system gives back."
  },
  {
@@ -161,7 +191,9 @@
    "en": "Nourish what sustains you, and it nourishes you back.",
    "hi": "जो तुम्हें संभालता है, उसे तुम भी संभालो, सबका भला होगा।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "When you support the forces that sustain life, they support you back. This mutual nourishment—giving and receiving—leads to the highest good. Isolation and selfishness break this beneficial cycle."
  },
  {
@@ -176,7 +208,10 @@
    "en": "What you receive from life asks you to give something back.",
    "hi": "जो तुम्हें जीवन से मिला है, उसका कुछ लौटाना भी सीखो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "Taking without giving back is essentially theft. When you enjoy what life provides without contributing in return, you violate the fundamental balance of give and take that sustains everything."
  },
  {
@@ -191,7 +226,9 @@
    "en": "What you share lightens you; what you hoard only for yourself weighs you down.",
    "hi": "जो तुम बाँटते हो वह तुम्हें हल्का करता है, जो सिर्फ अपने लिए रखते हो वह बोझ बनता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Those who share what remains after offering are freed from negativity. But those who work only for themselves consume their own negativity. Selfless sharing purifies; selfish hoarding contaminates."
  },
  {
@@ -206,7 +243,9 @@
    "en": "Your actions feed a larger cycle that keeps all life going.",
    "hi": "तुम्हारे कर्म उस बड़े चक्र को चलाते हैं जिससे सारा जीवन पलता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "This verse reveals an interconnected cycle: action creates offering, offering brings rain, rain produces food, food sustains life. Every action participates in a larger cosmic chain of cause and effect."
  },
  {
@@ -221,7 +260,10 @@
    "en": "When you give your work selflessly, the eternal lives in it.",
    "hi": "जब तुम निःस्वार्थ भाव से कर्म करते हो, उसमें शाश्वत बसता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Action originates from the cosmic creative principle, which itself emerges from the eternal. Therefore, the infinite divine is always present in every act of sacrifice and contribution."
  },
  {
@@ -236,7 +278,9 @@
    "en": "A life spent only taking, never giving back, feels empty.",
    "hi": "जो जीवन सिर्फ़ लेता है, कुछ लौटाता नहीं, वह खोखला रह जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Someone who only takes from the world's cycle without contributing lives in vain, wasting their human life on sense pleasures alone. Participating in life's reciprocal wheel gives existence meaning."
  },
  {
@@ -251,7 +295,9 @@
    "en": "When you're content within, you stop chasing things to feel complete.",
    "hi": "जब तुम भीतर से संतुष्ट हो, तो पूरा महसूस करने के लिए कुछ पाना ज़रूरी नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "For someone completely fulfilled within themselves—finding joy, satisfaction, and contentment in their own being—external duties lose their binding power. Inner completeness transcends outer obligations."
  },
  {
@@ -266,7 +312,9 @@
    "en": "When you're whole within, you stop needing anyone's approval to act.",
    "hi": "जब तुम भीतर से पूरे हो, तो किसी की मंज़ूरी की ज़रूरत नहीं रहती।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "The self-realized person has no personal stake in action or inaction, and depends on no one for anything. This isn't indifference—it's freedom from the need for external validation or gain."
  },
  {
@@ -281,7 +329,10 @@
    "en": "Keep doing what needs doing, and loosen your grip on how it turns out.",
    "hi": "जो करना ज़रूरी है, करते रहो, बस नतीजे से चिपको मत।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "Therefore, always perform necessary action without attachment. Detached action—not inaction—is the path to the highest. Do what needs doing, but don't cling to outcomes."
  },
  {
@@ -296,7 +347,9 @@
    "en": "Your actions quietly guide others, so keep showing up and doing good.",
    "hi": "तुम्हारे कर्म दूसरों को राह दिखाते हैं, इसलिए अच्छा करते रहो।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Even King Janaka, a realized sage, attained perfection through action, not withdrawal. And consider: your actions influence society. Acting rightly protects and guides others."
  },
  {
@@ -311,7 +364,9 @@
    "en": "Someone is quietly learning from how you live. Live it well.",
    "hi": "कोई चुपचाप तुम्हें देखकर सीख रहा है, अच्छा जीकर दिखाओ।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Whatever a respected person does, others imitate. Whatever standards they set, the world follows. Leadership means your actions teach, whether you intend them to or not."
  },
  {
@@ -326,7 +381,9 @@
    "en": "Even with nothing left to gain, keep showing up and doing your part.",
    "hi": "पाने को कुछ बाकी न हो, तब भी अपना काम करते रहो।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Krishna reveals: I have nothing to gain in all three worlds, nothing unattained to acquire—yet I continue acting. Divine action isn't motivated by need but by maintaining cosmic order."
  },
  {
@@ -341,7 +398,9 @@
    "en": "Others quietly follow your example, so keep showing up with care.",
    "hi": "लोग चुपचाप तुम्हारे उदाहरण पर चलते हैं, इसलिए लगन से करते रहो।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "If I stopped acting diligently, people would follow my example of inaction. As a leader or role model, your behavior sets the template others unconsciously adopt."
  },
  {
@@ -356,7 +415,10 @@
    "en": "Your steady effort quietly holds up more lives than you know.",
    "hi": "तुम्हारा लगातार किया गया काम चुपचाप कई ज़िंदगियों को संभाले रखता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus"
+  ],
   "commentary": "If I didn't act, worlds would fall into chaos. Responsible action by those in positions of influence prevents social collapse. Your duty protects more than just yourself."
  },
  {
@@ -371,7 +433,11 @@
    "en": "Work just as hard, but for everyone's good, not your ego.",
    "hi": "उतनी ही लगन से काम करो, पर अपने लिए नहीं, सबके भले के लिए।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment",
+   "overcoming-doubt"
+  ],
   "commentary": "The ignorant work with attachment; the wise should work with the same energy but without attachment, motivated by the welfare of all. Same action, different inner stance."
  },
  {
@@ -386,7 +452,11 @@
    "en": "Don't shake others' footing; inspire them by how you live.",
    "hi": "दूसरों की राह मत डगमगाओ, अपने कर्म से उन्हें प्रेरित करो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "devotion",
+   "overcoming-doubt"
+  ],
   "commentary": "Don't confuse those who are attached to their work by unsettling their beliefs. Instead, inspire by your own devoted action. Meet people where they are, not where you think they should be."
  },
  {
@@ -401,7 +471,9 @@
    "en": "You're not the sole doer; let go of ego's heavy ownership.",
    "hi": "सब कुछ तुम अकेले नहीं करते, 'मैं ही कर्ता हूँ' का बोझ छोड़ दो।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "All actions are actually performed by nature's forces, not by you. The person deluded by ego mistakenly thinks 'I am the doer.' Understanding this removes the burden of false ownership."
  },
  {
@@ -416,7 +488,9 @@
    "en": "See it as forces meeting forces, and you stop clinging so tightly.",
    "hi": "समझ लो कि यह बस प्रकृति का खेल है, तो पकड़ अपने आप ढीली होगी।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "One who truly understands how nature's qualities interact with sense objects doesn't become attached. Knowing that 'forces are interacting with forces' removes the false sense of personal doership."
  },
  {
@@ -431,7 +505,9 @@
    "en": "Don't shake someone's path; let people grow at their own pace.",
    "hi": "किसी की समझ को झकझोरो मत, उसे अपनी गति से बढ़ने दो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Those confused by nature are attached to nature's workings. The wise shouldn't unsettle these well-meaning but incomplete understandings—let people grow at their own pace."
  },
  {
@@ -446,7 +522,11 @@
    "en": "Offer your work to something higher, let go, and act without inner fever.",
    "hi": "अपने कर्म ईश्वर को सौंप दो, फल की चिंता छोड़ो और शांत मन से जुट जाओ।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment",
+   "devotion"
+  ],
   "commentary": "Surrender all actions to the divine, center yourself in higher awareness, abandon hope for results and possessiveness—then act. With this inner freedom, face even battles without inner fever."
  },
  {
@@ -461,7 +541,11 @@
    "en": "Practice with trust, not fault-finding, and your work stops weighing you down.",
    "hi": "भरोसे से अपनाओ, कमियाँ मत ढूँढो, तो कर्म तुम्हें बाँधेंगे नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "devotion",
+   "focus"
+  ],
   "commentary": "Those who practice this teaching with faith and without finding fault become free from karma's binding effects. Trust and openness to wisdom transforms action into liberation."
  },
  {
@@ -476,7 +560,10 @@
    "en": "Mocking wisdom without ever trying it only leaves you more lost.",
    "hi": "बिना आज़माए ज्ञान का मज़ाक उड़ाना, तुम्हें और भटका देता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "duty"
+  ],
   "commentary": "Those who criticize this teaching and don't practice it, deluded about all knowledge—know them as lost. Cynicism combined with inaction leads nowhere good."
  },
  {
@@ -491,7 +578,10 @@
    "en": "Forcing yourself against your nature rarely works; learn to work with it.",
    "hi": "अपने स्वभाव से लड़ने के बजाय, उसे समझकर उसके साथ चलो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Even the wise act according to their nature—everyone follows their inherent tendencies. Given this, what can mere suppression accomplish? Work with your nature, not against it."
  },
  {
@@ -506,7 +596,11 @@
    "en": "Cravings and dislikes will come; just don't let them steer you.",
    "hi": "पसंद-नापसंद तो उठेंगी ही, बस उन्हें अपनी लगाम मत थमाना।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "self-mastery",
+   "duty"
+  ],
   "commentary": "Attraction and aversion naturally arise between senses and their objects—this is inevitable. But don't come under their control; they are your enemies blocking the path to peace."
  },
  {
@@ -521,7 +615,10 @@
    "en": "Your own path, imperfectly walked, beats copying someone else's perfectly.",
    "hi": "किसी और की राह पर चमकने से बेहतर है, अपनी राह पर लड़खड़ाते चलना।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "courage"
+  ],
   "commentary": "Your own imperfect duty is better than another's duty perfectly done. Death in your own dharma is better; another's path brings fear. Authenticity matters more than imitation."
  },
  {
@@ -536,7 +633,9 @@
    "en": "Asking why you act against yourself is where real change begins.",
    "hi": "यह पूछना कि तुम खुद के खिलाफ क्यों जाते हो, बदलाव की शुरुआत है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Arjuna asks the crucial question: what force compels a person to sin even against their own will, as if driven by some power? This begins Krishna's teaching on desire and anger."
  },
  {
@@ -551,7 +650,10 @@
    "en": "The real enemy is the craving inside you, and the anger it breeds.",
    "hi": "असली दुश्मन तुम्हारे भीतर की लालसा है, और उससे उपजा गुस्सा।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "detachment"
+  ],
   "commentary": "Krishna identifies the enemy: desire and its companion anger, born from the energy of passion. These are all-consuming, sinful forces—recognize them as your true adversary in life."
  },
  {
@@ -566,7 +668,9 @@
    "en": "Your clarity is still there, just covered by wanting. Clear the dust.",
    "hi": "तुम्हारी समझ कहीं गई नहीं, बस इच्छाओं की धूल से ढकी है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Desire covers wisdom in varying degrees—like smoke hiding fire, dust coating a mirror, or a womb enclosing an embryo. The obstruction can be thin or thick, but it always obscures clarity."
  },
  {
@@ -581,7 +685,11 @@
    "en": "Craving is a fire that never fills; feeding it only clouds your clarity.",
    "hi": "चाहत वो आग है जो कभी नहीं भरती, उसे जितना दोगे, समझ उतनी धुंधली होगी।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "wisdom",
+   "duty"
+  ],
   "commentary": "Wisdom is covered by desire—the eternal enemy of the wise—which takes the form of insatiable craving, burning like an endless fire. No amount of feeding it brings satisfaction."
  },
  {
@@ -596,7 +704,11 @@
    "en": "Desire hides in your senses, mind and reasoning — know where it lives.",
    "hi": "इच्छा तुम्हारी इंद्रियों, मन और बुद्धि में छिपकर तुम्हारी समझ ढक देती है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "detachment",
+   "wisdom"
+  ],
   "commentary": "Desire operates through specific locations: the senses, mind, and intellect. Through these three channels, it deludes the embodied soul by covering their natural wisdom."
  },
  {
@@ -611,7 +723,11 @@
    "en": "Steady your senses first; then craving loses its power to cloud you.",
    "hi": "पहले अपनी इंद्रियों को थामो, फिर लालसा तुम्हारी समझ नहीं ढक पाएगी।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "detachment",
+   "wisdom"
+  ],
   "commentary": "Therefore, first bring your senses under control, then destroy this sinful desire that devastates both knowledge and realization. The battle starts with sense mastery."
  },
  {
@@ -626,7 +742,11 @@
    "en": "Beneath your senses, mind, and thoughts, there's a deeper, steady you.",
    "hi": "इंद्रियों, मन और बुद्धि से भी गहरे, तुम्हारा एक शांत, स्थिर स्वरूप है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery",
+   "duty"
+  ],
   "commentary": "This verse maps the hierarchy within you: body, senses, mind, intellect, and finally the Self. When you feel overwhelmed, remember that you are not your racing thoughts or emotional reactions—there's a deeper, quieter part of you observing it all. Knowing this hierarchy helps you step back and respond from a calmer place."
  },
  {
@@ -641,7 +761,11 @@
    "en": "Know your deeper self, and steady yourself against desire's hardest pull. ज्ञानकर्मसंन्यासयोग",
    "hi": "अपने भीतर के गहरे स्व को पहचानो, और उसी से इच्छा पर काबू पाओ। अध्याय 3 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। ज्ञानकर्मसंन्यासयोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty",
+   "self-mastery"
+  ],
   "commentary": "This is the chapter's powerful conclusion: use your higher awareness to control the lower tendencies. Desire is called the hardest enemy because it disguises itself as need. The practical message is clear— don't fight desires blindly, but use wisdom and self-awareness to overcome them. CHAPTER 4 Krishna reveals that this teaching is ancient — passed down through a lineage of sages and renewed by him in every age whenever righteousness declines. Chapter 4 weaves action and knowledge together: the wise act without being bound, because they understand it is nature's qualities that act, not the true self. Krishna describes many forms of sacrifice and concludes that the sacrifice of knowledge is highest — wisdom, like fire, turns all action to ash. For the doubter, he gives a direct instruction: seek out those who have seen the truth, ask humbly, and serve; understanding will follow."
  }
 ]

@@ -11,7 +11,9 @@
    "en": "Asking who you really are is where real understanding begins.",
    "hi": "तुम असल में कौन हो, यह पूछना ही सच्ची समझ की शुरुआत है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Arjuna's question opens a profound chapter: he wants to understand nature versus spirit, body versus consciousness, and what knowledge truly means. These fundamental questions about who we really are beyond our physical form deserve serious contemplation."
  },
  {
@@ -26,7 +28,9 @@
    "en": "Your body is where life unfolds; you are the one who knows it.",
    "hi": "यह शरीर वह खेत है जहाँ सब घटता है, और तुम उसे जानने वाले हो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Your body is the field where everything happens—all experiences, actions, and growth occur here. But you are not just the field; you are also the one who knows the field. This distinction between what you experience and who experiences it is fundamental wisdom."
  },
  {
@@ -41,7 +45,9 @@
    "en": "Real wisdom is knowing the awareness within you, not just facts.",
    "hi": "असली ज्ञान बस जानकारी नहीं, अपने भीतर के जानने वाले को पहचानना है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The same conscious awareness that knows your body also knows all bodies—it's universal, not personal. True knowledge isn't about memorizing facts; it's about understanding this relationship between the experiencer and what's experienced."
  },
  {
@@ -56,7 +62,9 @@
    "en": "Know what you're made of, how it changes, and who's watching.",
    "hi": "जानो तुम किससे बने हो, वह कैसे बदलता है, और देखने वाला कौन है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Understanding reality requires knowing what the field is made of, how it changes, where it comes from, and who observes it with what capabilities. This systematic inquiry—asking precise questions—is how we move from confusion to clarity."
  },
  {
@@ -71,7 +79,9 @@
    "en": "Deep truths have been explored for ages; you're not searching alone.",
    "hi": "गहरे सत्य को युगों से लोग खोजते आए हैं, तुम अकेले नहीं खोज रहे।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "This wisdom isn't new or invented—sages across time have expressed it through various teachings and reasoning. When you encounter truth, recognize that you're joining an ancient conversation, not starting from scratch."
  },
  {
@@ -86,7 +96,11 @@
    "en": "Your body, mind and senses are the field, not the knower.",
    "hi": "शरीर, मन और इंद्रियाँ तो क्षेत्र हैं, उन्हें जानने वाले तुम हो।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "wisdom",
+   "focus"
+  ],
   "commentary": "The 'field' of experience includes the five elements, ego, intellect, the unmanifest source, ten senses, mind, and the five sense objects. Understanding these components of your experience helps you see how your reality is constructed."
  },
  {
@@ -101,7 +115,10 @@
    "en": "Your desires, dislikes, joys and pains are part of the field, not you.",
    "hi": "तुम्हारी चाहतें, नापसंदगी, सुख और दुख बस बदलते अनुभव हैं, तुम नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "resilience"
+  ],
   "commentary": "Add to the field: desire, aversion, pleasure, pain, the body itself, awareness, and determination. These modifications and qualities complete the picture of what constitutes your entire experience of being alive."
  },
  {
@@ -116,7 +133,11 @@
    "en": "Real wisdom starts with humility, honesty, kindness, and a steady heart.",
    "hi": "सच्चा ज्ञान विनम्रता, सच्चाई, करुणा और स्थिर मन से शुरू होता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "focus",
+   "self-mastery"
+  ],
   "commentary": "True knowledge begins with humility and authenticity—no pretense, no harming others, patience, straightforwardness, respecting teachers, maintaining purity, steadiness, and self-control. These aren't just virtues; they're prerequisites for deeper understanding."
  },
  {
@@ -131,7 +152,11 @@
    "en": "Seeing life's pain clearly loosens cravings and ego, turning you toward what lasts.",
    "hi": "जीवन के दुख को साफ़ देखो, तो चाहतें और अहंकार ढीले पड़ते हैं, और तुम सच की ओर मुड़ते हो।"
   },
-  "themes": [],
+  "themes": [
+   "resilience",
+   "detachment",
+   "wisdom"
+  ],
   "commentary": "Dispassion toward sense pleasures and freedom from ego, combined with clear perception of the suffering inherent in birth, death, old age, and disease—these painful recognitions motivate the search for lasting truth."
  },
  {
@@ -146,7 +171,11 @@
    "en": "Love your people and home deeply, but stay steady through every change.",
    "hi": "अपनों और घर से प्रेम करो, पर हर बदलाव में मन को स्थिर रखो।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "focus",
+   "detachment"
+  ],
   "commentary": "Non-attachment and avoiding over-identification with family and possessions, plus maintaining equanimity whether good or bad things happen—these practices protect your peace regardless of life's inevitable changes."
  },
  {
@@ -161,7 +190,11 @@
    "en": "Steady devotion and quiet solitude help you find your inner peace.",
    "hi": "अटूट भक्ति और थोड़ा एकांत, तुम्हें भीतर की शांति तक ले जाते हैं।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "focus",
+   "peace"
+  ],
   "commentary": "Unwavering devotion, preference for solitude, and discomfort in crowds of unconscious people—these tendencies arise naturally in one who has tasted inner peace. Don't force yourself to fit where you don't belong."
  },
  {
@@ -176,7 +209,10 @@
    "en": "Real wisdom is staying close to who you truly are, every day.",
    "hi": "सच्चा ज्ञान है हर दिन अपने असली स्वरूप के करीब रहना।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "overcoming-doubt"
+  ],
   "commentary": "Constant attention to self-knowledge and keeping your eyes on the goal of true understanding—this is what's called knowledge. Everything contrary to this—distraction, forgetfulness of your true nature—is ignorance."
  },
  {
@@ -191,7 +227,10 @@
    "en": "Know what is truly timeless in you, and fear loosens its grip.",
    "hi": "जो तुम्हारे भीतर अनादि और अमर है, उसे जानो, डर अपने आप छूट जाएगा।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "courage"
+  ],
   "commentary": "What should you try to know? That beginningless reality which can't be called either existence or non-existence. Knowing this brings immortality—not living forever, but freedom from the fear and limitations of mortality."
  },
  {
@@ -206,7 +245,9 @@
    "en": "The same quiet presence sees, hears and holds everything, including you.",
    "hi": "जो सब कुछ देखता, सुनता और थामे हुए है, वही तुम्हारे भीतर भी है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "That ultimate reality has hands, feet, eyes, heads, and ears everywhere—it pervades everything. This isn't literal anatomy but a poetic way of saying: consciousness is present in all forms of perception and action throughout existence."
  },
  {
@@ -221,7 +262,10 @@
    "en": "What holds everything together clings to nothing. Some truths outgrow logic.",
    "hi": "जो सबको थामे है, वह किसी से चिपकता नहीं। कुछ सच तर्क से बड़े होते हैं।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "wisdom"
+  ],
   "commentary": "That reality illuminates all senses yet has no senses itself; it supports everything yet clings to nothing; it's beyond qualities yet experiences all qualities. These paradoxes point to something that logic alone cannot capture."
  },
  {
@@ -236,7 +280,9 @@
    "en": "What you're searching for is subtle, yet closer than you think.",
    "hi": "जिसे तुम खोज रहे हो, वह सूक्ष्म है, पर तुम्हारे बहुत पास है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "That reality exists both inside and outside all beings, moving and unmoving simultaneously. Being subtle, it's hard to know; it seems far away yet is intimate and near. This describes the paradox of seeking what was never lost."
  },
  {
@@ -251,7 +297,9 @@
    "en": "Beneath every separate life you see, one undivided reality holds everything.",
    "hi": "जो अलग-अलग दिखते हैं, उन सबके भीतर एक ही अखंड सत्य सबको थामे है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "That reality is undivided yet appears divided among beings. Know it as the sustainer, destroyer, and creator of all. It's not separate from the processes of life—it is those very processes at their deepest level."
  },
  {
@@ -266,7 +314,10 @@
    "en": "The light beyond all darkness already lives within your heart.",
    "hi": "हर अँधेरे से परे की रोशनी तुम्हारे दिल में ही बसी है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "overcoming-doubt"
+  ],
   "commentary": "That reality is the light of all lights, beyond all darkness. It is knowledge itself, what's to be known, and the goal of knowing—seated in every heart. This points to the luminous awareness that makes all experience possible."
  },
  {
@@ -281,7 +332,10 @@
    "en": "Understand your body, your mind, and what lies beyond — and you're transformed.",
    "hi": "शरीर, मन और उनसे परे के सत्य को समझो, तुम बदल जाओगे।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "devotion"
+  ],
   "commentary": "This is the summary: the field (body-mind), knowledge (the qualities that lead to understanding), and the knowable (ultimate reality) have been briefly explained. Understanding these deeply transforms a devotee into the nature of the divine."
  },
  {
@@ -296,7 +350,9 @@
    "en": "Your changing moods belong to nature; the you watching them doesn't.",
    "hi": "बदलते मूड और गुण प्रकृति के हैं, उन्हें देखने वाले तुम नहीं बदलते।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Both nature (matter/energy) and spirit (consciousness) are beginningless—neither created the other. All the modifications and qualities you experience come from nature. Understanding this distinction clarifies what you truly are versus what you experience."
  },
  {
@@ -311,7 +367,10 @@
    "en": "Nature does the doing; you are the one who feels it.",
    "hi": "करना प्रकृति का काम है, सुख-दुख महसूस करने वाले तुम हो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "resilience"
+  ],
   "commentary": "Nature is responsible for all doing—the body, actions, and their instruments. The soul is responsible for experiencing pleasure and pain. Understanding this division helps: you're not the doer, but you are the experiencer. This knowledge changes how you relate to both action and its results."
  },
  {
@@ -326,7 +385,9 @@
    "en": "What you cling to quietly shapes where your life goes next.",
    "hi": "तुम जिससे चिपके रहते हो, वही तुम्हारी आगे की राह गढ़ता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "You experience life's qualities because consciousness has associated with nature. Your attraction to certain experiences—whether elevating or degrading—shapes your future circumstances. Understanding this helps you become more intentional about what you engage with."
  },
  {
@@ -341,7 +402,9 @@
    "en": "Beneath your thoughts lives a quiet presence that witnesses and holds you.",
    "hi": "तुम्हारे विचारों के नीचे एक शांत उपस्थिति है, जो तुम्हें देखती और संभालती है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The deepest part of you plays many roles simultaneously: witness, approver, sustainer, experiencer, and ultimate controller. Recognizing these aspects helps you understand that you're more than just your thoughts and reactions—there's a deeper presence within."
  },
  {
@@ -356,7 +419,9 @@
    "en": "Know what you truly are, and no circumstance can trap you.",
    "hi": "जब तुम जान लेते हो कि तुम असल में कौन हो, कोई हालात तुम्हें बाँध नहीं सकते।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Once you truly understand the difference between consciousness and matter, you're free regardless of your external circumstances. This knowledge liberates you from the cycle of becoming—you can be fully engaged in life without being trapped by it."
  },
  {
@@ -371,7 +436,11 @@
    "en": "Stillness, understanding, or service: many paths lead you to yourself.",
    "hi": "ध्यान हो, समझ हो या सेवा, हर राह तुम्हें खुद तक ले जाती है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus",
+   "wisdom"
+  ],
   "commentary": "Different people discover their true nature through different paths: some through meditation, some through intellectual inquiry, others through selfless action. The destination is the same; honor whichever path naturally draws you."
  },
  {
@@ -386,7 +455,10 @@
    "en": "You don't need every answer; wisdom you trust can carry you.",
    "hi": "तुम्हें सब कुछ खुद जानना ज़रूरी नहीं, भरोसे से सुनी सीख भी पार लगाती है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "wisdom"
+  ],
   "commentary": "Even if you can't figure things out yourself, simply listening deeply to wisdom from trusted teachers and making that your refuge can carry you beyond death's grip. Humble receptivity has its own power."
  },
  {
@@ -401,7 +473,9 @@
    "en": "Every living thing, including you, is matter meeting awareness.",
    "hi": "हर जीव, तुम भी, देह और चेतना के मिलन से बना है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Everything that exists—moving or still—arises from the union of matter and consciousness, field and knower. Understanding this fundamental principle helps you see the sacred partnership underlying all of creation."
  },
  {
@@ -416,7 +490,9 @@
    "en": "To truly see is to find the same lasting light in everyone.",
    "hi": "सच में देखना है, हर किसी में वही अमर रोशनी पहचानना।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "True seeing is recognizing the same imperishable presence in all things, even as forms come and go. When you perceive the unchanging within the changing, you see reality clearly—this is genuine insight."
  },
  {
@@ -431,7 +507,9 @@
    "en": "See the same light in everyone, and you stop hurting yourself.",
    "hi": "जब तुम सबमें एक ही रोशनी देखते हो, तो खुद को चोट पहुँचाना छूट जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "When you see the same divine presence everywhere equally, you stop harming yourself through destructive patterns. Self-sabotage ends when you recognize your own sacredness reflected in all beings."
  },
  {
@@ -446,7 +524,9 @@
    "en": "Life moves through you; you are the quiet one watching it.",
    "hi": "सब कुछ प्रकृति कर रही है, तुम बस शांत होकर देखने वाले हो।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Nature does all the doing—the body acts, thoughts arise, feelings flow. The true self simply witnesses without acting. This recognition frees you from the burden of being the 'doer' of everything."
  },
  {
@@ -461,7 +541,9 @@
    "en": "See every different life rising from one source, and you become that oneness.",
    "hi": "जब तुम सबको एक ही स्रोत से उपजा देखते हो, तुम उसी एकता में घुल जाते हो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "When you perceive all the variety of existence as resting in and emerging from one source, you become that oneness. Seeing unity in diversity isn't just philosophy—it's a transformation of your very being."
  },
  {
@@ -476,7 +558,9 @@
    "en": "Whatever happens around you, your deepest self stays untouched and whole.",
    "hi": "तुम्हारे आसपास जो भी हो, तुम्हारा भीतरी स्वरूप अछूता और पूरा रहता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Though the supreme self dwells in the body, it neither acts nor gets stained by actions. Like a guest in a house, your deepest nature remains untouched by the activities happening around it."
  },
  {
@@ -491,7 +575,9 @@
    "en": "Like the sky holds everything yet stays clean, nothing stains your deepest self.",
    "hi": "जैसे आकाश सबमें रहकर भी अछूता है, वैसे ही तुम्हारा असली स्वरूप कभी मैला नहीं होता।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Just as space pervades everything yet remains unstained, your true self exists everywhere in your body without being affected by physical experiences. This analogy helps you understand your essential purity."
  },
  {
@@ -506,7 +592,9 @@
    "en": "Like one sun lighting the world, one awareness lights your whole life.",
    "hi": "जैसे एक सूरज पूरी दुनिया को रोशन करता है, वैसे ही एक चेतना तुम्हारे पूरे जीवन को रोशन करती है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "One sun illuminates the entire world; similarly, one consciousness illuminates your entire field of experience. You don't have separate awareness for each sense—one knowing presence lights up everything."
  },
  {
@@ -521,7 +609,9 @@
    "en": "See clearly: you are the knower, not the body or mind. गुणत्रयविभागयोग",
    "hi": "साफ़ देखो, तुम शरीर और मन नहीं, उन्हें जानने वाले हो। अध्याय 13 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। गुणत्रयविभागयोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Those who clearly see the difference between the field and its knower, and understand how to be free from nature's grip, reach the highest state. This discernment is the eye of wisdom that reveals the path to liberation. CHAPTER 14 Everything in nature, Krishna explains, is woven from three strands or qualities — the gunas. Sattva binds through attachment to harmony and knowledge; rajas through restless craving and activity; tamas through inertia, confusion and neglect. These three shape our moods, choices and even how we die, and we are pulled between them constantly. Freedom is not choosing one but rising beyond all three. Chapter 14 describes the gunatita — the person who has crossed over the gunas, who watches them come and go without being disturbed, treating a clod, a stone and gold alike, steady in praise and blame. It is a precise map of the inner weather and how to stop being ruled by it."
  }
 ]
