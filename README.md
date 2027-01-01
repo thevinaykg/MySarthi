@@ -12,7 +12,7 @@ npm run build
 ```
 
 ## Structure
-- `app/` routes: Home (Daily Darshan), Explore, Play, Saved; `manifest.ts` for PWA install
+- `app/` routes: Home (Daily Darshan), Explore, Krishna (animated teacher), Play, Saved; `manifest.ts` for PWA install
 - `components/` AppShell, floating `Navigation` (pill on mobile, side rail on desktop), theme toggle, `VerseCard`
 - `app/globals.css` brand palette (`@theme`), dark/light tokens, and glass utilities: `glass`, `glass-strong`, `glass-glow`, `text-gradient-gold`
 - `types/verse.ts` + `data/verse.schema.json` define the verse schema; `data/verses.json` holds sample verses (2.47, 2.14, 4.7, 6.5, 18.66)

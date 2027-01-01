@@ -3,12 +3,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "motion/react";
-import { BookOpenText, Bookmark, Gamepad2, Sun, type LucideIcon } from "lucide-react";
+import { BookOpenText, Bookmark, Gamepad2, Sparkles, Sun, type LucideIcon } from "lucide-react";
 import ThemeToggle from "./ThemeToggle";
 
 export const tabs: { href: string; label: string; hi: string; icon: LucideIcon }[] = [
   { href: "/", label: "Home", hi: "मुख्य", icon: Sun },
   { href: "/explore", label: "Explore", hi: "अध्याय", icon: BookOpenText },
+  { href: "/krishna", label: "Krishna", hi: "कृष्ण", icon: Sparkles },
   { href: "/play", label: "Play", hi: "खेल", icon: Gamepad2 },
   { href: "/saved", label: "Saved", hi: "सहेजे", icon: Bookmark },
 ];
