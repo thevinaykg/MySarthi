@@ -9,6 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@astryxdesign/core": "^0.7.36",
+    "@astryxdesign/theme-neutral": "^0.7.36",
+    "@stylexjs/stylex": "^0.19.2",
     "kokoro-js": "^1.2.1",
     "lucide-react": "^1.98.0",
     "motion": "^15.1.0",
@@ -17,6 +20,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@astryxdesign/cli": "^0.7.36",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
