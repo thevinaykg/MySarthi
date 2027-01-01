@@ -1,10 +1,14 @@
 import Navigation from "./Navigation";
 import ThemeToggle from "./ThemeToggle";
 import AudioControls from "./AudioControls";
+import PageTransition from "./PageTransition";
+import ServiceWorker from "./ServiceWorker";
 
 export default function AppShell({ children }: { children: React.ReactNode }) {
   return (
     <>
+      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-marigold focus:px-4 focus:py-2 focus:text-midnight">Skip to content</a>
+      <ServiceWorker />
       <Navigation />
       <AudioControls />
       {/* Mobile top bar */}
@@ -15,7 +19,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
         </div>
         <ThemeToggle />
       </header>
-      <main className="mx-auto w-full max-w-3xl px-5 pt-6 pb-32 md:pt-10 md:pl-32 md:pb-12">{children}</main>
+      <main id="main" tabIndex={-1} className="outline-none mx-auto w-full max-w-3xl px-5 pt-6 pb-32 md:pt-10 md:pl-32 md:pb-12"><PageTransition>{children}</PageTransition></main>
     </>
   );
 }

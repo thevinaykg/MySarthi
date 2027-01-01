@@ -11,7 +11,11 @@
    "en": "Fearlessness, a clean heart, generosity, honesty: these quietly build a good life.",
    "hi": "निडरता, साफ़ दिल, उदारता और सच्चाई, यही तुम्हारी असली नींव है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "courage",
+   "focus"
+  ],
   "commentary": "Divine qualities begin: fearlessness, inner purity, steadfastness in knowledge, generosity, self-control, worship, study, discipline, and straightforwardness. These form the foundation of a spiritually aligned life."
  },
  {
@@ -26,7 +30,11 @@
    "en": "Gentleness, honesty and kindness toward all are quiet signs of strength.",
    "hi": "नरमी, सच्चाई और सबके लिए करुणा ही तुम्हारी असली ताक़त है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "courage",
+   "peace"
+  ],
   "commentary": "More divine qualities: non-violence, truthfulness, freedom from anger, renunciation, peace, non-criticism, compassion, non-greed, gentleness, modesty, and steadiness. Notice how many involve restraint and kindness toward others."
  },
  {
@@ -41,7 +49,9 @@
    "en": "Strength, forgiveness, steadiness, no grudges, no ego — that's your truest nature.",
    "hi": "हिम्मत, माफ़ी, धैर्य, बिना बैर और बिना घमंड — यही तुम्हारा असली स्वभाव है।"
   },
-  "themes": [],
+  "themes": [
+   "courage"
+  ],
   "commentary": "The divine nature includes vigor, forgiveness, patience, purity, absence of malice, and freedom from excessive pride. These belong to those born for liberation. You can cultivate these qualities consciously."
  },
  {
@@ -56,7 +66,10 @@
    "en": "Pretending, pride, anger and harshness pull you down; noticing them begins change.",
    "hi": "दिखावा, घमंड, गुस्सा और कठोरता तुम्हें बाँधते हैं; इन्हें पहचानना ही बदलाव की शुरुआत है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "overcoming-doubt"
+  ],
   "commentary": "Demoniac qualities: hypocrisy, arrogance, conceit, anger, harshness, and ignorance. These lead to bondage. Recognizing these tendencies in yourself is the first step toward transformation."
  },
  {
@@ -71,7 +84,9 @@
    "en": "Kindness frees you, cruelty binds you. Don't worry, the good is already in you.",
    "hi": "अच्छाई तुम्हें मुक्त करती है, बुराई बाँधती है। चिंता मत करो, अच्छाई तुममें है।"
   },
-  "themes": [],
+  "themes": [
+   "peace"
+  ],
   "commentary": "Divine qualities lead to freedom; demoniac qualities lead to bondage. Krishna reassures Arjuna that he's born with divine tendencies. This verse offers both warning and encouragement—know which path you're on."
  },
  {
@@ -86,7 +101,9 @@
    "en": "Knowing what pulls you down helps you choose what lifts you up.",
    "hi": "जो तुम्हें नीचे खींचता है, उसे पहचानो, तभी ऊपर उठना चुन पाओगे।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery"
+  ],
   "commentary": "Two types of beings exist in this world: the divine and the demoniac. Having described the divine, Krishna now turns to detail the demoniac nature. Understanding darkness helps you avoid it."
  },
  {
@@ -101,7 +118,9 @@
    "en": "Knowing what to do and what to avoid keeps you grounded.",
    "hi": "क्या करना है और क्या छोड़ना है, यही समझ तुम्हें सही राह पर रखती है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The demoniac don't know what to do or avoid; they lack purity, proper conduct, and truthfulness. Without these basic foundations, even talented people create chaos rather than contribution."
  },
  {
@@ -116,7 +135,11 @@
    "en": "When life feels meaningless and driven by desire alone, look deeper.",
    "hi": "जब लगे कि जीवन बस इच्छाओं का खेल है, तब थोड़ा गहराई से देखो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "self-mastery",
+   "wisdom"
+  ],
   "commentary": "The demoniac worldview: the universe has no truth, no moral foundation, no God—it's just random, driven by desire. This nihilistic perspective leads to destructive behavior because nothing ultimately matters."
  },
  {
@@ -131,7 +154,9 @@
    "en": "What you believe shapes what you do, so choose your views carefully.",
    "hi": "तुम जो मानते हो, वही तुम्हारे कर्म बन जाता है, सोच समझकर मानो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Holding such views, these ruined souls with small understanding become enemies of the world, causing destruction. Wrong beliefs lead to wrong actions—philosophy has real-world consequences."
  },
  {
@@ -146,7 +171,11 @@
    "en": "Endless craving plus pride clouds your thinking and bends your choices.",
    "hi": "कभी न भरने वाली चाह और घमंड तुम्हारी सोच को धुंधला कर देते हैं।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "courage",
+   "duty"
+  ],
   "commentary": "Driven by insatiable desire, full of hypocrisy and pride, deluded by false ideas, they act with impure resolve. The combination of endless craving and distorted thinking produces a dangerous pattern."
  },
  {
@@ -161,7 +190,10 @@
    "en": "Chasing pleasure as all there is keeps you endlessly anxious.",
    "hi": "अगर सुख ही सब कुछ लगे, तो चिंता कभी खत्म नहीं होती।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "self-mastery"
+  ],
   "commentary": "They're consumed by endless anxiety lasting until death, convinced that sense gratification is the highest aim—believing 'this is all there is.' This worldview creates a life of perpetual worry and chasing."
  },
  {
@@ -176,7 +208,10 @@
    "en": "Endless cravings become chains; don't trade your integrity to feed them.",
    "hi": "अनगिनत चाहतें जंजीर बन जाती हैं, उनके लिए अपनी ईमानदारी मत बेचो।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "detachment"
+  ],
   "commentary": "Bound by hundreds of hopes, enslaved to lust and anger, they strive to accumulate wealth through unjust means for sense enjoyment. Greed plus anger plus immorality—a recipe for suffering."
  },
  {
@@ -191,7 +226,10 @@
    "en": "Counting what you have and craving more never lets you rest.",
    "hi": "जो मिला उसे गिनना और और माँगना, तुम्हें कभी चैन नहीं देता।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "peace"
+  ],
   "commentary": "Their thinking: 'I got this today, I'll fulfill that desire tomorrow, I have this much, I'll get more.' This endless mental accounting of gains and wants characterizes the trapped mind."
  },
  {
@@ -206,7 +244,10 @@
    "en": "Loud self-praise often hides a quiet fear; real strength needs no boasting.",
    "hi": "खुद की बड़ाई अक्सर भीतर के डर को छिपाती है; सच्ची ताकत को दिखावे की ज़रूरत नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "courage",
+   "self-mastery"
+  ],
   "commentary": "'I killed that enemy, I'll kill others too. I am the lord. I enjoy. I am perfect, powerful, happy.' This grandiose self-talk reveals deep insecurity masked as confidence."
  },
  {
@@ -221,7 +262,9 @@
    "en": "Even good deeds turn hollow when done to prove you're better.",
    "hi": "अच्छे काम भी खोखले हो जाते हैं, जब वे खुद को बड़ा दिखाने के लिए हों।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "'I'm wealthy and well-born. Who's my equal? I'll perform rituals, give charity, enjoy myself.' Even religious acts become ego displays when done from this mindset—the form is right but the spirit is wrong."
  },
  {
@@ -236,7 +279,11 @@
    "en": "Chasing every craving scatters your mind and pulls you somewhere darker.",
    "hi": "हर चाह के पीछे भागोगे तो मन बिखरेगा और तुम अँधेरे में गिरोगे।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt",
+   "detachment",
+   "self-mastery"
+  ],
   "commentary": "Bewildered by countless thoughts, caught in delusion's net, addicted to sense pleasures—they fall into a foul state. This describes the downward spiral of an unexamined, desire-driven life."
  },
  {
@@ -251,7 +298,9 @@
    "en": "Goodness done for show is just performance; let it come from within.",
    "hi": "दिखावे के लिए की गई अच्छाई बस नाटक है, उसे भीतर से आने दो।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Self-important, stubborn, drunk on wealth and status, they perform rituals for show without proper understanding. External religiosity without inner transformation is mere performance."
  },
  {
@@ -266,7 +315,10 @@
    "en": "Contempt for others is quietly contempt for the sacred within you.",
    "hi": "दूसरों से नफ़रत करके तुम अपने भीतर के पवित्र को भी ठुकराते हो।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "courage"
+  ],
   "commentary": "Given to ego, power, arrogance, lust, and anger, these critics hate the divine in themselves and others. Hating the sacred in any being is ultimately self-destruction."
  },
  {
@@ -281,7 +333,9 @@
    "en": "Hatred you keep feeding keeps pulling you into darker places.",
    "hi": "जिस नफ़रत को तुम पालते हो, वही तुम्हें और अंधेरे में ले जाती है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery"
+  ],
   "commentary": "Such cruel haters, worst among humans, are repeatedly cast into demoniac conditions. This isn't divine punishment but natural consequence—hatred creates the conditions for more hatred."
  },
  {
@@ -296,7 +350,9 @@
    "en": "Patterns left unseen keep repeating; awareness is how the cycle breaks.",
    "hi": "जिन आदतों को तुम देखते नहीं, वे दोहराती रहती हैं; जागरूकता ही रास्ता है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery"
+  ],
   "commentary": "Birth after birth in demoniac wombs, never attaining the divine, they fall to ever lower states. The cycle of destructive patterns continues until wisdom breaks it—awareness is the exit door."
  },
  {
@@ -311,7 +367,10 @@
    "en": "Craving, anger and greed quietly destroy you. Let them go.",
    "hi": "वासना, क्रोध और लालच तुम्हें भीतर से खोखला करते हैं, इन्हें छोड़ दो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "self-mastery"
+  ],
   "commentary": "Three gates lead to this self-destructive hell: lust, anger, and greed. Therefore, abandon these three. This simple, powerful instruction identifies the root causes of human suffering."
  },
  {
@@ -326,7 +385,11 @@
    "en": "Step away from lust, anger and greed, and your path clears.",
    "hi": "काम, क्रोध और लोभ से मुक्त हो जाओ, तो राह अपने आप खुलने लगती है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "detachment",
+   "overcoming-doubt"
+  ],
   "commentary": "One freed from these three gates of darkness practices what's truly beneficial and reaches the highest goal. Eliminating lust, anger, and greed opens the path to authentic wellbeing."
  },
  {
@@ -341,7 +404,10 @@
    "en": "Living only by impulse won't bring you growth, peace, or freedom.",
    "hi": "सिर्फ़ मन की इच्छा पर चलोगे, तो न सुख मिलेगा, न मंज़िल।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "peace"
+  ],
   "commentary": "Acting on impulse while ignoring wisdom leads nowhere good—no fulfillment, no happiness, no liberation. Desire-driven action without discernment wastes human potential."
  },
  {
@@ -356,7 +422,11 @@
    "en": "When unsure what to do, lean on timeless wisdom, then act. श्रद्धात्रयविभागयोग",
    "hi": "जब समझ न आए क्या करें, तो कालजयी ज्ञान से राह लो, फिर कर्म करो। अध्याय 16 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। श्रद्धात्रयविभागयोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom",
+   "devotion"
+  ],
   "commentary": "Let dharma be your guide in deciding what to do and avoid. Knowing what's right through wisdom, act accordingly. This chapter closes by pointing back to ethical foundations as the basis for all action. CHAPTER 17 'A person is made of their faith,' Krishna says — and Chapter 17 shows how the three gunas colour everything, even our sincerity. Faith, food, sacrifice, discipline and charity each come in three kinds: pure (sattvic), passionate (rajasic) and dark (tamasic). The food we prefer, the way we give, the tone of our worship all reveal the quality of our inner life. Krishna describes the austerity of body, speech and mind, praising words that are truthful, kind and calming, and closes with the sacred formula 'Om Tat Sat.' Its quiet lesson: it is not only what we do, but the quality of heart behind it, that gives an act its worth."
  }
 ]

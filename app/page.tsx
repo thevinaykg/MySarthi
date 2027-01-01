@@ -1,5 +1,6 @@
 "use client";
 
+import { TapButton } from "@/components/Tap";
 import { useCallback, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Sparkles } from "lucide-react";
@@ -35,13 +36,13 @@ export default function Home() {
 
       <div className="mt-5 flex items-center justify-between gap-3">
         <p className="text-xs font-semibold tracking-widest text-fg-muted uppercase">{isDaily ? "Verse of the day" : "Guidance for you"}</p>
-        <button
+        <TapButton
           onClick={seek}
           disabled={busy}
-          className="flex h-11 items-center gap-2 rounded-full bg-teal-peacock px-5 text-sm font-semibold text-white transition active:scale-95 disabled:opacity-60"
+          className="flex h-11 items-center gap-2 rounded-full bg-teal-700 px-5 text-sm font-semibold text-white disabled:opacity-60"
         >
           <Sparkles className="size-4" /> Seek Guidance
-        </button>
+        </TapButton>
       </div>
 
       <div className="mt-3" aria-live="polite">

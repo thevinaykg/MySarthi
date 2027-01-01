@@ -1,5 +1,6 @@
 "use client";
 
+import { TapButton } from "@/components/Tap";
 import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, MotionConfig, motion } from "motion/react";
 import { ChevronDown, Heart, Square, Volume2 } from "lucide-react";
@@ -98,21 +99,22 @@ export default function VerseReader({ verse, reveal = true, onSpeakingChange, sh
     <MotionConfig reducedMotion="user">
       <motion.article layout className="glass glass-strong glass-glow space-y-5 p-5 sm:p-6">
         <header className="flex items-center justify-between gap-3">
-          <p className="text-xs font-semibold tracking-widest text-marigold-light uppercase">
+          <p className="text-xs font-semibold tracking-widest text-label uppercase">
             Chapter {verse.chapter} · Verse {verse.verse}
           </p>
           <div className="flex items-center gap-1.5">
             {showSpeak && supported && (
-              <button
+              <TapButton
                 onClick={listen}
                 aria-pressed={speaking}
-                className={`flex h-10 items-center gap-1.5 rounded-full px-3.5 text-sm font-medium transition active:scale-95 ${speaking ? "bg-marigold text-midnight" : "bg-fg/10 text-fg"}`}
+                className={`flex h-10 items-center gap-1.5 rounded-full px-3.5 text-sm font-medium ${speaking ? "bg-marigold text-midnight" : "bg-fg/10 text-fg"}`}
               >
                 {speaking ? <Square className="size-4 fill-current" /> : <Volume2 className="size-4" />}
                 {speaking ? "Stop" : "Listen"}
-              </button>
+              </TapButton>
             )}
             <motion.button
+              type="button"
               onClick={() => toggle(verse.id)}
               whileTap={{ scale: 0.8 }}
               aria-pressed={saved}
@@ -125,11 +127,27 @@ export default function VerseReader({ verse, reveal = true, onSpeakingChange, sh
         </header>
 
         {/* Pill switcher */}
-        <div role="tablist" aria-label="Language" className="relative grid grid-cols-4 rounded-full bg-fg/10 p-1">
+        <div
+          role="tablist"
+          aria-label="Language"
+          className="relative grid grid-cols-4 rounded-full bg-fg/10 p-1"
+          onKeyDown={(e) => {
+            const i = TABS.findIndex((t) => t.id === lang);
+            const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+            if (!d) return;
+            e.preventDefault();
+            const next = TABS[(i + d + TABS.length) % TABS.length];
+            pick(next.id);
+            document.getElementById(`tab-${verse.id}-${next.id}`)?.focus();
+          }}
+        >
           {TABS.map((t) => (
-            <button
+            <TapButton
               key={t.id}
               role="tab"
+              id={`tab-${verse.id}-${t.id}`}
+              aria-controls={`panel-${verse.id}`}
+              tabIndex={lang === t.id ? 0 : -1}
               aria-selected={lang === t.id}
               onClick={() => pick(t.id)}
               className={`relative z-10 h-9 rounded-full text-sm font-medium transition-colors ${lang === t.id ? "text-midnight" : "text-fg-muted"}`}
@@ -138,13 +156,16 @@ export default function VerseReader({ verse, reveal = true, onSpeakingChange, sh
                 <motion.span layoutId={`pill-${verse.id}`} className="absolute inset-0 -z-10 rounded-full bg-marigold" transition={{ type: "spring", stiffness: 420, damping: 34 }} />
               )}
               {t.label}
-            </button>
+            </TapButton>
           ))}
         </div>
 
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={lang}
+            role="tabpanel"
+            id={`panel-${verse.id}`}
+            aria-labelledby={`tab-${verse.id}-${lang}`}
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -6 }}
@@ -170,14 +191,14 @@ export default function VerseReader({ verse, reveal = true, onSpeakingChange, sh
 
         {hasLife && (
           <div className="rounded-2xl bg-marigold/15 ring-1 ring-marigold/30">
-            <button
+            <TapButton
               onClick={() => setOpen((o) => !o)}
               aria-expanded={open}
-              className="flex min-h-12 w-full items-center justify-between px-4 text-left text-sm font-semibold tracking-wide text-marigold-light"
+              className="flex min-h-12 w-full items-center justify-between px-4 text-left text-sm font-semibold tracking-wide text-label"
             >
               Practical Life Meaning
               <ChevronDown className={`size-5 transition-transform ${open ? "rotate-180" : ""}`} />
-            </button>
+            </TapButton>
             <AnimatePresence initial={false}>
               {open && (
                 <motion.div

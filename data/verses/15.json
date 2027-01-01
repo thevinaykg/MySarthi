@@ -11,7 +11,9 @@
    "en": "Everything you see grows from roots you cannot see.",
    "hi": "जो कुछ तुम देखते हो, उसकी जड़ें अनदेखे में हैं।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The world is compared to an upside-down tree—roots in the transcendent, branches spreading below. The Vedas are its leaves. Understanding this strange image helps you see that visible reality is rooted in the invisible."
  },
  {
@@ -26,7 +28,10 @@
    "en": "Every craving is a bud; feed it, and new roots bind you.",
    "hi": "हर चाह एक कली है; उसे सींचो, तो नई जड़ें तुम्हें बाँध लेती हैं।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "This world-tree has branches growing in all directions, nourished by the three gunas, with sense-objects as its buds. In the human realm, its roots of karma spread downward, binding you to action and consequence."
  },
  {
@@ -41,7 +46,9 @@
    "en": "You can't map every tangle; loosen your grip, and you're free.",
    "hi": "हर उलझन को समझना ज़रूरी नहीं, पकड़ ढीली करो और मुक्त हो जाओ।"
   },
-  "themes": [],
+  "themes": [
+   "detachment"
+  ],
   "commentary": "This tree's form can't be fully grasped here—no clear beginning, end, or foundation. Cut it down with the strong axe of non-attachment. Only by severing your identification with it can you find what lies beyond."
  },
  {
@@ -56,7 +63,9 @@
    "en": "Once you let go, seek the source you never need to leave.",
    "hi": "मोह छोड़ने के बाद उस मूल को खोजो, जहाँ से फिर लौटना न पड़े।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "After cutting the tree of worldly attachment, seek that state from which there's no return. Surrender to the primeval source from which all activity has flowed since the beginning. This is the ultimate goal."
  },
  {
@@ -71,7 +80,11 @@
    "en": "Let go of pride and clinging; steady within, you find what lasts.",
    "hi": "अहंकार और मोह छोड़ो, भीतर टिको, तब तुम्हें वह मिलेगा जो कभी नहीं मिटता।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "wisdom",
+   "focus"
+  ],
   "commentary": "Free from pride and delusion, victorious over attachment, constantly dwelling in self-knowledge, desires completely stilled, released from pleasure-pain duality—such clear-minded ones reach the eternal state."
  },
  {
@@ -86,7 +99,9 @@
    "en": "There is a light within you that needs no sun to shine.",
    "hi": "तुम्हारे भीतर एक ऐसी रोशनी है जिसे चमकने के लिए सूरज की ज़रूरत नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "That supreme abode isn't illuminated by sun, moon, or fire—it's self-luminous. Those who reach it never return to worldly existence. This describes the ultimate destination beyond all coming and going."
  },
  {
@@ -101,7 +116,10 @@
    "en": "You are an eternal spark of the divine, living in this world.",
    "hi": "तुम उस अनंत का ही एक शाश्वत अंश हो, बस इस दुनिया में जी रहे हो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "self-mastery"
+  ],
   "commentary": "An eternal fragment of the divine becomes the living soul, drawing the mind and senses to itself. You are not a random accident—you're a spark of the infinite temporarily clothed in nature."
  },
  {
@@ -116,7 +134,9 @@
    "en": "Like wind carrying fragrance, your inner self travels on beyond the body.",
    "hi": "जैसे हवा फूलों की खुशबू ले जाती है, वैसे ही तुम्हारा भीतरी स्वरूप शरीर से आगे चलता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "When the soul leaves one body and takes another, it carries the mind and senses along like wind carrying scent from flowers. Death isn't annihilation—it's transition, with your inner instruments traveling with you."
  },
  {
@@ -131,7 +151,10 @@
    "en": "Your senses and mind are tools you use, not who you are.",
    "hi": "आँखें, कान और मन तुम्हारे साधन हैं, तुम खुद इनसे परे हो।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "wisdom"
+  ],
   "commentary": "The soul uses the ear, eye, skin, tongue, nose, and mind to experience sense objects. These are instruments, not the user. Recognizing yourself as the one using the tools, not the tools themselves, is liberating insight."
  },
  {
@@ -146,7 +169,9 @@
    "en": "What matters most is always present; learn to see it.",
    "hi": "जो सबसे सच्चा है, वह हमेशा तुम्हारे भीतर है; बस उसे देखना सीखो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The deluded don't perceive the soul as it leaves the body, stays in it, or experiences life. But those with the eye of knowledge see this constant presence. Developing inner vision reveals what's always been there but overlooked."
  },
  {
@@ -161,7 +186,9 @@
    "en": "Effort matters, but a clear heart is what lets you truly see.",
    "hi": "मेहनत ज़रूरी है, पर सच देखने के लिए मन का साफ़ होना भी ज़रूरी है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Yogis who strive with purified minds behold the self within; those with impure, unprepared minds don't see it despite effort. Effort matters, but inner purification determines whether that effort bears fruit."
  },
  {
@@ -176,7 +203,9 @@
    "en": "Every light that warms your world comes from one shared source.",
    "hi": "तुम्हारी दुनिया को रोशन करने वाली हर रोशनी एक ही स्रोत से आती है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The light that illumines the sun, moon, and fire all comes from one source. Recognizing that the same energy powers all luminosity helps you see the divine presence in every source of light and warmth."
  },
  {
@@ -191,7 +220,9 @@
    "en": "The same quiet force that feeds every plant is holding you too.",
    "hi": "जो शक्ति हर पौधे को पोसती है, वही तुम्हें भी थामे हुए है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The divine enters the earth and sustains all beings through its energy, becomes the moon's essence to nourish plants. This verse reveals how the sacred works through natural processes—the divine isn't separate from ecology."
  },
  {
@@ -206,7 +237,9 @@
    "en": "Even the fire digesting your food is the divine, quietly sustaining you.",
    "hi": "तुम्हारे भीतर जो अग्नि भोजन पचाती है, वह भी ईश्वर ही है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The digestive fire in every being is divine—it's what transforms food into life energy. Even the most basic biological function connects you to the sacred. Your metabolism is a continuous act of grace."
  },
  {
@@ -221,7 +254,9 @@
    "en": "What you're searching for already lives quietly in your own heart.",
    "hi": "जिसे तुम खोज रहे हो, वह तुम्हारे दिल में ही बसा है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The divine dwells in every heart, and from it come memory, knowledge, and their loss. All scripture ultimately points to this inner presence. You carry within you both the seeker and what's sought."
  },
  {
@@ -236,7 +271,10 @@
    "en": "Everything about you changes, yet something in you stays steady.",
    "hi": "तुम्हारे भीतर सब कुछ बदलता है, फिर भी कुछ है जो अटल रहता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "focus"
+  ],
   "commentary": "Two kinds of beings exist: the perishable (all changing forms) and the imperishable (the unchanging witness). Understanding this distinction clarifies what in you changes and what remains constant through all change."
  },
  {
@@ -251,7 +289,9 @@
    "en": "Something unchanging runs through everything, quietly holding your whole world together.",
    "hi": "एक अविनाशी सत्ता सब में बसी है, जो तुम्हारी पूरी दुनिया को थामे हुए है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Beyond both the perishable and imperishable is the Supreme Person—the ultimate reality that pervades and sustains all three worlds. This highest truth transcends even the distinction between changing and unchanging."
  },
  {
@@ -266,7 +306,9 @@
    "en": "The divine is beyond everything that fades, and beyond even what lasts.",
    "hi": "ईश्वर हर मिटने वाली चीज़ से परे है, और न मिटने वाली से भी ऊपर।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Krishna declares himself beyond both the perishable and imperishable, hence known as the Supreme Person in scripture and world. This is the ultimate identity statement—pointing to what's beyond all categories."
  },
  {
@@ -281,7 +323,9 @@
    "en": "When you truly see what matters most, you give it your whole heart.",
    "hi": "जब तुम सच में समझ लेते हो कि सबसे ऊँचा क्या है, तो पूरा दिल अपने आप उसी में लग जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "One who knows the Supreme Person without delusion becomes all-knowing and worships with complete devotion. This total understanding naturally produces wholehearted engagement—knowledge and love unite."
  },
  {
@@ -296,7 +340,10 @@
    "en": "Truly understand what matters most, and you'll feel nothing essential is missing. दैवासुरसम्पद्विभागयोग",
    "hi": "जो सबसे गहरा सच है, उसे समझ लो, फिर कुछ अधूरा नहीं लगेगा। अध्याय 15 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। दैवासुरसम्पद्विभागयोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "duty"
+  ],
   "commentary": "This is the most secret teaching: understanding it makes you truly wise and fulfilled. Krishna concludes this chapter by emphasizing that this knowledge completes all duties—nothing more remains to be done. CHAPTER 16 Chapter 16 contrasts two ways of being in the world. The divine nature (daivi sampad) shows itself as fearlessness, purity, generosity, honesty, gentleness, and freedom from anger and pride. The demonic nature (asuri sampad) is marked by arrogance, hypocrisy, endless craving, and the conviction that the world exists only to satisfy the self. Krishna is unsparing about where the second path leads. He names three gates to self-ruin — lust, anger and greed — and counsels turning from all three. The chapter is a moral compass, asking honestly which qualities we are feeding in ourselves, and pointing to wisdom as the guide for what to do and what to leave undone."
  }
 ]
