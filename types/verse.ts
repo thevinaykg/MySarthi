@@ -14,6 +14,8 @@ export interface Verse {
   hindi: string;
   /** English translation */
   english: string;
+  /** Set when `english` is not Swami Sivananda's translation */
+  translationNote?: string;
   /** Optional longer English explanation */
   commentary?: string;
   /** Short practical life takeaway. Both strings are empty when the source has none for this verse. */

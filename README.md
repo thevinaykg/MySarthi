@@ -24,3 +24,5 @@ All 701 verses are in `data/verses/01.json` … `18.json` (schema: `data/verse.s
 Sources (from the free Gita Daily e-book PDFs, gitadaily.org): Sanskrit text; English translation by Swami Sivananda (`english`); the one-line "in plain words" takeaway (`takeaway`), Hindi meaning (`hindi`) and English explanation (`commentary`) were written by Gita Daily with the help of AI. 38 verses (mostly scene-setting ones) have no takeaway in the source, so `takeaway` is empty for them and the UI hides it. `transliteration` (IAST) is generated from the Devanagari, except for the 5 original hand-written samples (2.47, 2.14, 4.7, 6.5, 18.66) which keep their own takeaway, themes and transliteration. `themes` is empty for imported verses.
 
 To regenerate from the PDFs see `scripts/import-gita/README.md`.
+
+Eight verses (1.22, 4.33, 6.38, 8.1, 10.15, 12.3, 12.18, 18.45) had a wrong or placeholder English translation in the PDF, so their `english` was written from the Sanskrit for this app and carries a `translationNote` shown under the verse.

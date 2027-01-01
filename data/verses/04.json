@@ -591,7 +591,7 @@
   "sanskrit": "श्रेयान्द्रव्यमयाद्यज्ञाज्ज्ञानयज्ञः परन्तप ।\nसर्वं कर्माखिलं पार्थ ज्ञाने परिसमाप्यते ॥",
   "transliteration": "śreyāndravyamayādyajñājjñānayajñaḥ parantapa\nsarvaṃ karmākhilaṃ pārtha jñāne parisamāpyate",
   "hindi": "ज्ञान यज्ञ भौतिक यज्ञों से श्रेष्ठ है क्योंकि सभी कर्म अंततः ज्ञान में समाप्त होते हैं। धन या समय देना मूल्यवान है, लेकिन यह समझना कि आप क्यों देते हैं और इसका अर्थ क्या है, आपको आगे ले जाता है। ज्ञान बाकी सब को रूपांतरित कर देता है",
-  "english": "Swami Sivananda did not comment on this sloka",
+  "english": "Knowledge-sacrifice is greater than any sacrifice of material things, O Arjuna (scorcher of foes); for all action, without exception, culminates in knowledge, O Partha.",
   "takeaway": {
    "en": "Giving matters, but understanding why you give takes you further.",
    "hi": "देना अच्छा है, पर क्यों देते हो, यह समझना तुम्हें आगे ले जाता है।"
@@ -600,7 +600,8 @@
    "duty",
    "wisdom"
   ],
-  "commentary": "The sacrifice of knowledge is superior to material sacrifices because all action ultimately culminates in wisdom. Giving money or time is valuable, but understanding why you give and what it all means takes you further. Knowledge transforms everything else."
+  "commentary": "The sacrifice of knowledge is superior to material sacrifices because all action ultimately culminates in wisdom. Giving money or time is valuable, but understanding why you give and what it all means takes you further. Knowledge transforms everything else.",
+  "translationNote": "English translation written for this app from the Sanskrit (the source PDF had a wrong or missing translation here); not by Swami Sivananda."
  },
  {
   "id": "4.34",

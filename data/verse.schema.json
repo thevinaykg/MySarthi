@@ -23,6 +23,7 @@
         "transliteration": { "type": "string", "description": "IAST" },
         "hindi": { "type": "string", "description": "Simple Hindi meaning (Gita Daily)" },
         "english": { "type": "string", "description": "English translation (Swami Sivananda)" },
+        "translationNote": { "type": "string", "description": "Present when english is not Sivananda's translation" },
         "commentary": { "type": "string", "description": "Optional English explanation (Gita Daily)" },
         "takeaway": { "$ref": "#/$defs/bilingual", "description": "Empty strings when the source has no takeaway for this verse" },
         "themes": { "type": "array", "items": { "type": "string" } }
