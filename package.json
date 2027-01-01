@@ -11,12 +11,14 @@
   "dependencies": {
     "@fontsource-variable/noto-sans-devanagari": "^6.0.1",
     "@fontsource-variable/plus-jakarta-sans": "^6.0.2",
+    "@fontsource/instrument-serif": "^6.0.1",
     "kokoro-js": "^1.2.1",
     "lucide-react": "^1.98.0",
     "motion": "^15.1.0",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@astryxdesign/cli": "^0.7.36",

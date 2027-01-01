@@ -34,7 +34,7 @@ export default function AudioControls() {
   }, [on]);
 
   return (
-    <div className="fixed top-[max(0.75rem,env(safe-area-inset-top))] right-[4.5rem] z-40 flex items-center gap-2 md:top-4 md:right-4">
+    <div className="flex items-center gap-2">
       <div className={`glass items-center rounded-full px-3 py-2 ${open ? "flex" : "hidden sm:flex"}`}>
         <input
           type="range"
