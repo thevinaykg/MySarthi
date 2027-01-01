@@ -18,6 +18,7 @@ export default function VerseCard({ verse, showLife = true }: { verse: Verse; sh
       <div className="space-y-3 pt-1">
         <p className="font-deva leading-relaxed">{verse.hindi}</p>
         <p className="leading-relaxed text-fg-muted">{verse.english}</p>
+        {verse.translationNote && <p className="text-xs text-fg-muted/70 italic">{verse.translationNote}</p>}
       </div>
       {showLife && (verse.takeaway.en || verse.takeaway.hi) && (
         <div className="rounded-2xl bg-marigold/[0.08] p-4">
