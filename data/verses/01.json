@@ -1,0 +1,707 @@
+[
+ {
+  "id": "1.1",
+  "chapter": 1,
+  "verse": 1,
+  "sanskrit": "धृतराष्ट्र उवाच ।\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः ।\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥",
+  "transliteration": "dhṛtarāṣṭra uvāca\ndharmakṣetre kurukṣetre samavetā yuyutsavaḥ\nmāmakāḥ pāṇḍavāścaiva kimakurvata sañjaya",
+  "hindi": "गीता एक अंधे राजा के प्रश्न से शुरू होती है। धृतराष्ट्र का अंधापन शारीरिक और नैतिक दोनों है—वे जानते थे युद्ध गलत है फिर भी होने दिया। उनका चिंतित प्रश्न उस व्यक्ति की पीड़ा दर्शाता है जिसने गलत पक्ष चुना और अब परिणाम से डरता है",
+  "english": "Dhritarashtra said — What did my people and the sons of Pandu do when they had assembled together eager for battle on the holy plain of Kurukshetra, O Sanjaya.",
+  "takeaway": {
+   "en": "Notice when you call some people mine and others theirs.",
+   "hi": "ध्यान दो, कब तुम कुछ लोगों को अपना और बाकियों को पराया मान लेते हो।"
+  },
+  "themes": [],
+  "commentary": "The Gita opens with a blind king asking what happened on the battlefield. Dhritarashtra's blindness is both physical and moral—he knows the war is wrong but enabled it anyway. His anxious question reveals the torment of someone who has chosen the wrong side and fears the consequences."
+ },
+ {
+  "id": "1.2",
+  "chapter": 1,
+  "verse": 2,
+  "sanskrit": "सञ्जय उवाच ।\nदृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा ।\nआचार्यमुपसंगम्य राजा वचनमब्रवीत् ॥",
+  "transliteration": "sañjaya uvāca\ndṛṣṭvā tu pāṇḍavānīkaṃ vyūḍhaṃ duryodhanastadā\nācāryamupasaṃgamya rājā vacanamabravīt",
+  "hindi": "दुर्योधन शत्रु व्यूह देखकर तुरंत गुरु के पास भागता है। यह उसकी मानसिकता दर्शाता है—आत्मविश्वास से नेतृत्व करने की बजाय वह पुष्टि खोजता है। जब हम अपने फैसलों पर अनिश्चित होते हैं, तो अपने विवेक पर भरोसा करने की बजाय किसी बड़े से आश्वासन मांगते हैं",
+  "english": "Sanjaya said — Having seen the army of the Pandavas drawn up in battle-array, King Duryodhana then approached his teacher (Drona) and spoke these words.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Duryodhana sees the enemy formation and immediately runs to his teacher. This reveals his mindset— instead of leading confidently, he seeks validation. When we're unsure of our choices, we often look for authority figures to reassure us rather than trusting our own judgment."
+ },
+ {
+  "id": "1.3",
+  "chapter": 1,
+  "verse": 3,
+  "sanskrit": "पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम् ।\nव्यूढां द्रुपदपुत्रेण तव शिष्येण धीमता ॥",
+  "transliteration": "paśyaitāṃ pāṇḍuputrāṇāmācārya mahatīṃ camūm\nvyūḍhāṃ drupadaputreṇa tava śiṣyeṇa dhīmatā",
+  "hindi": "दुर्योधन चतुर चाल चलता है—वह द्रोण को याद दिलाता है कि शत्रु सेनापति धृष्टद्युम्न उन्हीं का शिष्य है। यह अपराधबोध और उकसावे से manipulation है। विवादों में लोग अक्सर असली मुद्दे से निपटने की बजाय दूसरों की भावनाएं भड़काने की कोशिश करते हैं",
+  "english": "\"Behold, O Teacher! this mighty army of the sons of Pandu, arrayed by the son of Drupada, thy wise disciple.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Duryodhana uses a clever tactic—he reminds Drona that the enemy commander Dhrishtadyumna was Drona's own student. This is manipulation through guilt and provocation. In conflicts, people often try to trigger emotions in others rather than address the real issue."
+ },
+ {
+  "id": "1.4",
+  "chapter": 1,
+  "verse": 4,
+  "sanskrit": "अत्र शूरा महेष्वासा भीमार्जुनसमा युधि ।\nयुयुधानो विराटश्च द्रुपदश्च महारथः ॥",
+  "transliteration": "atra śūrā maheṣvāsā bhīmārjunasamā yudhi\nyuyudhāno virāṭaśca drupadaśca mahārathaḥ",
+  "hindi": "दुर्योधन शक्तिशाली शत्रु योद्धाओं को गिनाता है, उन्हें भीम-अर्जुन से तुलना करता है। लगातार दूसरों को मापदंडों से तौलना एक चिंतित, तुलनात्मक मन दर्शाता है। अंतहीन तुलना की यह आदत अपने रास्ते की स्पष्टता नहीं, डर पैदा करती है",
+  "english": "Here are heroes, mighty archers, equal in battle to Bhima and Arjuna, Yuyudhana (Satyaki), Virata and Drupada, of the great car (mighty warriors).",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Duryodhana lists powerful enemy warriors, comparing them to Bhima and Arjuna. By constantly measuring others against benchmarks, he reveals an anxious, comparative mind. This habit of endless comparison creates fear rather than clarity about our own path."
+ },
+ {
+  "id": "1.5",
+  "chapter": 1,
+  "verse": 5,
+  "sanskrit": "धृष्टकेतुश्चेकितानः काशिराजश्च वीर्यवान् ।\nपुरुजित्कुन्तिभोजश्च शैब्यश्च नरपुंगवः ॥",
+  "transliteration": "dhṛṣṭaketuścekitānaḥ kāśirājaśca vīryavān\npurujitkuntibhojaśca śaibyaśca narapuṃgavaḥ",
+  "hindi": "सूची जारी रहती है—धृष्टकेतु, चेकितान, काशिराज। दुर्योधन जुनूनी तरीके से खतरों की गिनती करता है, एक चिंता में फंसा मन दर्शाता है। चिंतित होने पर हम भी हर संभावित समस्या की मानसिक सूची बनाते हैं, जो तनाव और बढ़ाती है",
+  "english": "\"Dhrishtaketu, chekitana and the valiant king of Kasi, Purujit and Kuntibhoja and Saibya, the best men.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "The list continues with more names—Dhrishtaketu, Chekitana, the king of Kashi. Duryodhana obsessively catalogs threats, showing a mind trapped in worry. When anxious, we too make mental lists of everything that could go wrong, which only amplifies our stress."
+ },
+ {
+  "id": "1.6",
+  "chapter": 1,
+  "verse": 6,
+  "sanskrit": "युधामन्युश्च विक्रान्त उत्तमौजाश्च वीर्यवान् ।\nसौभद्रो द्रौपदेयाश्च सर्व एव महारथाः ॥",
+  "transliteration": "yudhāmanyuśca vikrānta uttamaujāśca vīryavān\nsaubhadro draupadeyāśca sarva eva mahārathāḥ",
+  "hindi": "दुर्योधन युवा योद्धाओं—अभिमन्यु और द्रौपदी के पुत्रों—को 'महारथी' बताता है। असुरक्षित मन को युवा भी खतरनाक लगते हैं। डर हमें हर चुनौती को बड़ा करके दिखाता है, अनुभवहीनों में भी खतरा दिखाई देता है",
+  "english": "\"The strong Yudhamanyu and the brave Uttamaujas, the son of Subhadra (Abhimanyu, the son of Subhadra and Arjuna), and the sons of Draupadi, all of great chariots (great heroes).",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Duryodhana mentions the young warriors—Abhimanyu and the sons of Draupadi—calling them all 'maharathas' (great warriors). Even youth appears threatening to an insecure mind. Fear makes us overestimate every challenge, seeing danger even in the inexperienced."
+ },
+ {
+  "id": "1.7",
+  "chapter": 1,
+  "verse": 7,
+  "sanskrit": "अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम ।\nनायका मम सैन्यस्य संज्ञार्थं तान्ब्रवीमि ते ॥",
+  "transliteration": "asmākaṃ tu viśiṣṭā ye tānnibodha dvijottama\nnāyakā mama sainyasya saṃjñārthaṃ tānbravīmi te",
+  "hindi": "अब दुर्योधन अपने सेनापतियों को गिनाता है। डर गिनने के बाद, वह अपनी ताकतें गिनकर खुद को आश्वस्त करने की कोशिश करता है। चिंता और जबरन आत्मविश्वास के बीच यह दोलन उन सबको जाना-पहचाना है जो ऐसी कठिन स्थिति में हैं जहां होना चाहिए या नहीं, यह पक्का नहीं",
+  "english": "\"Know also, O best among the twice-born! the names of those who are the most distinguished amongst ourselves, the leaders of my army; these I name to thee for thy information.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Now Duryodhana shifts to listing his own commanders. After cataloging fears, he tries to reassure himself by counting his strengths. This oscillation between anxiety and forced confidence is familiar to anyone facing a difficult situation they're not sure they should be in."
+ },
+ {
+  "id": "1.8",
+  "chapter": 1,
+  "verse": 8,
+  "sanskrit": "भवान्भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः ।\nअश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च ॥",
+  "transliteration": "bhavānbhīṣmaśca karṇaśca kṛpaśca samitiñjayaḥ\naśvatthāmā vikarṇaśca saumadattistathaiva ca",
+  "hindi": "दुर्योधन अपने योद्धाओं के नाम लेता है—द्रोण, भीष्म, कर्ण, कृपा। ध्यान दें ये सब बुजुर्ग या विरासत में मिली निष्ठाएं हैं, प्रेम या साझा दृष्टि से जीते मित्र नहीं। समर्थकों की संख्या से ज्यादा समर्थन की गुणवत्ता मायने रखती है",
+  "english": "\"Thyself and Bhishma, and Karna and also Kripa, the victorious in war, Asvatthama, Vikarna, and also Bhurisrava, the son of Somadatta.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Duryodhana names his champions—Drona, Bhishma, Karna, Kripa. Notice these are all elder statesmen or inherited loyalties, not allies won through love or shared vision. The quality of support matters more than the quantity of supporters."
+ },
+ {
+  "id": "1.9",
+  "chapter": 1,
+  "verse": 9,
+  "sanskrit": "अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः ।\nनानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः ॥",
+  "transliteration": "anye ca bahavaḥ śūrā madarthe tyaktajīvitāḥ\nnānāśastrapraharaṇāḥ sarve yuddhaviśāradāḥ",
+  "hindi": "दुर्योधन गर्व से कहता है कि कई योद्धा उसके लिए मरने को तैयार हैं। लेकिन किसी के लिए मरने की तैयारी और उसके उद्देश्य में विश्वास अलग बातें हैं। कर्तव्य या इनाम से निकाली निष्ठा साझा मूल्यों और सच्चे सम्मान से जन्मी निष्ठा के सामने कमजोर है",
+  "english": "\"And also many other heroes who are ready to give up their lives for my sake, armed with various weapons and missiles, all well-skilled in battle.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Duryodhana boasts that many warriors are ready to die for him. But willingness to die for someone isn't the same as believing in their cause. Loyalty extracted through obligation or reward is fragile compared to loyalty born from shared values and genuine respect."
+ },
+ {
+  "id": "1.10",
+  "chapter": 1,
+  "verse": 10,
+  "sanskrit": "अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम् ।\nपर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम् ॥",
+  "transliteration": "aparyāptaṃ tadasmākaṃ balaṃ bhīṣmābhirakṣitam\nparyāptaṃ tvidameteṣāṃ balaṃ bhīmābhirakṣitam",
+  "hindi": "यह श्लोक प्रसिद्ध रूप से अस्पष्ट है—इसका अर्थ 'हमारी सेना असीमित है‘या’हमारी सेना अपर्याप्त है' दोनों हो सकता है। दुर्योधन के शब्द उसका आंतरिक द्वंद्व उजागर करते हैं। जब हम नैतिक रूप से कमजोर जमीन पर होते हैं, तो हमारे आत्मविश्वासी कथनों में भी संदेह के बीज होते हैं जो दूसरे भांप लेते हैं",
+  "english": "\"This army of ours marshalled by Bhishma is insufficient, whereas that army of theirs marshalled by Bhima is sufficient.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "This verse is famously ambiguous—it can mean either 'our army is unlimited' or 'our army is insufficient.' Duryodhana's words betray his inner conflict. When we're on morally shaky ground, even our confident statements carry seeds of doubt that others can sense."
+ },
+ {
+  "id": "1.11",
+  "chapter": 1,
+  "verse": 11,
+  "sanskrit": "अयनेषु च सर्वेषु यथाभागमवस्थिताः ।\nभीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि ॥",
+  "transliteration": "ayaneṣu ca sarveṣu yathābhāgamavasthitāḥ\nbhīṣmamevābhirakṣantu bhavantaḥ sarva eva hi",
+  "hindi": "दुर्योधन सबको आदेश देता है कि सबसे पहले भीष्म की रक्षा करें। यह डर पर आधारित रक्षात्मक रणनीति है—समूह पर भरोसा करने की बजाय अपनी सबसे बड़ी ताकत की रखवाली। जब हम एक व्यक्ति या एक ताकत पर अत्यधिक निर्भर होते हैं, तो मजबूत टीम बनाने की बजाय एक कमजोर कड़ी बना लेते हैं",
+  "english": "\"Therefore do ye all, stationed in your respective positions, in the several divisions of the army, protect Bhishma alone.\"",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Duryodhana orders everyone to protect Bhishma above all else. This reveals a defensive, fear-based strategy—guarding your strongest asset rather than trusting the collective. When we over-rely on one person or one strength, we create a single point of failure instead of building resilient teams."
+ },
+ {
+  "id": "1.12",
+  "chapter": 1,
+  "verse": 12,
+  "sanskrit": "तस्य सञ्जनयन्हर्षं कुरुवृद्धः पितामहः ।\nसिंहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान् ॥",
+  "transliteration": "tasya sañjanayanharṣaṃ kuruvṛddhaḥ pitāmahaḥ\nsiṃhanādaṃ vinadyoccaiḥ śaṅkhaṃ dadhmau pratāpavān",
+  "hindi": "भीष्म सिंह की तरह गरजते हैं और दुर्योधन को उत्साहित करने के लिए शंख बजाते हैं। एक बड़े का चिंतित नेता को आश्वस्त करना स्पर्शकारी है, फिर भी यह दर्शाता है कि दुर्योधन को बाहरी पुष्टि चाहिए। सच्चा आत्मविश्वास भीतर से आता है, दूसरों के समर्थन प्रदर्शन से नहीं",
+  "english": "His glorious grandsire (Bhishma), the oldest of the Kauravas, in order to cheer Duryodhana, now roared like a lion, and blew his conch.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Bhishma roars like a lion and blows his conch to cheer up Duryodhana. An elder stepping up to reassure a worried leader is touching, yet it also shows Duryodhana needs external validation. True confidence comes from within, not from others' demonstrations of support."
+ },
+ {
+  "id": "1.13",
+  "chapter": 1,
+  "verse": 13,
+  "sanskrit": "ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः ।\nसहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत् ॥",
+  "transliteration": "tataḥ śaṅkhāśca bheryaśca paṇavānakagomukhāḥ\nsahasaivābhyahanyanta sa śabdastumulo'bhavat",
+  "hindi": "कौरव पक्ष से एक साथ युद्ध वाद्यों की भयंकर ध्वनि उठती है। शोर और अराजकता अनिश्चितता छुपा सकते हैं। संघर्षों में, सबसे ज्यादा शोर करने वाला पक्ष हमेशा सबसे तैयार नहीं होता—कभी-कभी यह भीतरी संदेह की भरपाई होती है",
+  "english": "Then (following Bhishma), conches and kettledrums, tabors, drums and cow horns blared forth quite suddenly (from the Kaurava side) and the sound was tremendous.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "The Kaurava side erupts with a tremendous noise of war instruments all at once. Volume and chaos can mask uncertainty. In conflicts, the side making the most noise isn't always the most prepared— sometimes it's compensation for inner doubt."
+ },
+ {
+  "id": "1.14",
+  "chapter": 1,
+  "verse": 14,
+  "sanskrit": "ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ ।\nमाधवः पाण्डवश्चैव दिव्यौ शङ्खौ प्रदध्मतुः ॥",
+  "transliteration": "tataḥ śvetairhayairyukte mahati syandane sthitau\nmādhavaḥ pāṇḍavaścaiva divyau śaṅkhau pradadhmatuḥ",
+  "hindi": "इसके विपरीत, कृष्ण और अर्जुन अपने श्वेत अश्वों वाले भव्य रथ से दिव्य शंखों से उत्तर देते हैं। यह शांत तत्परता बनाम उन्मत्त शोर का चित्र है। जब आप उद्देश्य से जुड़े हों और ज्ञान से मार्गदर्शित हों, तो आपकी प्रतिक्रिया संयमित फिर भी शक्तिशाली हो सकती है",
+  "english": "Then, also, Madhava (Krishna) and the son of Pandu (Arjuna), seated in the magnificent chariot, yoked with white horses, blew divine conches.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "In contrast, Krishna and Arjuna respond from their magnificent white-horsed chariot with divine conches. The image is one of calm readiness versus frantic noise. When you're aligned with purpose and guided by wisdom, your response can be measured yet powerful."
+ },
+ {
+  "id": "1.15",
+  "chapter": 1,
+  "verse": 15,
+  "sanskrit": "पाञ्चजन्यं हृषीकेशो देवदत्तं धनञ्जयः ।\nपौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः ॥",
+  "transliteration": "pāñcajanyaṃ hṛṣīkeśo devadattaṃ dhanañjayaḥ\npauṇḍraṃ dadhmau mahāśaṅkhaṃ bhīmakarmā vṛkodaraḥ",
+  "hindi": "हर शंख का नाम है—पांचजन्य, देवदत्त, पौंड्र। ये साधारण वाद्य नहीं, हर योद्धा की पहचान और यात्रा के व्यक्तिगत प्रतीक हैं। आपकी अनूठी आवाज और कहानी महत्वपूर्ण है; प्रामाणिक आत्म-अभिव्यक्ति उधार की शक्ति से ज्यादा प्रभावी है",
+  "english": "Hrishikesha blew the Panchajanya and Arjuna blew the Devadatta and Bhima (the wolf-bellied), the doer of terrible deeds, blew the great conch Paundra.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Each conch has a name—Panchajanya, Devadatta, Paundra. These aren't random instruments but personal symbols of each warrior's identity and journey. Your unique voice and story matter; authentic self-expression carries more weight than borrowed power."
+ },
+ {
+  "id": "1.16",
+  "chapter": 1,
+  "verse": 16,
+  "sanskrit": "अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः ।\nनकुलः सहदेवश्च सुघोषमणिपुष्पकौ ॥",
+  "transliteration": "anantavijayaṃ rājā kuntīputro yudhiṣṭhiraḥ\nnakulaḥ sahadevaśca sughoṣamaṇipuṣpakau",
+  "hindi": "युधिष्ठिर के शंख का नाम 'अनंतविजय' है—असीम विजय। धर्मात्मा राजा के लिए यह नाम अर्थपूर्ण है: धर्म के साथ जीत की कोई सीमा नहीं। नैतिक सफलता में समय लग सकता है, पर उसके फल स्थायी होते हैं",
+  "english": "The king Yudhishthira, the son of Kunti, blew the Anantavijaya; Nakula and Sahadeva blew the Sughosha and the Manipushpaka.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Yudhishthira's conch is named 'Anantavijaya'—infinite victory. For a king known for righteousness, this name carries meaning: victory aligned with dharma has no limits. Ethical success may take longer, but its fruits are enduring."
+ },
+ {
+  "id": "1.17",
+  "chapter": 1,
+  "verse": 17,
+  "sanskrit": "काश्यश्च परमेष्वासः शिखण्डी च महारथः ।\nधृष्टद्युम्नो विराटश्च सात्यकिश्चापराजितः ॥",
+  "transliteration": "kāśyaśca parameṣvāsaḥ śikhaṇḍī ca mahārathaḥ\ndhṛṣṭadyumno virāṭaśca sātyakiścāparājitaḥ",
+  "hindi": "और पांडव योद्धा अपने शंख बजाते हैं—राजा, सेनापति, सिद्ध वीर। दुर्योधन की चिंतित गिनती के विपरीत, यह आत्मविश्वासपूर्ण एकता लगती है। जब लोग उद्देश्य में एक हों, तो अपनी उपस्थिति जताना ताकत लगती है, बेचैनी नहीं",
+  "english": "The king of Kasi, an excellent archer, Sikhandi, the mighty car-warrior, Dhrishtadyumna and Virata and Satyaki, the unconquered.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "More Pandava warriors blow their conches—kings, commanders, proven fighters. Unlike Duryodhana's anxious listing, this reads as confident unity. When people are aligned in purpose, announcing their presence feels like strength, not desperation."
+ },
+ {
+  "id": "1.18",
+  "chapter": 1,
+  "verse": 18,
+  "sanskrit": "द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते ।\nसौभद्रश्च महाबाहुः शङ्खान्दध्मुः पृथक्पृथक् ॥",
+  "transliteration": "drupado draupadeyāśca sarvaśaḥ pṛthivīpate\nsaubhadraśca mahābāhuḥ śaṅkhāndadhmuḥ pṛthakpṛthak",
+  "hindi": "सब 'अलग-अलग' फिर भी सामंजस्य में शंख बजाते हैं। यह स्वस्थ टीम की पहचान है—व्यक्तिगत आवाजें एक एकीकृत स्वर में योगदान देती हैं। सच्चा सहयोग व्यक्तित्व नहीं मिटाता; यह हर व्यक्ति को पूर्ण रूप से प्रकट होने का स्थान देता है",
+  "english": "Drupada and the sons of Draupadi, O Lord of the earth, and the son of Subhadra, the mighty-armed, blew their conches separately.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Everyone blows their conches 'separately' yet in harmony. This is the mark of a healthy team— individual voices contributing to a unified sound. True collaboration doesn't erase individuality; it gives each person space to bring their full self."
+ },
+ {
+  "id": "1.19",
+  "chapter": 1,
+  "verse": 19,
+  "sanskrit": "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत् ।\nनभश्च पृथिवीं चैव तुमुलोऽभ्यनुनादयन् (or लोव्यनु) ॥",
+  "transliteration": "sa ghoṣo dhārtarāṣṭrāṇāṃ hṛdayāni vyadārayat\nnabhaśca pṛthivīṃ caiva tumulo'bhyanunādayan (or lovyanu)",
+  "hindi": "पांडवों की संयुक्त ध्वनि कौरवों के हृदय चीर देती है और आकाश-पृथ्वी गुंजायमान हो जाते हैं। धर्म में निहित सच्चा आत्मविश्वास एक उपस्थिति रखता है जो कमजोर नैतिक जमीन पर खड़ों को विचलित करता है। आंतरिक सामंजस्य बाहरी प्रभाव पैदा करता है",
+  "english": "That tumultuous sound rent the hearts of (the members of) Dhritarashtra's party, making both the heaven and the earth resound.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "The combined Pandava sound pierces the hearts of the Kauravas and fills heaven and earth. Genuine confidence, rooted in righteous purpose, has a presence that unsettles those on shaky moral ground. Inner alignment creates outer impact."
+ },
+ {
+  "id": "1.20",
+  "chapter": 1,
+  "verse": 20,
+  "sanskrit": "अथ व्यवस्थितान्दृष्ट्वा धार्तराष्ट्रान् कपिध्वजः ।\nप्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ।\nहृषीकेशं तदा वाक्यमिदमाह महीपते ॥",
+  "transliteration": "atha vyavasthitāndṛṣṭvā dhārtarāṣṭrān kapidhvajaḥ\npravṛtte śastrasampāte dhanurudyamya pāṇḍavaḥ\nhṛṣīkeśaṃ tadā vākyamidamāha mahīpate",
+  "hindi": "अर्जुन धनुष उठाता है, लड़ने को तैयार—पर फिर कृष्ण से बात करने के लिए रुकता है। कर्म से पहले यह ठहराव महत्वपूर्ण है। महान योद्धा भी बड़े निर्णय से पहले मार्गदर्शन चाहता है। ज्ञान से परामर्श के लिए साँस लेना कमजोरी नहीं, परिपक्वता है",
+  "english": "Then, seeing the people of Dhritarashtra’s party standing arrayed and the discharge of weapons about to begin, Arjuna, the son of Pandu, whose ensign was a monkey, took up his bow and said the following to Krishna, O Lord of the earth.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Arjuna raises his bow, ready to fight—but then pauses to speak to Krishna. This moment of hesitation before action is crucial. Even the greatest warrior seeks guidance before a major decision. Taking a breath to consult wisdom isn't weakness; it's maturity."
+ },
+ {
+  "id": "1.21",
+  "chapter": 1,
+  "verse": 21,
+  "sanskrit": "अर्जुन उवाच ।\nसेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ॥",
+  "transliteration": "arjuna uvāca\nsenayorubhayormadhye rathaṃ sthāpaya me'cyuta",
+  "hindi": "अर्जुन कृष्ण से रथ दोनों सेनाओं के बीच ले जाने को कहता है। कार्य से पहले वह स्पष्ट देखना चाहता है कि सामने कौन है। बड़े निर्णय से पहले रुककर पूरी तस्वीर समझने की यह इच्छा बुद्धिमानी है—बिना समझे संघर्ष में कूदना अक्सर पछतावा लाता है",
+  "english": "Arjuna said — In the middle between the two armies, place my chariot, O krishna, so that I may behold those who stand here desirous to fight, and know with whom I must fight, when the battle is about to commence.",
+  "takeaway": {
+   "en": "Before a big step, pause and look clearly at what you face.",
+   "hi": "कोई बड़ा कदम उठाने से पहले रुको, और जो सामने है उसे साफ़ देखो।"
+  },
+  "themes": [],
+  "commentary": "Arjuna asks Krishna to position his chariot between the two armies. Before acting, he wants to see clearly who he's facing. This impulse to pause and truly observe before a major decision is wise— rushing into conflict without understanding the full picture often leads to regret."
+ },
+ {
+  "id": "1.22",
+  "chapter": 1,
+  "verse": 22,
+  "sanskrit": "यावदेतान्निरीक्षेऽहं योद्धुकामानवस्थितान् ।\nकैर्मया सह योद्धव्यमस्मिन् रणसमुद्यमे ॥",
+  "transliteration": "yāvadetānnirīkṣe'haṃ yoddhukāmānavasthitān\nkairmayā saha yoddhavyamasmin raṇasamudyame",
+  "hindi": "अर्जुन जानना चाहता है कि इस युद्ध में उसे किनसे लड़ना है। वह रणनीतिक है—शामिल होने से पहले प्रतिद्वंद्वियों को जानो। पर यह उचित अनुरोध जल्द कुछ ऐसा दिखाएगा जिसकी उसने कल्पना नहीं की थी: दूसरी ओर अपनों के चेहरे",
+  "english": "Arjuna said — In the middle between the two armies, place my chariot, O krishna, so that I may behold those who stand here desirous to fight, and know with whom I must fight, when the battle is about to commence.",
+  "takeaway": {
+   "en": "Before facing a hard battle, look clearly at what you're up against.",
+   "hi": "किसी कठिन लड़ाई से पहले, ठहरकर साफ़ देखो कि सामने क्या है।"
+  },
+  "themes": [],
+  "commentary": "Arjuna wants to identify exactly whom he must fight in this battle. He's being strategic—know your opponents before engaging. Yet this reasonable request will soon reveal something he hadn't anticipated: the faces of loved ones on the other side."
+ },
+ {
+  "id": "1.23",
+  "chapter": 1,
+  "verse": 23,
+  "sanskrit": "योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः ।\nधार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः ॥",
+  "transliteration": "yotsyamānānavekṣe'haṃ ya ete'tra samāgatāḥ\ndhārtarāṣṭrasya durbuddheryuddhe priyacikīrṣavaḥ",
+  "hindi": "अर्जुन दुर्योधन को 'दुर्बुद्धि' और उसके समर्थकों को दुष्ट को खुश करने वाला बताता है। इस समय उसकी नैतिक स्पष्टता बरकरार है— वह जानता है वह सही पक्ष में है। कभी-कभी हम अपने निर्णय पर विश्वास से स्थिति में प्रवेश करते हैं, फिर वही निश्चितता परखी जाती है",
+  "english": "For I desire to observe those who are assembled here to fight, wishing to please in battle the evil-minded Duryodhana (the son of Dhritarashtra).",
+  "takeaway": {
+   "en": "Look clearly at who you're facing, and what they stand for.",
+   "hi": "जिनका तुम सामना कर रहे हो, उन्हें और उनके इरादों को साफ़ देखो।"
+  },
+  "themes": [],
+  "commentary": "Arjuna calls Duryodhana 'evil-minded' and his supporters those seeking to please a wicked man. His moral clarity is still intact at this point—he knows he's on the right side. Sometimes we enter situations confident in our judgment, only to have that certainty tested."
+ },
+ {
+  "id": "1.24",
+  "chapter": 1,
+  "verse": 24,
+  "sanskrit": "सञ्जय उवाच ।\nएवमुक्तो हृषीकेशो गुडाकेशेन भारत ।\nसेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम् ॥",
+  "transliteration": "sañjaya uvāca\nevamukto hṛṣīkeśo guḍākeśena bhārata\nsenayorubhayormadhye sthāpayitvā rathottamam",
+  "hindi": "कृष्ण बिना कुछ कहे अर्जुन की बात मानते हैं। सच्चा मार्गदर्शक बहस नहीं करता—वह अनुभूति की स्थिति बनाता है। रथ को ठीक वहीं रखकर जहां अर्जुन ने कहा, कृष्ण एक गहन परिवर्तन की पृष्ठभूमि तैयार करते हैं जिसकी अर्जुन को जरूरत थी पर पता नहीं था",
+  "english": "Sanjaya said — Thus addressed by Arjuna, Krishna, having stationed that best of chariots, O Dhritarashtra, in the midst of the two armies.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Krishna wordlessly complies with Arjuna's request. A true guide doesn't argue—they create conditions for realization. By placing the chariot exactly where Arjuna asked, Krishna sets the stage for a profound transformation that Arjuna didn't know he needed."
+ },
+ {
+  "id": "1.25",
+  "chapter": 1,
+  "verse": 25,
+  "sanskrit": "भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम् ।\nउवाच पार्थ पश्यैतान्समवेतान्कुरूनिति ॥",
+  "transliteration": "bhīṣmadroṇapramukhataḥ sarveṣāṃ ca mahīkṣitām\nuvāca pārtha paśyaitānsamavetānkurūniti",
+  "hindi": "कृष्ण रथ को भीष्म, द्रोण और सब राजाओं के सामने खड़ा करते हैं, फिर बस कहते हैं: 'इन कौरवों को देखो।' कोई टिप्पणी नहीं, कोई सलाह नहीं—सिर्फ देखने का निमंत्रण। कभी-कभी सबसे शक्तिशाली शिक्षा किसी को वास्तविकता स्पष्ट दिखाना ही है",
+  "english": "In front of Bhishma and Drona, and all the rulers of the earth, said: \"O Arjuna (son of Pritha), behold these Kurus gathered together.\"",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Krishna stations the chariot in front of Bhishma, Drona, and all the kings, then simply says: 'Behold these Kurus.' No commentary, no advice—just an invitation to look. Sometimes the most powerful teaching is simply helping someone see reality clearly."
+ },
+ {
+  "id": "1.26",
+  "chapter": 1,
+  "verse": 26,
+  "sanskrit": "तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान् ।\nआचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा ॥",
+  "transliteration": "tatrāpaśyatsthitānpārthaḥ pitṝnatha pitāmahān\nācāryānmātulānbhrātṝnputrānpautrānsakhīṃstathā",
+  "hindi": "अर्जुन दोनों सेनाओं में पिता, दादा, गुरु, मामा, भाई, पुत्र, पौत्र और मित्र देखता है। शत्रु बेचेहरा नहीं—वे परिवार हैं। यह वह क्षण है जब अमूर्त 'युद्ध' पीड़ादायक रूप से व्यक्तिगत हो जाता है। हमारे संघर्षों में भी अक्सर वे होते हैं जिन्हें हम प्यार करते हैं",
+  "english": "Then, Arjuna (son of Pritha) saw there (in the armies) stationed, fathers and grandfathers, teachers, maternal uncles, brothers, sons, grandsons and friends too.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Arjuna sees fathers, grandfathers, teachers, uncles, brothers, sons, grandsons, and friends in both armies. The enemy isn't faceless—they're family. This is the moment abstract 'war' becomes painfully personal. Our conflicts too often involve people we love."
+ },
+ {
+  "id": "1.27",
+  "chapter": 1,
+  "verse": 27,
+  "sanskrit": "श्वशुरान्सुहृदश्चैव सेनयोरुभयोरपि ।\nतान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान् ॥",
+  "transliteration": "śvaśurānsuhṛdaścaiva senayorubhayorapi\ntānsamīkṣya sa kaunteyaḥ sarvānbandhūnavasthitān",
+  "hindi": "श्वसुर और मित्र भी विरोधी सेना में खड़े हैं। अर्जुन समझता है यह युद्ध उसके हर रिश्ते को तोड़ देगा। अपने सब बंधु-बांधवों को युद्ध के लिए खड़े देख वह गहरे शोक और करुणा से भर जाता है। दुःख उभर रहा है—उसके संकट का पहला संकेत",
+  "english": "(He saw) fathers-in-law and friends also in both the armies. The son of Kunti, Arjuna, seeing all those kinsmen thus standing arrayed, spoke this, sorrowfully filled with deep pity.",
+  "takeaway": {
+   "en": "",
+   "hi": ""
+  },
+  "themes": [],
+  "commentary": "Even fathers-in-law and friends stand in the opposing army. Arjuna realizes this battle will tear apart every relationship he has. Seeing all his kinsmen arrayed for war, he is filled with deep sorrow and pity. Grief is arising—the first sign of his crisis."
+ },
+ {
+  "id": "1.28",
+  "chapter": 1,
+  "verse": 28,
+  "sanskrit": "कृपया परयाविष्टो विषीदन्निदमब्रवीत् ।\nअर्जुन उवाच ।\nदृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम् ॥",
+  "transliteration": "kṛpayā parayāviṣṭo viṣīdannidamabravīt\narjuna uvāca\ndṛṣṭvemaṃ svajanaṃ kṛṣṇa yuyutsuṃ samupasthitam",
+  "hindi": "अर्जुन अत्यधिक करुणा और विषाद से बोलता है। अपने ही लोगों को आपस में लड़ने को उत्सुक देखना उसके भीतर कुछ तोड़ देता है। यह कायरता नहीं—यह हृदय का अपनों के विरुद्ध हिंसा की त्रासदी को पहचानना है। कभी-कभी दुःख ज्ञान का द्वार होता है",
+  "english": "Arjuna said — Seeing these, my kinsmen, O krishna, arrayed, eager to fight.",
+  "takeaway": {
+   "en": "When it hurts to see loved ones in conflict, let yourself feel it.",
+   "hi": "अपनों को आपस में लड़ते देख दिल दुखे, तो उस दर्द को महसूस करो।"
+  },
+  "themes": [],
+  "commentary": "Arjuna speaks from overwhelming compassion and sorrow. Seeing his own people eager to fight each other breaks something in him. This isn't cowardice—it's the heart recognizing the tragedy of violence against one's own. Sometimes grief is the doorway to wisdom."
+ },
+ {
+  "id": "1.29",
+  "chapter": 1,
+  "verse": 29,
+  "sanskrit": "सीदन्ति मम गात्राणि मुखं च परिशुष्यति ।\nवेपथुश्च शरीरे मे रोमहर्षश्च जायते ॥",
+  "transliteration": "sīdanti mama gātrāṇi mukhaṃ ca pariśuṣyati\nvepathuśca śarīre me romaharṣaśca jāyate",
+  "hindi": "अर्जुन का शरीर साथ छोड़ने लगता है—अंग शिथिल, मुंह सूखा, शरीर कांपता, रोंगटे खड़े। तीव्र तनाव शारीरिक रूप से प्रकट होता है इससे पहले कि मन समझे। ये गहरे आंतरिक द्वंद्व के संकेत हैं जो मन ने अभी संसाधित नहीं किया",
+  "english": "My limbs fail and my mouth is parched, my body quivers and my hair stands on end.",
+  "takeaway": {
+   "en": "Your body often feels the weight before your mind can name it.",
+   "hi": "मन समझे उससे पहले, तुम्हारा शरीर बोझ महसूस कर लेता है।"
+  },
+  "themes": [],
+  "commentary": "Arjuna's body begins to fail him—limbs weakening, mouth going dry, body trembling, hair standing on end. Extreme stress manifests physically before we even understand it mentally. These are signs of deep inner conflict that the mind hasn't yet processed."
+ },
+ {
+  "id": "1.30",
+  "chapter": 1,
+  "verse": 30,
+  "sanskrit": "गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते ।\nन च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः ॥",
+  "transliteration": "gāṇḍīvaṃ sraṃsate hastāttvakcaiva paridahyate\nna ca śaknomyavasthātuṃ bhramatīva ca me manaḥ",
+  "hindi": "प्रसिद्ध धनुष गांडीव अर्जुन के हाथ से फिसलता है, त्वचा जलती है, खड़ा नहीं रह सकता, मन भ्रमित है। दुनिया का महानतम धनुर्धर भावनात्मक उथल-पुथल से शारीरिक रूप से असमर्थ हो जाता है। यह सिखाता है कि हममें से सबसे मजबूत भी नैतिक संकट से टूट सकते हैं—और यह कमजोरी नहीं, मनुष्यता है",
+  "english": "The (bow) Gandiva slips from my hand, and also my skins burns all over; I am unable even to stand and my mind is reeling, as it were.",
+  "takeaway": {
+   "en": "Even the strongest hands shake sometimes; that's being human, not weak.",
+   "hi": "सबसे मज़बूत हाथ भी कभी काँपते हैं, यह कमज़ोरी नहीं, इंसान होना है।"
+  },
+  "themes": [],
+  "commentary": "The legendary bow Gandiva slips from Arjuna's hand, his skin burns, he cannot stand, his mind reels. The greatest archer in the world is physically incapacitated by emotional turmoil. This teaches us that even the strongest among us can be undone by moral crisis—and that's not weakness, it's humanity."
+ },
+ {
+  "id": "1.31",
+  "chapter": 1,
+  "verse": 31,
+  "sanskrit": "निमित्तानि च पश्यामि विपरीतानि केशव ।\nन च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे ॥",
+  "transliteration": "nimittāni ca paśyāmi viparītāni keśava\nna ca śreyo'nupaśyāmi hatvā svajanamāhave",
+  "hindi": "अर्जुन को अब हर जगह बुरे शकुन दिखते हैं और वह कल्पना नहीं कर पाता कि अपनों को मारने से कोई भलाई हो सकती है। जब हम भावनात्मक उथल-पुथल में होते हैं, तटस्थ संकेत भी हमारे डर की पुष्टि करते लगते हैं। उसकी गहरी बुद्धि जाग रही है—वह प्रश्न कर रहा है कि परिवार के विरुद्ध हिंसा से जीत क्या सच में 'अच्छी' हो सकती है",
+  "english": "And I see adverse omens, O Kesava. I do not see any good in killing my kinsmen in battle.",
+  "takeaway": {
+   "en": "When you're hurting, everything looks like a bad sign. Pause first.",
+   "hi": "जब मन दुखी हो, तो हर चीज़ बुरा संकेत लगती है। पहले थोड़ा रुको।"
+  },
+  "themes": [],
+  "commentary": "Arjuna now sees bad omens everywhere and cannot imagine any good coming from killing his own people. When we're in emotional turmoil, even neutral signs seem to confirm our fears. His deeper wisdom is awakening—he's questioning whether victory through violence against family can ever be truly 'good.'"
+ },
+ {
+  "id": "1.32",
+  "chapter": 1,
+  "verse": 32,
+  "sanskrit": "न काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च ।\nकिं नो राज्येन गोविन्द किं भोगैर्जीवितेन वा ॥",
+  "transliteration": "na kāṅkṣe vijayaṃ kṛṣṇa na ca rājyaṃ sukhāni ca\nkiṃ no rājyena govinda kiṃ bhogairjīvitena vā",
+  "hindi": "अर्जुन घोषणा करता है कि उसे न विजय चाहिए, न राज्य, न सुख। जीतने का क्या मतलब अगर वह सब खो दो जिसके लिए लड़ रहे थे? यह गहरा एहसास है—कभी-कभी पुरस्कार कीमत के लायक नहीं होता। वह उन्हीं लक्ष्यों पर सवाल उठा रहा है जो उसे यहां लाए",
+  "english": "I desire not victory, O Krishna, nor kingdom, nor pleasures. Of what avail is dominion to us, O Krishna, or pleasures or even life?",
+  "takeaway": {
+   "en": "Before chasing a win, ask what it might cost you.",
+   "hi": "जीत के पीछे भागने से पहले सोचो, इसकी कीमत क्या होगी।"
+  },
+  "themes": [],
+  "commentary": "Arjuna declares he wants neither victory, nor kingdom, nor pleasures. What's the point of winning if it costs you everything you were fighting for? This is a profound realization—sometimes the prize isn't worth the price. He's questioning the very goals that brought him here."
+ },
+ {
+  "id": "1.33",
+  "chapter": 1,
+  "verse": 33,
+  "sanskrit": "येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च ।\nत इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च ॥",
+  "transliteration": "yeṣāmarthe kāṅkṣitaṃ no rājyaṃ bhogāḥ sukhāni ca\nta ime'vasthitā yuddhe prāṇāṃstyaktvā dhanāni ca",
+  "hindi": "जिन लोगों के लिए अर्जुन राज्य और सुख चाहता था, वही युद्ध में मरने को खड़े हैं। वह क्रूर विडंबना समझता है—हम अक्सर 'अपनों के लिए' चीजें पाने की कोशिश करते हैं और पाते हैं कि वही कोशिश उन्हें नुकसान पहुंचाती है। वह सफलता किस काम की जो उन्हीं को नष्ट करे जिनके लिए थी?",
+  "english": "Those for whose sake we desire kingdom, enjoyments and pleasures, stand here in battle, having renounced life and wealth.",
+  "takeaway": {
+   "en": "Success means little if it costs the people you wanted it for.",
+   "hi": "जिनके लिए तुम सब पाना चाहते हो, उन्हें खोकर जीत किस काम की?"
+  },
+  "themes": [],
+  "commentary": "The very people for whom Arjuna wanted kingdom and happiness are standing ready to die in battle. He realizes the cruel irony—we often pursue things 'for our loved ones' only to discover our pursuit itself harms them. What good is success that destroys those we meant to benefit?"
+ },
+ {
+  "id": "1.34",
+  "chapter": 1,
+  "verse": 34,
+  "sanskrit": "आचार्याः पितरः पुत्रास्तथैव च पितामहाः ।\nमातुलाः श्वशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा ॥",
+  "transliteration": "ācāryāḥ pitaraḥ putrāstathaiva ca pitāmahāḥ\nmātulāḥ śvaśurāḥ pautrāḥ śyālāḥ sambandhinastathā",
+  "hindi": "अर्जुन दांव पर लगे रिश्ते गिनाता है—गुरु, पिता, पुत्र, दादा, मामा, ससुर, पोते, साले। मानवीय बंधन की हर श्रेणी उसके सामने शत्रु के रूप में खड़ी है। यह अमूर्त दर्शन नहीं; ये असली रिश्ते हैं जिन्हें काटने को कहा जा रहा है",
+  "english": "Teachers, fathers, sons and also grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law and other relatives,-",
+  "takeaway": {
+   "en": "When choices touch the people you love, of course it hurts.",
+   "hi": "जब फ़ैसले अपनों से जुड़े हों, तो दर्द होना स्वाभाविक है।"
+  },
+  "themes": [],
+  "commentary": "Arjuna lists the relationships at stake—teachers, fathers, sons, grandfathers, uncles, in-laws, grandsons, brothers-in-law. Every category of human bond stands before him as an enemy. This isn't abstract philosophy; these are real relationships being asked to cut."
+ },
+ {
+  "id": "1.35",
+  "chapter": 1,
+  "verse": 35,
+  "sanskrit": "एतान्न हन्तुमिच्छामि घ्नतोऽपि मधुसूदन ।\nअपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते ॥",
+  "transliteration": "etānna hantumicchāmi ghnato'pi madhusūdana\napi trailokyarājyasya hetoḥ kiṃ nu mahīkṛte",
+  "hindi": "वे मुझे मार भी दें, मैं उन्हें नहीं मारूंगा—तीन लोकों के लिए भी नहीं, पृथ्वी की तो बात ही छोड़ो। अर्जुन एक नैतिक रेखा खींचता है जिसे वह परिणाम चाहे जो हो, पार नहीं करेगा। कुछ जीतें पाने लायक नहीं होतीं, कुछ कीमतें बहुत ऊंची होती हैं, भले ही विकल्प खुद का विनाश हो",
+  "english": "These I do not wish to kill, though they kill me, O Krishna, even for the sake of dominion over the three worlds; leave alone killing them for the sake of the earth.",
+  "takeaway": {
+   "en": "Some wins cost too much; you can refuse to pay that price.",
+   "hi": "कुछ जीतें बहुत महँगी होती हैं, तुम वो क़ीमत चुकाने से मना कर सकते हो।"
+  },
+  "themes": [],
+  "commentary": "Even if they kill me, I won't kill them—not for three worlds, let alone this earth. Arjuna draws a moral line he refuses to cross regardless of consequences. There are some victories not worth having, some prices too high to pay, even if the alternative is our own destruction."
+ },
+ {
+  "id": "1.36",
+  "chapter": 1,
+  "verse": 36,
+  "sanskrit": "निहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्जनार्दन ।\nपापमेवाश्रयेदस्मान्हत्वैतानाततायिनः ॥",
+  "transliteration": "nihatya dhārtarāṣṭrānnaḥ kā prītiḥ syājjanārdana\npāpamevāśrayedasmānhatvaitānātatāyinaḥ",
+  "hindi": "धृतराष्ट्र के पुत्रों को मारकर कौन सा सुख मिलेगा? केवल पाप ही लगेगा। अर्जुन पहचानता है कि 'आततायियों' को भी मारना जो दंड के पात्र हैं, खुशी नहीं लाएगा—केवल अपराधबोध लाएगा। बदला और दंड शायद ही वह संतुष्टि देते हैं जो हम सोचते हैं",
+  "english": "By killing these sons of Dhritarashtra, what pleasure can be ours, O Janardana? Only sin will accrue to us from killing these felons.",
+  "takeaway": {
+   "en": "Winning against people you love rarely brings the joy you imagine.",
+   "hi": "अपनों को हराकर जो जीत मिले, उसमें सच्ची खुशी कम ही होती है।"
+  },
+  "themes": [],
+  "commentary": "What joy can come from killing Dhritarashtra's sons? Only sin will follow. Arjuna recognizes that even killing 'felons' who deserve punishment won't bring happiness—it will only bring guilt. Revenge and punishment rarely deliver the satisfaction we imagine they will."
+ },
+ {
+  "id": "1.37",
+  "chapter": 1,
+  "verse": 37,
+  "sanskrit": "तस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्स्वबान्धवान् ।\nस्वजनं हि कथं हत्वा सुखिनः स्याम माधव ॥",
+  "transliteration": "tasmānnārhā vayaṃ hantuṃ dhārtarāṣṭrānsvabāndhavān\nsvajanaṃ hi kathaṃ hatvā sukhinaḥ syāma mādhava",
+  "hindi": "अपने लोगों को मारकर हम कैसे सुखी हो सकते हैं? अर्जुन एक सीधा पर विनाशकारी प्रश्न करता है। कुछ कार्य, भले ही उचित हों, ऐसे घाव छोड़ते हैं जो कभी नहीं भरते। वह समझ रहा है कि 'सही' होना हमेशा अपने किए से शांत होना नहीं है",
+  "english": "Therefore, we should not kill the sons of Dhritarashtra, our relatives; for how can we be happy by killing our own people, O Madhava (Krishna)?",
+  "takeaway": {
+   "en": "Winning against people you love rarely feels like winning.",
+   "hi": "जिन्हें तुम प्यार करते हो, उनसे जीतकर भी सुकून नहीं मिलता।"
+  },
+  "themes": [],
+  "commentary": "How can we be happy after killing our own people? Arjuna poses a simple but devastating question. Some actions, even if justified, leave wounds that never heal. He's realizing that being 'right' doesn't always mean being at peace with what you've done."
+ },
+ {
+  "id": "1.38",
+  "chapter": 1,
+  "verse": 38,
+  "sanskrit": "यद्यप्येते न पश्यन्ति लोभोपहतचेतसः ।\nकुलक्षयकृतं दोषं मित्रद्रोहे च पातकम् ॥",
+  "transliteration": "yadyapyete na paśyanti lobhopahatacetasaḥ\nkulakṣayakṛtaṃ doṣaṃ mitradrohe ca pātakam",
+  "hindi": "वे लोभ से अंधे हैं और कुल विनाश या मित्र द्रोह में कोई गलती नहीं देखते। अर्जुन शत्रु की नैतिक अंधता स्वीकारता है पर इसे अपने कार्यों का औचित्य नहीं बनाता। किसी और की गलती स्वतः हमारी प्रतिक्रिया को सही नहीं बनाती",
+  "english": "Though they, with intelligence overpowered by greed, see no evil in the destruction of families, and no sin in hostility to friends,",
+  "takeaway": {
+   "en": "Someone else's wrong doesn't make your harmful response right.",
+   "hi": "किसी और की गलती तुम्हारे गलत जवाब को सही नहीं बना देती।"
+  },
+  "themes": [],
+  "commentary": "They may be blinded by greed and see no wrong in destroying families or betraying friends. Arjuna acknowledges the enemy's moral blindness but refuses to use it as justification for his own actions. Someone else's wrongdoing doesn't automatically make our response right."
+ },
+ {
+  "id": "1.39",
+  "chapter": 1,
+  "verse": 39,
+  "sanskrit": "कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम् ।\nकुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन ॥",
+  "transliteration": "kathaṃ na jñeyamasmābhiḥ pāpādasmānnivartitum\nkulakṣayakṛtaṃ doṣaṃ prapaśyadbhirjanārdana",
+  "hindi": "पर हम जो बुराई स्पष्ट देख सकते हैं—क्या हमें इस पाप से नहीं हटना चाहिए? अर्जुन तर्क देता है कि जागरूकता जिम्मेदारी लाती है। अगर आप जानते हैं कुछ गलत है और फिर भी करते हैं, तो आप अज्ञान में करने वालों से ज्यादा दोषी हैं। ज्ञान हमें अलग व्यवहार करने के लिए बाध्य करता है",
+  "english": "Why should not we who clearly see evil in the destruction of families, learn to turn away from this sin, O Janardana (Krishna)?",
+  "takeaway": {
+   "en": "When you clearly see the harm, you can choose to step back.",
+   "hi": "जब तुम्हें नुकसान साफ़ दिख रहा हो, तो पीछे हटना भी तुम्हारा चुनाव है।"
+  },
+  "themes": [],
+  "commentary": "But we who can see the evil clearly—shouldn't we turn away from this sin? Arjuna argues that awareness brings responsibility. If you know something is wrong and do it anyway, you're more culpable than those acting in ignorance. Knowledge obligates us to act differently."
+ },
+ {
+  "id": "1.40",
+  "chapter": 1,
+  "verse": 40,
+  "sanskrit": "कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः ।\nधर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत ॥",
+  "transliteration": "kulakṣaye praṇaśyanti kuladharmāḥ sanātanāḥ\ndharme naṣṭe kulaṃ kṛtsnamadharmo'bhibhavatyuta",
+  "hindi": "जब कुल नष्ट होते हैं, उनकी सनातन परंपराएं और धर्म मिट जाते हैं। धर्म के मरने पर अधर्म पूरे वंश को घेर लेता है। अर्जुन युद्धभूमि से परे पीढ़ियों के परिणाम देखता है—हिंसा गिरे हुओं के साथ समाप्त नहीं होती, यह वंशजों में गूंजती है जो अपनी नैतिक नींव खो देते हैं",
+  "english": "In the destruction of a family, the immemorial religious rites of that family perish; on the destruction of spirituality, impiety, indeed, overcomes the whole family.",
+  "takeaway": {
+   "en": "What you break today can echo through the generations after you.",
+   "hi": "आज जो तुम तोड़ते हो, उसकी गूँज आने वाली पीढ़ियों तक जाती है।"
+  },
+  "themes": [],
+  "commentary": "When families are destroyed, their ancient traditions and dharma perish. When dharma dies, adharma overtakes the entire clan. Arjuna sees beyond the battlefield to generational consequences—violence doesn't end with the fallen, it echoes through descendants who lose their moral foundations."
+ },
+ {
+  "id": "1.41",
+  "chapter": 1,
+  "verse": 41,
+  "sanskrit": "अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः ।\nस्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः ॥",
+  "transliteration": "adharmābhibhavātkṛṣṇa praduṣyanti kulastriyaḥ\nstrīṣu duṣṭāsu vārṣṇeya jāyate varṇasaṅkaraḥ",
+  "hindi": "अर्जुन को डर है कि जब परिवार नष्ट होते हैं, स्त्रियां असुरक्षित हो जाती हैं और सामाजिक व्यवस्था टूट जाती है। उसकी विशेष चिंताएं प्राचीन सांस्कृतिक भय दर्शाती हैं, पर गहरा सत्य कायम है: हिंसा अराजकता पैदा करती है जो पीढ़ियों तक फैलती है, सबसे कमजोर को पहले प्रभावित करती है। विनाश सीमित नहीं रहता",
+  "english": "By the prevalence of impiety, O Krishna, the women of the family become corrupt; and , women being corrupted, O Varshenya (descendant of Vrishni), there arises intermingling of castes.",
+  "takeaway": {
+   "en": "Harm rarely stays contained; it reaches the most vulnerable first.",
+   "hi": "नुकसान कभी एक जगह नहीं रुकता, सबसे पहले कमज़ोरों तक पहुँचता है।"
+  },
+  "themes": [],
+  "commentary": "Arjuna fears that when families are destroyed, women become vulnerable and social order breaks down. While his specific concerns reflect ancient cultural anxieties, the deeper truth remains: violence creates chaos that ripples through generations, affecting the most vulnerable first. Destruction doesn't stay contained."
+ },
+ {
+  "id": "1.42",
+  "chapter": 1,
+  "verse": 42,
+  "sanskrit": "सङ्करो नरकायैव कुलघ्नानां कुलस्य च ।\nपतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः ॥",
+  "transliteration": "saṅkaro narakāyaiva kulaghnānāṃ kulasya ca\npatanti pitaro hyeṣāṃ luptapiṇḍodakakriyāḥ",
+  "hindi": "सामाजिक अराजकता आध्यात्मिक परिणाम लाती है—पूर्वज उचित संस्कारों से वंचित, पारिवारिक परंपराएं खोई हुईं। अर्जुन एक श्रृंखला प्रतिक्रिया देखता है जहां हिंसा का एक कृत्य पीढ़ियों में धर्म के पूरे ताने-बाने को उधेड़ देता है। हमारे कार्यों के परिणाम तत्काल दिखने से कहीं आगे तक जाते हैं",
+  "english": "Confusion of castes leads to hell the slayers of the family, for their forefathers fall, deprived of the offerings of rice-ball and water (libations).",
+  "takeaway": {
+   "en": "Your choices ripple further than you can see, even across generations.",
+   "hi": "तुम्हारे फैसलों का असर दूर तक जाता है, आने वाली पीढ़ियों तक भी।"
+  },
+  "themes": [],
+  "commentary": "Social chaos leads to spiritual consequences—ancestors left without proper rites, family traditions lost. Arjuna sees a chain reaction where one act of violence unravels the entire fabric of dharma across generations. Our actions have consequences far beyond what we can immediately see."
+ },
+ {
+  "id": "1.43",
+  "chapter": 1,
+  "verse": 43,
+  "sanskrit": "दोषैरेतैः कुलघ्नानां वर्णसङ्करकारकैः ।\nउत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः ॥",
+  "transliteration": "doṣairetaiḥ kulaghnānāṃ varṇasaṅkarakārakaiḥ\nutsādyante jātidharmāḥ kuladharmāśca śāśvatāḥ",
+  "hindi": "कुल विनाश के ये पाप जाति और परिवार दोनों की सनातन परंपराओं को नष्ट कर देते हैं। अर्जुन को उस नैतिक व्यवस्था के पूर्ण पतन का डर है जिसे निभाने के लिए वह पला-बढ़ा था। जब हम क्रोध में संस्थाओं को नष्ट करते हैं, तो शायद नहीं जानते कि कौन सी स्थिरता खो रहे हैं जब तक वे जा नहीं चुकीं",
+  "english": "By these evil deeds of the destroyers of the family, which cause confusion of castes, the eternal religious rites of the caste and the family are destroyed.",
+  "takeaway": {
+   "en": "Before tearing something down, notice what it quietly holds together.",
+   "hi": "कुछ तोड़ने से पहले देखो, वह चुपचाप क्या संभाले हुए है।"
+  },
+  "themes": [],
+  "commentary": "These sins of family destruction cause the eternal traditions of both caste and family to perish. Arjuna fears the complete collapse of the moral order he was raised to uphold. When we destroy institutions in anger, we may not realize what stabilizing forces we're removing until they're gone."
+ },
+ {
+  "id": "1.44",
+  "chapter": 1,
+  "verse": 44,
+  "sanskrit": "उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन ।\nनरके नियतं वासो भवतीत्यनुशुश्रुम (or नरकेऽनियतं) ॥",
+  "transliteration": "utsannakuladharmāṇāṃ manuṣyāṇāṃ janārdana\nnarake niyataṃ vāso bhavatītyanuśuśruma (or narake'niyataṃ)",
+  "hindi": "हमने सुना है कि जिनका कुलधर्म नष्ट हो जाता है वे अनिश्चित काल तक नरक में रहते हैं। अर्जुन अपनी अनिच्छा के समर्थन में परंपरागत शिक्षा का हवाला देता है। कभी-कभी हम कठिन कार्य से बचने के लिए प्राप्त ज्ञान का उपयोग करते हैं—प्रश्न यह है कि हम बुद्धिमान हैं या केवल भयभीत",
+  "english": "We have heard, O Janardana, that inevitable is the dwelling for an unknown period in hell for those men in whose families the religious practices have been destroyed.",
+  "takeaway": {
+   "en": "Ask yourself honestly: is this wisdom talking, or is it fear?",
+   "hi": "खुद से सच पूछो: यह समझदारी बोल रही है या डर?"
+  },
+  "themes": [],
+  "commentary": "We have heard that those whose family dharma is destroyed dwell in hell indefinitely. Arjuna invokes traditional teaching to support his reluctance. Sometimes we use received wisdom to justify avoiding difficult action—the question is whether we're being wise or simply afraid."
+ },
+ {
+  "id": "1.45",
+  "chapter": 1,
+  "verse": 45,
+  "sanskrit": "अहो बत महत्पापं कर्तुं व्यवसिता वयम् ।\nयद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः ॥",
+  "transliteration": "aho bata mahatpāpaṃ kartuṃ vyavasitā vayam\nyadrājyasukhalobhena hantuṃ svajanamudyatāḥ",
+  "hindi": "हाय! हम कितना बड़ा पाप करने जा रहे हैं—राज्य के लोभ से अपनों को मारना। अर्जुन आखिरकार असलियत बोलता है: यह धर्मयुद्ध नहीं, कर्तव्य के वेश में लोभ है। उसकी आत्म-ईमानदारी पीड़ादायक है पर परिवर्तन के लिए जरूरी है",
+  "english": "Alas! We are involved in a great sin, in that we are prepared to kill our kinsmen, through greed for the pleasures of a kingdom.",
+  "takeaway": {
+   "en": "Pause and honestly ask what's really driving what you're chasing.",
+   "hi": "रुककर ईमानदारी से देखो, तुम्हें असल में क्या दौड़ा रहा है।"
+  },
+  "themes": [],
+  "commentary": "Alas! What a great sin we are about to commit—killing our own kinsmen out of greed for kingdom. Arjuna finally names what's really happening: this isn't a righteous war, it's greed dressed up as duty. His self-honesty is painful but necessary for transformation."
+ },
+ {
+  "id": "1.46",
+  "chapter": 1,
+  "verse": 46,
+  "sanskrit": "यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः ।\nधार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत् ॥",
+  "transliteration": "yadi māmapratīkāramaśastraṃ śastrapāṇayaḥ\ndhārtarāṣṭrā raṇe hanyustanme kṣemataraṃ bhavet",
+  "hindi": "इस पाप से बेहतर है कि मैं निहत्था और बिना प्रतिरोध मर जाऊं। अर्जुन अपनी निराशा की चरम सीमा पर पहुंचता है—जो कार्य गलत मानता है उससे मृत्यु बेहतर। यह साहस नहीं; यह पतन है। फिर भी कभी-कभी नई समझ पाने से पहले हमें तल तक गिरना होता है",
+  "english": "If the sons of Dhritarashtra with weapons in hand should slay me in battle, unresisting and unarmed, that would be better for me.",
+  "takeaway": {
+   "en": "Even your lowest moment can be where new understanding begins.",
+   "hi": "तुम्हारा सबसे टूटा हुआ पल भी नई समझ की शुरुआत बन सकता है।"
+  },
+  "themes": [],
+  "commentary": "Better that I die unarmed and unresisting than commit this sin. Arjuna reaches the extreme of his despair—preferring death to action he believes is wrong. This isn't courage; it's collapse. Yet sometimes we must hit rock bottom before we're ready to receive new understanding."
+ },
+ {
+  "id": "1.47",
+  "chapter": 1,
+  "verse": 47,
+  "sanskrit": "सञ्जय उवाच ।\nएवमुक्त्वार्जुनः सङ्ख्ये रथोपस्थ उपाविशत् ।\nविसृज्य सशरं चापं शोकसंविग्नमानसः ॥",
+  "transliteration": "sañjaya uvāca\nevamuktvārjunaḥ saṅkhye rathopastha upāviśat\nvisṛjya saśaraṃ cāpaṃ śokasaṃvignamānasaḥ",
+  "hindi": "अर्जुन धनुष-बाण फेंककर रथ की सीट पर शोक से अभिभूत बैठ जाता है। महानतम योद्धा पूर्ण पक्षाघात में आ गया है। यह पूर्ण समर्पण का क्षण है—जब हमारे सारे विचार और रणनीतियां विफल हो जाती हैं, और हम आखिरकार कुछ नया सीखने के लिए पर्याप्त खाली होते हैं अध्याय 2 अध्याय 2 को अक्सर \"छोटी गीता\" कहा जाता है — यह अर्जुन की निराशा पर श्रीकृष्ण का पहला पूरा उत्तर है, और आगे आने वाली बहुत-सी बातों का सार भी। वे सबसे पहले शाश्वत आत्मा और नश्वर शरीर का भेद बताते हैं: जो सच में है, वह न कभी जन्म लेता है, न मरता है। फिर वे कर्म की ओर मुड़ते हैं और वह विचार देते हैं जो पूरी गीता की पहचान बनता है — अपना काम करो, पर उसके फल से चिपको मत। वे स्थितप्रज्ञ का वर्णन करते हैं, यानी स्थिर बुद्धि वाला व्यक्ति, जो सुख-दुख, भय या क्रोध से नहीं डगमगाता; और बताते हैं कि अनदेखी इच्छा कैसे क्रोध, भ्रम और विनाश तक ले जाती है। गीता का मनोविज्ञान यहीं है: पूरे मन से कर्म करना और परिणाम को हल्के हाथ से थामना। अगर आप एक ही अध्याय पढ़ें, तो बहुत लोग यहीं से शुरू करते हैं।",
+  "english": "Sanjaya said — Having thus spoken in the midst of the battlefield, Arjuna, casting away his bow and arrow, sat down on the seat of the chariot with his mind overwhelmed with sorrow. The eternal, deathless self",
+  "takeaway": {
+   "en": "सांख्ययोग",
+   "hi": "अध्याय 1 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। सांख्ययोग अध्याय का सार"
+  },
+  "themes": [],
+  "commentary": "Arjuna throws down his bow and arrows and collapses on his chariot seat, overwhelmed by grief. The greatest warrior has been brought to complete paralysis. This is the moment of total surrender—when all our ideas and strategies fail, and we're finally empty enough to learn something new. CHAPTER 2 Chapter 2 is often called the Gita in miniature — Krishna's first full reply to Arjuna's despair, and a summary of much that the rest will unfold. He begins by distinguishing the eternal self (atman) from the perishable body: what is real is never born and never dies. From there he turns to action, introducing the idea that will define the whole text — do your work without clinging to its results. He describes the sthitaprajna, the person of steady wisdom, unshaken by pleasure or pain, fear or anger, and traces how unchecked desire slides into anger, confusion and ruin. This is where the Gita's psychology lives: how to act fully while holding the outcome lightly. If you read only one chapter, many begin here."
+ }
+]

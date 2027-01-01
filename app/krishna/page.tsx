@@ -5,15 +5,14 @@ import { AnimatePresence, motion } from "motion/react";
 import { ChevronRight, RefreshCw } from "lucide-react";
 import KrishnaAvatar from "@/components/KrishnaAvatar";
 import PageHeader from "@/components/PageHeader";
-import { verses } from "@/lib/verses";
+import { randomVerse } from "@/lib/verses";
 import type { Verse } from "@/types/verse";
 
-const STEPS = ["sanskrit", "meaning", "takeaway"] as const;
+type Step = "sanskrit" | "meaning" | "takeaway";
 
-function pickRandom(excludeId?: string): Verse {
-  const pool = verses.length > 1 ? verses.filter((v) => v.id !== excludeId) : verses;
-  return pool[Math.floor(Math.random() * pool.length)];
-}
+/** Not every verse has a takeaway in the source, so Krishna only offers that step when there is one. */
+const stepsFor = (v: Verse | null): Step[] =>
+  v && (v.takeaway.en || v.takeaway.hi) ? ["sanskrit", "meaning", "takeaway"] : ["sanskrit", "meaning"];
 
 export default function KrishnaPage() {
   const [verse, setVerse] = useState<Verse | null>(null);
@@ -21,17 +20,18 @@ export default function KrishnaPage() {
 
   useEffect(() => {
     // Random on the client only, to keep server output deterministic.
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    setVerse(pickRandom());
+    randomVerse().then(setVerse);
   }, []);
 
-  const another = useCallback(() => {
-    setVerse((v) => pickRandom(v?.id));
+  const another = useCallback(async () => {
+    const next = await randomVerse(verse?.id);
+    setVerse(next);
     setStep(0);
-  }, []);
+  }, [verse?.id]);
 
-  const last = step === STEPS.length - 1;
-  const current = STEPS[step];
+  const steps = stepsFor(verse);
+  const last = step === steps.length - 1;
+  const current = steps[step];
 
   return (
     <>
@@ -65,15 +65,15 @@ export default function KrishnaPage() {
                 {current === "meaning" && (
                   <>
                     <p className="text-sm text-fg-muted">It means:</p>
-                    <p className="font-deva leading-relaxed">{verse.hindi}</p>
-                    <p className="leading-relaxed text-fg-muted">{verse.english}</p>
+                    <p className="leading-relaxed">{verse.english}</p>
+                    <p className="font-deva leading-relaxed text-fg-muted">{verse.hindi}</p>
                   </>
                 )}
                 {current === "takeaway" && (
                   <>
                     <p className="text-sm text-fg-muted">For your life today:</p>
-                    <p className="leading-relaxed">{verse.takeaway.en}</p>
-                    <p className="font-deva leading-relaxed text-fg-muted">{verse.takeaway.hi}</p>
+                    {verse.takeaway.en && <p className="leading-relaxed">{verse.takeaway.en}</p>}
+                    {verse.takeaway.hi && <p className="font-deva leading-relaxed text-fg-muted">{verse.takeaway.hi}</p>}
                   </>
                 )}
               </motion.div>
@@ -81,7 +81,7 @@ export default function KrishnaPage() {
 
             <div className="mt-5 flex items-center justify-between gap-3">
               <div className="flex gap-1.5" aria-hidden>
-                {STEPS.map((s, i) => (
+                {steps.map((s, i) => (
                   <span key={s} className={`h-1.5 rounded-full transition-all ${i === step ? "w-6 bg-marigold" : "w-1.5 bg-fg/25"}`} />
                 ))}
               </div>

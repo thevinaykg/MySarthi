@@ -1,0 +1,437 @@
+[
+ {
+  "id": "5.1",
+  "chapter": 5,
+  "verse": 1,
+  "sanskrit": "अर्जुन उवाच ।\nसंन्यासं कर्मणां कृष्ण पुनर्योगं च शंससि ।\nयच्छ्रेय एतयोरेकं तन्मे ब्रूहि सुनिश्चितम् ॥",
+  "transliteration": "arjuna uvāca\nsaṃnyāsaṃ karmaṇāṃ kṛṣṇa punaryogaṃ ca śaṃsasi\nyacchreya etayorekaṃ tanme brūhi suniścitam",
+  "hindi": "अर्जुन वह प्रश्न पूछते हैं जो हममें से कईयों का है: क्या मैं कर्म त्यागूं या उसमें संलग्न रहूं? कृष्ण ने दोनों मार्गों की प्रशंसा की है, जो विरोधाभासी लगता है। यह ईमानदार भ्रम परिचित है—हमें अक्सर मिले-जुले संदेश मिलते हैं कि पीछे हटें या सक्रिय भाग लें",
+  "english": "Arjuna said — Renunciation of actions, O Krishna, Thou praisest, and again Yoga. Tell me conclusively that which is the better of the two.",
+  "takeaway": {
+   "en": "Confused by mixed advice? It's okay to ask for clarity.",
+   "hi": "उलझन में हो तो साफ़ जवाब माँगना बिल्कुल ठीक है।"
+  },
+  "themes": [],
+  "commentary": "Arjuna asks the question many of us have: should I renounce action or engage in it? Krishna has praised both paths, which seems contradictory. This honest confusion is relatable—we often receive mixed messages about whether to withdraw or participate actively."
+ },
+ {
+  "id": "5.2",
+  "chapter": 5,
+  "verse": 2,
+  "sanskrit": "श्रीभगवानुवाच ।\nसंन्यासः कर्मयोगश्च निःश्रेयसकरावुभौ ।\nतयोस्तु कर्मसंन्यासात्कर्मयोगो विशिष्यते ॥",
+  "transliteration": "śrībhagavānuvāca\nsaṃnyāsaḥ karmayogaśca niḥśreyasakarāvubhau\ntayostu karmasaṃnyāsātkarmayogo viśiṣyate",
+  "hindi": "संन्यास और कर्मयोग दोनों परम कल्याण की ओर ले जाते हैं, लेकिन अधिकांश लोगों के लिए कर्मयोग आसान और अधिक व्यावहारिक है। आध्यात्मिक विकास के लिए आपको अपनी जिम्मेदारियां छोड़ने की जरूरत नहीं—वास्तव में, उन्हें सजगता से निभाना बेहतर मार्ग हो सकता है",
+  "english": "The Blessed Lord said — Renunciation and the Yoga of action both lead to the highest bliss; but of the two, the Yoga of action is superior to the renunciation of action.",
+  "takeaway": {
+   "en": "Don't run from your life; growing through it is the better path.",
+   "hi": "ज़िंदगी से भागो मत, उसे निभाते हुए बढ़ना ही बेहतर राह है।"
+  },
+  "themes": [],
+  "commentary": "Both renunciation and engaged action lead to the highest good, but engaged action (karma yoga) is easier and more practical for most people. You don't have to abandon your responsibilities to grow spiritually—in fact, fulfilling them mindfully may be the better path."
+ },
+ {
+  "id": "5.3",
+  "chapter": 5,
+  "verse": 3,
+  "sanskrit": "ज्ञेयः स नित्यसंन्यासी यो न द्वेष्टि न काङ्क्षति ।\nनिर्द्वन्द्वो हि महाबाहो सुखं बन्धात्प्रमुच्यते ॥",
+  "transliteration": "jñeyaḥ sa nityasaṃnyāsī yo na dveṣṭi na kāṅkṣati\nnirdvandvo hi mahābāho sukhaṃ bandhātpramucyate",
+  "hindi": "सच्चे संन्यासी की पहचान बाहरी त्याग से नहीं बल्कि द्वेष और लालसा से मुक्ति से होती है। इन मानसिक क्लेशों के बिना, व्यक्ति आसानी से बंधन पार कर जाता है। असली संन्यास आंतरिक है: आप संसार में रहते हुए भी उससे मुक्त रह सकते हैं जो आमतौर पर लोगों को उलझाता है",
+  "english": "He should be known as a perpetual Sannyasi who neither hates nor desires; for, free from the pairs of opposites, O mighty-armed Arjuna, he is easily set free from bondage.",
+  "takeaway": {
+   "en": "Letting go isn't leaving; it's releasing what you hate and crave.",
+   "hi": "छोड़ना दुनिया से भागना नहीं, नफ़रत और लालसा से मुक्त होना है।"
+  },
+  "themes": [],
+  "commentary": "A true renunciate is known not by external withdrawal but by freedom from hatred and craving. Without these mental afflictions, one easily transcends bondage. Real renunciation is internal: you can live in the world while being free from what typically entangles people."
+ },
+ {
+  "id": "5.4",
+  "chapter": 5,
+  "verse": 4,
+  "sanskrit": "साङ्ख्ययोगौ पृथग्बालाः प्रवदन्ति न पण्डिताः ।\nएकमप्यास्थितः सम्यगुभयोर्विन्दते फलम् ॥",
+  "transliteration": "sāṅkhyayogau pṛthagbālāḥ pravadanti na paṇḍitāḥ\nekamapyāsthitaḥ samyagubhayorvindate phalam",
+  "hindi": "केवल अपरिपक्व लोग ज्ञान और कर्म को अलग मार्ग मानते हैं; ज्ञानी जानते हैं कि दोनों एक ही लक्ष्य तक पहुंचाते हैं। किसी एक में सम्यक रूप से स्थित होने से दोनों का फल मिलता है। सिद्धांत पर बहस बंद करें—एक दृष्टिकोण को पूर्ण हृदय से अपनाएं और सत्य स्वयं प्रकट होगा",
+  "english": "Children, not the wise, speak of knowledge and the Yoga of action or the performance of action as though they are distinct and different; he who is truly established in one obtains the fruits of both.",
+  "takeaway": {
+   "en": "Stop debating which path is right; walk one fully and arrive.",
+   "hi": "कौन-सा रास्ता सही है, इस बहस में मत उलझो; एक को पूरे मन से अपनाओ, मंज़िल मिल जाएगी।"
+  },
+  "themes": [],
+  "commentary": "Only the immature see knowledge and action as separate paths; the wise know they lead to the same goal. Being established in either one properly brings the fruit of both. Stop debating theory—commit to one approach wholeheartedly and the truth will reveal itself."
+ },
+ {
+  "id": "5.5",
+  "chapter": 5,
+  "verse": 5,
+  "sanskrit": "यत्साङ्ख्यैः प्राप्यते स्थानं तद्योगैरपि गम्यते ।\nएकं साङ्ख्यं च योगं च यः पश्यति स पश्यति ॥",
+  "transliteration": "yatsāṅkhyaiḥ prāpyate sthānaṃ tadyogairapi gamyate\nekaṃ sāṅkhyaṃ ca yogaṃ ca yaḥ paśyati sa paśyati",
+  "hindi": "जो स्थान ज्ञानी प्राप्त करते हैं, वही कर्मयोगी भी पहुंचते हैं—अंततः गंतव्य एक ही है। जो इस एकता को देखता है, वही सच में देखता है। मार्ग अलग दिखते हैं, लेकिन शिखर एक है। अपना रास्ता अपने स्वभाव के आधार पर चुनें, अमूर्त श्रेष्ठता के आधार पर नहीं",
+  "english": "That place which is reached by the Sankhyas or the Jnanis is reached by the Yogis (Karma Yogis). He sees, who sees knowledge and the performance of action (Karma Yoga) as one.",
+  "takeaway": {
+   "en": "Thinking deeply or acting wholeheartedly, both paths lead to the same place.",
+   "hi": "गहरी समझ हो या सच्चे मन से किया कर्म, दोनों राहें एक ही मंज़िल तक जाती हैं।"
+  },
+  "themes": [],
+  "commentary": "What knowledge-seekers attain is also reached by those who practice engaged action—they're ultimately the same destination. The person who sees this unity sees truly. The paths may look different, but the summit is one. Choose your route based on your nature, not on abstract superiority."
+ },
+ {
+  "id": "5.6",
+  "chapter": 5,
+  "verse": 6,
+  "sanskrit": "संन्यासस्तु महाबाहो दुःखमाप्तुमयोगतः ।\nयोगयुक्तो मुनिर्ब्रह्म नचिरेणाधिगच्छति ॥",
+  "transliteration": "saṃnyāsastu mahābāho duḥkhamāptumayogataḥ\nyogayukto munirbrahma nacireṇādhigacchati",
+  "hindi": "योग अभ्यास की नींव के बिना सच्चा संन्यास प्राप्त करना कठिन है। अनुशासित साधक शीघ्र परम सत्य तक पहुंचता है। यह व्यावहारिक अंतर्दृष्टि बहस को सुलझाती है: कदम छोड़ने की कोशिश न करें। अभ्यास से अपनी क्षमता बनाएं, और सच्ची अनासक्ति स्वाभाविक रूप से विकसित होगी",
+  "english": "But renunciation, O mighty-armed Arjuna, is hard to attain without Yoga; the Yoga-harmonised sage quickly goes to Brahman.",
+  "takeaway": {
+   "en": "Letting go comes naturally once you've built it through steady practice.",
+   "hi": "सच्चा त्याग अभ्यास से आता है, सीढ़ियाँ छोड़कर नहीं।"
+  },
+  "themes": [],
+  "commentary": "True renunciation is hard to achieve without the foundation of yoga practice. The disciplined practitioner quickly reaches the ultimate truth. This practical insight resolves the debate: don't try to skip steps. Build your capacity through practice, and genuine detachment will naturally develop."
+ },
+ {
+  "id": "5.7",
+  "chapter": 5,
+  "verse": 7,
+  "sanskrit": "योगयुक्तो विशुद्धात्मा विजितात्मा जितेन्द्रियः ।\nसर्वभूतात्मभूतात्मा कुर्वन्नपि न लिप्यते ॥",
+  "transliteration": "yogayukto viśuddhātmā vijitātmā jitendriyaḥ\nsarvabhūtātmabhūtātmā kurvannapi na lipyate",
+  "hindi": "जब आप समझते हैं कि सभी प्राणियों में वही चेतना है, तब आपके कर्म व्यक्तिगत कर्म नहीं बनाते। यह कम करने के बारे में नहीं— विस्तारित जागरूकता से करने के बारे में है। संसार में पूरी तरह संलग्न रहते हुए भी आप अछूते रहते हैं क्योंकि आपकी अलगाव की भावना घुल चुकी है",
+  "english": "He who is devoted to the path of action, whose mind is quite pure, who has conquered the self, who has subdued his senses and who realises his Self as the Self in all beings, though acting, is not tainted.",
+  "takeaway": {
+   "en": "See yourself in everyone, and you can act fully without being stained.",
+   "hi": "जब तुम सबमें खुद को देखते हो, तो कर्म करते हुए भी तुम पर कोई दाग नहीं लगता।"
+  },
+  "themes": [],
+  "commentary": "When you realize that the same consciousness exists in all beings, your actions no longer create personal karma. This isn't about doing less—it's about doing with expanded awareness. Even while fully engaged in the world, you remain untouched because your sense of separation has dissolved."
+ },
+ {
+  "id": "5.8",
+  "chapter": 5,
+  "verse": 8,
+  "sanskrit": "नैव किञ्चित्करोमीति युक्तो मन्येत तत्त्ववित् ।\nपश्यञ्शृण्वन्स्पृशञ्जिघ्रन्नश्नन्गच्छन्स्वपञ्श्वसन् ॥",
+  "transliteration": "naiva kiñcitkaromīti yukto manyeta tattvavit\npaśyañśṛṇvanspṛśañjighrannaśnangacchansvapañśvasan",
+  "hindi": "ज्ञानी देखता, सुनता, स्पर्श करता, सूंघता, खाता, चलता, सोता और सांस लेता है—फिर भी जानता है 'मैं कुछ नहीं करता।' यह इनकार नहीं बल्कि गहरी समझ है: शरीर कार्य करता है, प्रकृति संचालित होती है, लेकिन सच्चा आत्मा असंपृक्त साक्षी है। यह दृष्टिकोण गहन स्वतंत्रता लाता है",
+  "english": "\"I do nothing at all,\" thus would the harmonised knower of Truth think — seeing, hearing, touching, smelling, eating, going, sleeping, breathing.",
+  "takeaway": {
+   "en": "Your senses keep moving; the real you quietly watches, free.",
+   "hi": "इंद्रियाँ अपना काम करती हैं, असली तुम बस शांत साक्षी हो।"
+  },
+  "themes": [],
+  "commentary": "The enlightened person sees, hears, touches, smells, eats, walks, sleeps, and breathes—yet knows 'I do nothing.' This isn't denial but deep understanding: the body functions, nature operates, but the true Self is the uninvolved witness. This perspective brings profound freedom."
+ },
+ {
+  "id": "5.9",
+  "chapter": 5,
+  "verse": 9,
+  "sanskrit": "प्रलपन्विसृजन्गृह्णन्नुन्मिषन्निमिषन्नपि ।\nइन्द्रियाणीन्द्रियार्थेषु वर्तन्त इति धारयन् ॥",
+  "transliteration": "pralapanvisṛjangṛhṇannunmiṣannimiṣannapi\nindriyāṇīndriyārtheṣu vartanta iti dhārayan",
+  "hindi": "बोलना, छोड़ना, पकड़ना, आँखें खोलना और बंद करना—ज्ञानी इन्हें केवल इंद्रियों का अपने विषयों से संवाद समझता है। आप कर्ता नहीं; आप इस प्राकृतिक नृत्य को देखने वाली चेतना हैं। इसे पहचानना हर छोटे कार्य से बोझ हटा देता है",
+  "english": "Speaking, letting go, seizing, opening and closing the eyes — convinced that the senses move among the sense-objects.",
+  "takeaway": {
+   "en": "Let your senses do their work; you can simply watch, unburdened.",
+   "hi": "इंद्रियाँ अपना काम करती हैं, तुम बस शांत होकर देखो।"
+  },
+  "themes": [],
+  "commentary": "Speaking, releasing, grasping, opening and closing the eyes—the wise person understands these as simply senses interacting with their objects. You are not the doer; you are awareness witnessing this natural dance. Recognizing this takes the burden off every small action."
+ },
+ {
+  "id": "5.10",
+  "chapter": 5,
+  "verse": 10,
+  "sanskrit": "ब्रह्मण्याधाय कर्माणि सङ्गं त्यक्त्वा करोति यः ।\nलिप्यते न स पापेन पद्मपत्रमिवाम्भसा ॥",
+  "transliteration": "brahmaṇyādhāya karmāṇi saṅgaṃ tyaktvā karoti yaḥ\nlipyate na sa pāpena padmapatramivāmbhasā",
+  "hindi": "जैसे कमल के पत्ते को पानी गीला नहीं कर सकता, जो सभी कर्म परमात्मा को अर्पित करके आसक्ति छोड़ देता है, वह पाप से अलिप्त रहता है। यह सुंदर छवि दिखाती है कि आप संसार में पूरी तरह रह सकते हैं बिना संसार की नकारात्मकता चिपके—समर्पण और अनासक्ति से",
+  "english": "He who does actions, offering them to Brahman, and abandoning attachment, is not tainted by sin, just as a lotus-leaf is not tainted by water.",
+  "takeaway": {
+   "en": "Offer your work, release the clinging, and stay untouched like a lotus leaf.",
+   "hi": "कर्म अर्पित करो, आसक्ति छोड़ो, कमल के पत्ते-सा अछूते रहो।"
+  },
+  "themes": [],
+  "commentary": "Like a lotus leaf that water cannot wet, one who offers all actions to the Divine and releases attachment remains unstained by sin. This beautiful image shows that you can live fully in the world without the world's negativity sticking to you—through dedication and detachment."
+ },
+ {
+  "id": "5.11",
+  "chapter": 5,
+  "verse": 11,
+  "sanskrit": "कायेन मनसा बुद्ध्या केवलैरिन्द्रियैरपि ।\nयोगिनः कर्म कुर्वन्ति सङ्गं त्यक्त्वात्मशुद्धये ॥",
+  "transliteration": "kāyena manasā buddhyā kevalairindriyairapi\nyoginaḥ karma kurvanti saṅgaṃ tyaktvātmaśuddhaye",
+  "hindi": "योगी अपने शरीर, मन, बुद्धि और इंद्रियों से कर्म करते हैं, लेकिन आसक्ति त्यागकर, उनका उद्देश्य आत्मशुद्धि है। हर कार्य आंतरिक शुद्धि का साधन बन जाता है जब स्वार्थी उद्देश्य के बिना किया जाए। यह सामान्य काम को आध्यात्मिक साधना में बदल देता है",
+  "english": "Yogis, having abandoned attachment, perform actions only by the body, mind, intellect, and even by the senses, for the purification of the self.",
+  "takeaway": {
+   "en": "Work without clinging, and every task quietly makes you clearer inside.",
+   "hi": "बिना मोह के काम करो, तो हर काम तुम्हें भीतर से निर्मल करता है।"
+  },
+  "themes": [],
+  "commentary": "Yogis use their body, mind, intellect, and senses for action, but having abandoned attachment, their purpose is self-purification. Every task becomes a means of inner cleansing when done without selfish motive. This transforms ordinary work into spiritual practice."
+ },
+ {
+  "id": "5.12",
+  "chapter": 5,
+  "verse": 12,
+  "sanskrit": "युक्तः कर्मफलं त्यक्त्वा शान्तिमाप्नोति नैष्ठिकीम् ।\nअयुक्तः कामकारेण फले सक्तो निबध्यते ॥",
+  "transliteration": "yuktaḥ karmaphalaṃ tyaktvā śāntimāpnoti naiṣṭhikīm\nayuktaḥ kāmakāreṇa phale sakto nibadhyate",
+  "hindi": "संतुलित व्यक्ति जो परिणामों की आसक्ति छोड़ता है, स्थायी शांति पाता है, जबकि असंतुलित व्यक्ति, इच्छा से प्रेरित और परिणामों से चिपका, बंध जाता है। यह अंतर स्पष्ट है: शांति इससे आती है कि आप परिणामों से कैसे जुड़ते हैं, न कि परिणामों से",
+  "english": "The united one (the well poised or the harmonised) having abandoned the fruit of action attains to the eternal peace: the non-united only (the unsteady or the unbalanced) impelled by desire, attached to the fruit, is bound.",
+  "takeaway": {
+   "en": "Let go of the outcome, and peace stays; cling, and you're bound.",
+   "hi": "नतीजे की पकड़ छोड़ो, तो शांति टिकती है; जकड़ो, तो बंध जाते हो।"
+  },
+  "themes": [],
+  "commentary": "The balanced person who releases attachment to results attains lasting peace, while the unbalanced one, driven by desire and clinging to outcomes, becomes bound. This contrast is clear: peace comes from how you relate to results, not from the results themselves."
+ },
+ {
+  "id": "5.13",
+  "chapter": 5,
+  "verse": 13,
+  "sanskrit": "सर्वकर्माणि मनसा संन्यस्यास्ते सुखं वशी ।\nनवद्वारे पुरे देही नैव कुर्वन्न कारयन् ॥",
+  "transliteration": "sarvakarmāṇi manasā saṃnyasyāste sukhaṃ vaśī\nnavadvāre pure dehī naiva kurvanna kārayan",
+  "hindi": "संयमी व्यक्ति मानसिक रूप से सभी कर्मों का त्याग करके शरीर—'नौ द्वारों वाली नगरी'—में सुख से रहता है, न अहंकार से कर्म करता न करवाता है। यह आंतरिक संन्यास है: शरीर कार्य करता रहता है, लेकिन आप कर्ता होने के भ्रम से पीछे हट गए हैं",
+  "english": "Mentally renouncing all actions and self-controlled, the embodied one rests happily in the nine-gated city, neither acting nor causing others (body and senses) to act.",
+  "takeaway": {
+   "en": "Let the body do its work; rest inside, free from playing the doer.",
+   "hi": "शरीर को अपना काम करने दो, तुम भीतर शांत होकर सुख से रहो।"
+  },
+  "themes": [],
+  "commentary": "The self-controlled person mentally renounces all actions and rests happily in the body—the 'nine-gated city'—neither acting nor causing action from ego. This is internal renunciation: your body continues functioning, but you've stepped back from the illusion of being the doer."
+ },
+ {
+  "id": "5.14",
+  "chapter": 5,
+  "verse": 14,
+  "sanskrit": "न कर्तृत्वं न कर्माणि लोकस्य सृजति प्रभुः ।\nन कर्मफलसंयोगं स्वभावस्तु प्रवर्तते ॥",
+  "transliteration": "na kartṛtvaṃ na karmāṇi lokasya sṛjati prabhuḥ\nna karmaphalasaṃyogaṃ svabhāvastu pravartate",
+  "hindi": "परमात्मा कर्तृत्व, कर्म या उनके फल नहीं बनाते—प्रकृति यह सब स्वचालित रूप से करती है। परिणामों के लिए ईश्वर को दोष या श्रेय देना वास्तविकता की गलतफहमी है। यह आपको आक्रोश से मुक्त करता है: ब्रह्मांड अपने नियमों से चलता है, दिव्य पक्षपात या दंड से नहीं",
+  "english": "Neither agency nor actions does the Lord create for the world, nor union with the fruits of actions. But it is Nature that acts.",
+  "takeaway": {
+   "en": "Life isn't punishing or favoring you; nature simply runs its course.",
+   "hi": "ज़िंदगी तुम्हें सज़ा या इनाम नहीं दे रही, प्रकृति बस अपना काम करती है।"
+  },
+  "themes": [],
+  "commentary": "The Divine doesn't create doership, actions, or their fruits—nature does all this automatically. Blaming or crediting God for outcomes misunderstands how reality works. This frees you from resentment: the universe operates by its own laws, not by divine favoritism or punishment."
+ },
+ {
+  "id": "5.15",
+  "chapter": 5,
+  "verse": 15,
+  "sanskrit": "नादत्ते कस्यचित्पापं न चैव सुकृतं विभुः ।\nअज्ञानेनावृतं ज्ञानं तेन मुह्यन्ति जन्तवः ॥",
+  "transliteration": "nādatte kasyacitpāpaṃ na caiva sukṛtaṃ vibhuḥ\najñānenāvṛtaṃ jñānaṃ tena muhyanti jantavaḥ",
+  "hindi": "परमात्मा किसी के पाप या पुण्य नहीं लेते—हम भ्रमित हैं क्योंकि अज्ञान हमारी समझ को ढके है। यह गहन है: कोई ब्रह्मांडीय लेखाकार आपको नहीं परख रहा। कर्मों के परिणाम प्राकृतिक नियम से होते हैं, और ज्ञान उदय होने पर भ्रम हटता है",
+  "english": "The Lord takes neither the demerit nor even the merit of any; knowledge is enveloped by ignorance, thereby beings are deluded.",
+  "takeaway": {
+   "en": "Your confusion isn't punishment; it's just a fog that clarity can lift.",
+   "hi": "तुम्हारी उलझन कोई सज़ा नहीं, बस एक धुंध है जो समझ से छँट जाती है।"
+  },
+  "themes": [],
+  "commentary": "The Divine doesn't take on anyone's sins or merits—we're confused because ignorance covers our understanding. This is profound: you're not being judged by a cosmic scorekeeper. The consequences of actions follow natural law, and confusion lifts when knowledge dawns."
+ },
+ {
+  "id": "5.16",
+  "chapter": 5,
+  "verse": 16,
+  "sanskrit": "ज्ञानेन तु तदज्ञानं येषां नाशितमात्मनः ।\nतेषामादित्यवज्ज्ञानं प्रकाशयति तत्परम् ॥",
+  "transliteration": "jñānena tu tadajñānaṃ yeṣāṃ nāśitamātmanaḥ\nteṣāmādityavajjñānaṃ prakāśayati tatparam",
+  "hindi": "जब आत्मज्ञान अज्ञान को नष्ट करता है, ज्ञान परमात्मा को प्रकाशित करता है जैसे सूर्य सब कुछ दिखाता है। यह कुछ नया पाना नहीं बल्कि जो हमेशा था उसे ढकने वाले को हटाना है। आपका सच्चा स्वरूप पहले से प्रकाशमान है; अज्ञान बस एक अस्थायी बादल है",
+  "english": "But to those whose ignorance is destroyed by the knowledge of the Self, like the sun, knowledge reveals the Supreme (Brahman).",
+  "takeaway": {
+   "en": "When confusion clears, the light you already carry shines through.",
+   "hi": "जब भ्रम हटता है, तुम्हारे भीतर का उजाला खुद चमक उठता है।"
+  },
+  "themes": [],
+  "commentary": "When self-knowledge destroys ignorance, wisdom illuminates the Supreme like the sun reveals everything. This isn't gaining something new but removing what obscures what was always there. Your true nature is already luminous; ignorance is just a temporary cloud."
+ },
+ {
+  "id": "5.17",
+  "chapter": 5,
+  "verse": 17,
+  "sanskrit": "तद्बुद्धयस्तदात्मानस्तन्निष्ठास्तत्परायणाः ।\nगच्छन्त्यपुनरावृत्तिं ज्ञाननिर्धूतकल्मषाः ॥",
+  "transliteration": "tadbuddhayastadātmānastanniṣṭhāstatparāyaṇāḥ\ngacchantyapunarāvṛttiṃ jñānanirdhūtakalmaṣāḥ",
+  "hindi": "जिनकी बुद्धि, मन, निष्ठा और परम लक्ष्य सब परमात्मा में स्थित हैं—ज्ञान से शुद्ध—वे अपुनरावृत्ति की स्थिति पाते हैं। पूर्ण संरेखण मायने रखता है: जब आपके भीतर सब कुछ एक ही दिशा में हो, रूपांतरण अपरिवर्तनीय हो जाता है",
+  "english": "Their intellect absorbed in That, their self being That, established in That, with That for their supreme goal, they go whence there is no return, their sins dispelled by knowledge.",
+  "takeaway": {
+   "en": "When your whole heart points one way, real change stays.",
+   "hi": "जब तुम्हारा मन, विचार और लक्ष्य एक ही ओर हों, बदलाव स्थायी हो जाता है।"
+  },
+  "themes": [],
+  "commentary": "Those whose intellect, mind, faith, and ultimate goal are all established in the Divine—purified by knowledge—reach the state of no return. Complete alignment matters: when everything in you points the same direction, transformation becomes irreversible."
+ },
+ {
+  "id": "5.18",
+  "chapter": 5,
+  "verse": 18,
+  "sanskrit": "विद्याविनयसम्पन्ने ब्राह्मणे गवि हस्तिनि ।\nशुनि चैव श्वपाके च पण्डिताः समदर्शिनः ॥",
+  "transliteration": "vidyāvinayasampanne brāhmaṇe gavi hastini\nśuni caiva śvapāke ca paṇḍitāḥ samadarśinaḥ",
+  "hindi": "ज्ञानी विद्वान ब्राह्मण, गाय, हाथी, कुत्ते और चांडाल में एक ही सार देखते हैं। यह मौलिक समानता भेदों को नजरअंदाज करना नहीं बल्कि सभी रूपों में एक चेतना को पहचानना है। ऐसी दृष्टि पूर्वाग्रह को जड़ से मिटा देती है",
+  "english": "Sages look with an equal eye on a Brahmana endowed with learning and humility, on a cow, on an elephant, and even on a dog and an outcaste.",
+  "takeaway": {
+   "en": "Look deeper, and you'll see the same light in everyone.",
+   "hi": "गहराई से देखो, तो हर किसी में वही एक रोशनी दिखेगी।"
+  },
+  "themes": [],
+  "commentary": "The wise see the same essence in a learned scholar, a cow, an elephant, a dog, and an outcast. This radical equality isn't about ignoring differences but recognizing the one consciousness animating all forms. Such vision dissolves prejudice at its root."
+ },
+ {
+  "id": "5.19",
+  "chapter": 5,
+  "verse": 19,
+  "sanskrit": "इहैव तैर्जितः सर्गो येषां साम्ये स्थितं मनः ।\nनिर्दोषं हि समं ब्रह्म तस्माद् ब्रह्मणि ते स्थिताः ॥",
+  "transliteration": "ihaiva tairjitaḥ sargo yeṣāṃ sāmye sthitaṃ manaḥ\nnirdoṣaṃ hi samaṃ brahma tasmād brahmaṇi te sthitāḥ",
+  "hindi": "जिनका मन समता में स्थित है, उन्होंने सृष्टि को ही जीत लिया है। चूंकि ब्रह्म—परम सत्य—निर्दोष और सम है, समभाव में स्थित लोग वास्तव में ब्रह्म में स्थित हैं। आंतरिक संतुलन केवल मानसिक स्वास्थ्य नहीं; यह आध्यात्मिक उपलब्धि है",
+  "english": "Even here (in this world) birth (everything) is overcome by those whose minds rest in equality; Brahman is spotless indeed and equal; therefore they are established in Brahman.",
+  "takeaway": {
+   "en": "A mind at peace with everyone has already found freedom, here and now.",
+   "hi": "जो मन सबको समान देखता है, वह यहीं, अभी मुक्त है।"
+  },
+  "themes": [],
+  "commentary": "Those whose minds rest in equality have conquered creation itself. Since Brahman—the ultimate reality —is flawless and equal, those established in equanimity are actually established in Brahman. Inner balance isn't just psychological health; it's spiritual attainment."
+ },
+ {
+  "id": "5.20",
+  "chapter": 5,
+  "verse": 20,
+  "sanskrit": "न प्रहृष्येत्प्रियं प्राप्य नोद्विजेत्प्राप्य चाप्रियम् ।\nस्थिरबुद्धिरसम्मूढो ब्रह्मविद् ब्रह्मणि स्थितः ॥",
+  "transliteration": "na prahṛṣyetpriyaṃ prāpya nodvijetprāpya cāpriyam\nsthirabuddhirasammūḍho brahmavid brahmaṇi sthitaḥ",
+  "hindi": "ब्रह्मज्ञानी, स्थिर बुद्धि और मोह से मुक्त, न सुखद चीजों से हर्षित होता है न अप्रिय से दुखी। यह भावनात्मक सुन्नता नहीं बल्कि गहन स्थिरता है—आपकी शांति अब परिस्थितियों के अनुकूल होने पर निर्भर नहीं रहती",
+  "english": "Resting in Brahman, with steady intellect and undeluded, the knower of Brahman neither rejoiceth on obtaining what is pleasant nor grieveth on obtaining what is unpleasant.",
+  "takeaway": {
+   "en": "Let your peace stay steady, whether life brings what you want or not.",
+   "hi": "जो चाहा वो मिले या न मिले, तुम्हारा मन शांत और स्थिर रहे।"
+  },
+  "themes": [],
+  "commentary": "The knower of Brahman, with steady intellect and free from delusion, neither rejoices at pleasant things nor grieves at unpleasant ones. This isn't emotional numbness but profound stability—your peace no longer depends on circumstances going your way."
+ },
+ {
+  "id": "5.21",
+  "chapter": 5,
+  "verse": 21,
+  "sanskrit": "बाह्यस्पर्शेष्वसक्तात्मा विन्दत्यात्मनि यत्सुखम् ।\nस ब्रह्मयोगयुक्तात्मा सुखमक्षयमश्नुते ॥",
+  "transliteration": "bāhyasparśeṣvasaktātmā vindatyātmani yatsukham\nsa brahmayogayuktātmā sukhamakṣayamaśnute",
+  "hindi": "जब आप बाहरी संपर्कों से अनासक्त होते हैं, आप स्वयं में सुख पाते हैं। ध्यान से ब्रह्म से जुड़कर, आप अक्षय आनंद अनुभव करते हैं। बाहरी सुख सीमित और अस्थायी हैं; आंतरिक सुख, एक बार पहुंचने पर, कभी खत्म नहीं होता",
+  "english": "With the self unattached to external contacts he finds happiness in the Self; with the self engaged in the meditation of Brahman he attains to the endless happiness.",
+  "takeaway": {
+   "en": "Joy that comes from within you never runs out.",
+   "hi": "जो सुख तुम्हारे भीतर से आता है, वह कभी खत्म नहीं होता।"
+  },
+  "themes": [],
+  "commentary": "When you're not attached to external contacts, you find happiness within yourself. United with Brahman through meditation, you experience inexhaustible joy. External pleasures are limited and temporary; internal happiness, once accessed, never runs out."
+ },
+ {
+  "id": "5.22",
+  "chapter": 5,
+  "verse": 22,
+  "sanskrit": "ये हि संस्पर्शजा भोगा दुःखयोनय एव ते ।\nआद्यन्तवन्तः कौन्तेय न तेषु रमते बुधः ॥",
+  "transliteration": "ye hi saṃsparśajā bhogā duḥkhayonaya eva te\nādyantavantaḥ kaunteya na teṣu ramate budhaḥ",
+  "hindi": "इंद्रिय संपर्क से जन्मे सुख वास्तव में दुख के स्रोत हैं क्योंकि उनका आरंभ और अंत है। ज्ञानी उनमें नहीं फंसते—इसलिए नहीं कि आनंद बुरा है, बल्कि क्योंकि अस्थायी सुखों का पीछा निर्भरता और अनिवार्य निराशा बनाता है",
+  "english": "The enjoyments that are born of contacts are only generators of pain, for they have a beginning and an end, O Arjuna; the wise man does not rejoice in them.",
+  "takeaway": {
+   "en": "Pleasures that begin and end can't hold you; don't build on them.",
+   "hi": "जो सुख आकर चला जाता है, उस पर अपना सहारा मत टिकाओ।"
+  },
+  "themes": [],
+  "commentary": "Pleasures born from sense contact are actually sources of suffering because they have a beginning and an end. The wise don't get caught up in them—not because joy is bad, but because chasing temporary pleasures creates dependency and inevitable disappointment."
+ },
+ {
+  "id": "5.23",
+  "chapter": 5,
+  "verse": 23,
+  "sanskrit": "शक्नोतीहैव यः सोढुं प्राक्शरीरविमोक्षणात् ।\nकामक्रोधोद्भवं वेगं स युक्तः स सुखी नरः ॥",
+  "transliteration": "śaknotīhaiva yaḥ soḍhuṃ prākśarīravimokṣaṇāt\nkāmakrodhodbhavaṃ vegaṃ sa yuktaḥ sa sukhī naraḥ",
+  "hindi": "जो व्यक्ति शरीर छोड़ने से पहले काम और क्रोध के वेगों को सहन कर सकता है, वही सच्चा योगी और सुखी है। यह व्यावहारिक परीक्षा है: क्या आप जीवित रहते हुए इन शक्तिशाली आवेगों को संभाल सकते हैं? यह क्षमता वास्तविक महारत और सच्चे संतोष को परिभाषित करती है",
+  "english": "He who is able, while still here (in this world) to withstand, before the liberation from the body, the impulse born out of desire and anger — he is a Yogi, he is a happy man.",
+  "takeaway": {
+   "en": "Riding out the surge of craving or anger is where real happiness begins.",
+   "hi": "चाह या गुस्से की लहर को थाम लेना ही, तुम्हारी असली खुशी की शुरुआत है।"
+  },
+  "themes": [],
+  "commentary": "The person who can withstand the urges born of desire and anger before leaving the body is truly a yogi and truly happy. This is a practical test: can you manage these powerful impulses while still alive? That capacity defines real mastery and genuine contentment."
+ },
+ {
+  "id": "5.24",
+  "chapter": 5,
+  "verse": 24,
+  "sanskrit": "योऽन्तःसुखोऽन्तरारामस्तथान्तर्ज्योतिरेव यः ।\nस योगी ब्रह्मनिर्वाणं ब्रह्मभूतोऽधिगच्छति ॥",
+  "transliteration": "yo'ntaḥsukho'ntarārāmastathāntarjyotireva yaḥ\nsa yogī brahmanirvāṇaṃ brahmabhūto'dhigacchati",
+  "hindi": "जिसका सुख, आराम और प्रकाश सब भीतर है—वह योगी ब्रह्मरूप होकर पूर्ण मुक्ति पाता है। जो कुछ आप बाहर खोज रहे हैं वह वास्तव में आपके भीतर है। अंतर्मुख होना पलायनवाद नहीं; यह असीमित स्रोत की खोज है",
+  "english": "He who is happy within, who rejoices within, and who is illuminated within, that Yogi attains absolute freedom or Moksha, himself becoming Brahman.",
+  "takeaway": {
+   "en": "When your joy and light come from within, you become truly free.",
+   "hi": "जब तुम्हारा सुख और रोशनी भीतर से आती है, तुम सच में मुक्त हो जाते हो।"
+  },
+  "themes": [],
+  "commentary": "The one whose happiness, delight, and light are all within—that yogi becomes Brahman and attains complete liberation. Everything you're seeking externally actually exists inside you. Turning inward isn't escapism; it's discovering the unlimited source."
+ },
+ {
+  "id": "5.25",
+  "chapter": 5,
+  "verse": 25,
+  "sanskrit": "लभन्ते ब्रह्मनिर्वाणमृषयः क्षीणकल्मषाः ।\nछिन्नद्वैधा यतात्मानः सर्वभूतहिते रताः ॥",
+  "transliteration": "labhante brahmanirvāṇamṛṣayaḥ kṣīṇakalmaṣāḥ\nchinnadvaidhā yatātmānaḥ sarvabhūtahite ratāḥ",
+  "hindi": "ऋषि मोक्ष पाते हैं जिन्होंने पापों को नष्ट किया, संदेह काटे, स्वयं पर विजय पाई, और सभी प्राणियों के कल्याण में रमते हैं। इस संयोजन पर ध्यान दें: आंतरिक शुद्धि और बाहरी करुणा साथ चलती हैं। सच्चा साक्षात्कार स्वाभाविक रूप से दूसरों की देखभाल के रूप में प्रकट होता है",
+  "english": "The sages (Rishis) obtain absolute freedom or Moksha — they whose sins have been destroyed, whose dualities (perception of dualities or experience of the pairs of opposites) are torn asunder, who are self-controlled, and intent on the welfare of all beings.",
+  "takeaway": {
+   "en": "Inner peace grows when you clear your mind and care for everyone.",
+   "hi": "मन साफ़ करो, सबका भला चाहो — यहीं से सच्ची शांति मिलती है।"
+  },
+  "themes": [],
+  "commentary": "Sages attain liberation who have destroyed sins, cut through doubts, mastered themselves, and delight in the welfare of all beings. Notice this combination: inner purification and outer compassion go together. True realization naturally expresses as care for others."
+ },
+ {
+  "id": "5.26",
+  "chapter": 5,
+  "verse": 26,
+  "sanskrit": "कामक्रोधवियुक्तानां यतीनां यतचेतसाम् ।\nअभितो ब्रह्मनिर्वाणं वर्तते विदितात्मनाम् ॥",
+  "transliteration": "kāmakrodhaviyuktānāṃ yatīnāṃ yatacetasām\nabhito brahmanirvāṇaṃ vartate viditātmanām",
+  "hindi": "जो काम और क्रोध से मुक्त, संयमित मन और आत्मज्ञान वाले हैं, उनके लिए मोक्ष चारों ओर विद्यमान है। यह कहीं और पहुंचना नहीं —यह यहीं और अभी उपस्थित है उनके लिए जिन्होंने आंतरिक कार्य किया है। जब आप देखने के लिए तैयार होते हैं, स्वतंत्रता आपको घेरे रहती है",
+  "english": "Absolute freedom (or Brahmic bliss) exists on all sides for those self-controlled ascetics who are free from desire and anger, who have controlled their thoughts and who have realised the Self.",
+  "takeaway": {
+   "en": "Let go of craving and anger, and peace is all around you.",
+   "hi": "चाह और गुस्से को छोड़ दो, सुकून तुम्हारे चारों ओर है।"
+  },
+  "themes": [],
+  "commentary": "For those free from desire and anger, with controlled minds and self-knowledge, liberation exists all around them. It's not somewhere else to reach—it's present here and now for those who have done the inner work. Freedom surrounds you when you're ready to see it."
+ },
+ {
+  "id": "5.27",
+  "chapter": 5,
+  "verse": 27,
+  "sanskrit": "स्पर्शान्कृत्वा बहिर्बाह्यांश्चक्षुश्चैवान्तरे भ्रुवोः ।\nप्राणापानौ समौ कृत्वा नासाभ्यन्तरचारिणौ ॥",
+  "transliteration": "sparśānkṛtvā bahirbāhyāṃścakṣuścaivāntare bhruvoḥ\nprāṇāpānau samau kṛtvā nāsābhyantaracāriṇau",
+  "hindi": "यह श्लोक ध्यान निर्देश शुरू करता है: बाहरी संपर्कों को बाहर रखना, दृष्टि को भौंहों के बीच स्थिर करना, और नासिका से बहती सांस को संतुलित करना। ये व्यावहारिक तकनीकें हैं जो शरीर और मन को गहरे आंतरिक कार्य के लिए तैयार करती हैं",
+  "english": "Shutting out (all) external contacts and fixing the gaze between the eyebrows, equalising the outgoing and incoming breaths moving within the nostrils.",
+  "takeaway": {
+   "en": "Shut out the noise, steady your gaze, and let your breath even out.",
+   "hi": "बाहर का शोर छोड़ो, नज़र को टिकाओ, और साँसों को सम होने दो।"
+  },
+  "themes": [],
+  "commentary": "This verse begins meditation instructions: shutting out external contacts, fixing the gaze between the eyebrows, and balancing the breath flowing through the nostrils. These are practical techniques that prepare the body and mind for deeper inner work."
+ },
+ {
+  "id": "5.28",
+  "chapter": 5,
+  "verse": 28,
+  "sanskrit": "यतेन्द्रियमनोबुद्धिर्मुनिर्मोक्षपरायणः ।\nविगतेच्छाभयक्रोधो यः सदा मुक्त एव सः ॥",
+  "transliteration": "yatendriyamanobuddhirmunirmokṣaparāyaṇaḥ\nvigatecchābhayakrodho yaḥ sadā mukta eva saḥ",
+  "hindi": "इंद्रियों, मन और बुद्धि को संयमित किए, मोक्ष पर केंद्रित, इच्छा, भय और क्रोध से मुक्त—ऐसा मुनि सदा मुक्त है। यह चरम अवस्था का वर्णन है: संपूर्ण आंतरिक तंत्र पर पूर्ण महारत स्थायी स्वतंत्रता लाती है, केवल अस्थायी शांति नहीं",
+  "english": "With the senses, the mind and the intellect (ever) controlled, having liberation as his supreme goal, free from desire, fear and anger — the sage is verily liberated for ever.",
+  "takeaway": {
+   "en": "Master your mind, release craving, fear and anger — and you're free.",
+   "hi": "मन को साध लो, चाह, डर और गुस्सा छोड़ दो — तुम सचमुच मुक्त हो।"
+  },
+  "themes": [],
+  "commentary": "With senses, mind, and intellect controlled, focused on liberation, free from desire, fear, and anger— such a sage is always liberated. This describes the culmination: complete mastery over the entire inner apparatus results in permanent freedom, not just temporary peace."
+ },
+ {
+  "id": "5.29",
+  "chapter": 5,
+  "verse": 29,
+  "sanskrit": "भोक्तारं यज्ञतपसां सर्वलोकमहेश्वरम् ।\nसुहृदं सर्वभूतानां ज्ञात्वा मां शान्तिमृच्छति ॥",
+  "transliteration": "bhoktāraṃ yajñatapasāṃ sarvalokamaheśvaram\nsuhṛdaṃ sarvabhūtānāṃ jñātvā māṃ śāntimṛcchati",
+  "hindi": "परमात्मा को सभी यज्ञों का भोक्ता, सभी लोकों का ईश्वर, और सभी प्राणियों का मित्र जानना शांति लाता है। यह त्रिआयामी समझ ब्रह्मांडीय, सार्वभौमिक और व्यक्तिगत पहलुओं को कवर करती है—ईश्वर आपके अर्पण स्वीकारते हैं, वास्तविकता का संचालन करते हैं, और व्यक्तिगत रूप से आपकी परवाह करते हैं अध्याय 6 यहाँ गीता भीतर की ओर, ध्यान के अभ्यास की ओर मुड़ती है। श्रीकृष्ण व्यावहारिक सलाह देते हैं — स्थिर आसन, भोजन, नींद और प्रयास में संयम, शांत और एकाग्र मन — और उस अनुशासित व्यक्ति का वर्णन करते हैं जिसने अपने आप को शत्रु नहीं, मित्र बना लिया है। लक्ष्य है ऐसा मन, जो बिना हवा वाली जगह में रखे दीपक की लौ जैसा स्थिर हो। जब अर्जुन कहते हैं कि मन को पकड़ना हवा को पकड़ने जितना कठिन है, तो श्रीकृष्ण सहमत होते हैं, पर ज़ोर देते हैं कि अभ्यास और वैराग्य से मन को साधा जा सकता है। और वे भरोसा दिलाते हैं: कोई भी सच्चा प्रयास कभी व्यर्थ नहीं जाता — जो साधक इस जीवन में चूक जाए, वह अगले जीवन में फिर वहीं से राह पकड़ता है।",
+  "english": "He who knows Me as the enjoyer of sacrifices and austerities, the great Lord of all the worlds and the friend of all beings, attains to peace. Stilling the restless mind",
+  "takeaway": {
+   "en": "Peace comes when you know the Lord of everything is your friend. ध्यानयोग",
+   "hi": "जब तुम जान लेते हो कि सबका स्वामी तुम्हारा मित्र है, तब शांति मिलती है। अध्याय 5 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। ध्यानयोग अध्याय का सार"
+  },
+  "themes": [],
+  "commentary": "Knowing the Divine as the receiver of all sacrifices, the Lord of all worlds, and the friend of all beings brings peace. This three-fold understanding covers the cosmic, universal, and personal dimensions— God receives your offerings, governs reality, and cares about you personally. CHAPTER 6 Here the Gita turns inward to the practice of meditation. Krishna gives practical guidance — a steady seat, moderation in food, sleep and effort, a still and one-pointed mind — and describes the disciplined person who has made the self a friend rather than an enemy. The goal is a mind as steady as a lamp in a windless place. When Arjuna protests that the mind is as hard to hold as the wind, Krishna agrees, but insists it can be trained through practice (abhyasa) and non-attachment (vairagya). And he offers reassurance: no sincere effort is ever lost — a seeker who falls short in this life takes up the path again in the next."
+ }
+]

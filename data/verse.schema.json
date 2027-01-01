@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://mysarthi.app/schemas/verse.schema.json",
-  "title": "Bhagavad Gita verse collection",
+  "title": "Bhagavad Gita verses of one chapter (data/verses/NN.json)",
   "type": "array",
   "items": { "$ref": "#/$defs/verse" },
   "$defs": {
@@ -9,7 +9,7 @@
       "type": "object",
       "required": ["en", "hi"],
       "additionalProperties": false,
-      "properties": { "en": { "type": "string", "minLength": 1 }, "hi": { "type": "string", "minLength": 1 } }
+      "properties": { "en": { "type": "string" }, "hi": { "type": "string" } }
     },
     "verse": {
       "type": "object",
@@ -21,9 +21,10 @@
         "verse": { "type": "integer", "minimum": 1, "maximum": 78 },
         "sanskrit": { "type": "string", "description": "Devanagari" },
         "transliteration": { "type": "string", "description": "IAST" },
-        "hindi": { "type": "string" },
-        "english": { "type": "string" },
-        "takeaway": { "$ref": "#/$defs/bilingual" },
+        "hindi": { "type": "string", "description": "Simple Hindi meaning (Gita Daily)" },
+        "english": { "type": "string", "description": "English translation (Swami Sivananda)" },
+        "commentary": { "type": "string", "description": "Optional English explanation (Gita Daily)" },
+        "takeaway": { "$ref": "#/$defs/bilingual", "description": "Empty strings when the source has no takeaway for this verse" },
         "themes": { "type": "array", "items": { "type": "string" } }
       }
     }

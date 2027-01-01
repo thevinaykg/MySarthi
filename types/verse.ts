@@ -10,11 +10,13 @@ export interface Verse {
   sanskrit: string;
   /** IAST transliteration */
   transliteration: string;
-  /** Hindi meaning */
+  /** Simple Hindi meaning */
   hindi: string;
-  /** English meaning */
+  /** English translation */
   english: string;
-  /** Short practical life takeaway */
+  /** Optional longer English explanation */
+  commentary?: string;
+  /** Short practical life takeaway. Both strings are empty when the source has none for this verse. */
   takeaway: Bilingual;
   /** Free-form tags used by games and filtering */
   themes: string[];

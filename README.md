@@ -12,11 +12,15 @@ npm run build
 ```
 
 ## Structure
-- `app/` routes: Home (Daily Darshan), Explore, Krishna (animated teacher), Play, Saved; `manifest.ts` for PWA install
+- `app/` routes: Home (Daily Darshan), Explore (chapters → verse list → verse page), Krishna (animated teacher), Play, Saved; `manifest.ts` for PWA install
 - `components/` AppShell, floating `Navigation` (pill on mobile, side rail on desktop), theme toggle, `VerseCard`
 - `app/globals.css` brand palette (`@theme`), dark/light tokens, and glass utilities: `glass`, `glass-strong`, `glass-glow`, `text-gradient-gold`
-- `types/verse.ts` + `data/verse.schema.json` define the verse schema; `data/verses.json` holds sample verses (2.47, 2.14, 4.7, 6.5, 18.66)
+- `types/verse.ts` + `data/verse.schema.json` define the verse schema; `data/verses/NN.json` holds all 701 verses, one file per chapter
 - `lib/verses.ts`, `lib/chapters.ts` data helpers and metadata for all 18 chapters
 
-## Adding verses
-Append objects to `data/verses.json` following `data/verse.schema.json` (id `"<chapter>.<verse>"`, Devanagari, IAST transliteration, Hindi and English meaning, bilingual takeaway, themes).
+## Verse data
+All 701 verses are in `data/verses/01.json` … `18.json` (schema: `data/verse.schema.json`). `lib/verses.ts` loads a chapter on demand with a dynamic import, so pages only ship the chapters they show.
+
+Sources (from the free Gita Daily e-book PDFs, gitadaily.org): Sanskrit text; English translation by Swami Sivananda (`english`); the one-line "in plain words" takeaway (`takeaway`), Hindi meaning (`hindi`) and English explanation (`commentary`) were written by Gita Daily with the help of AI. 38 verses (mostly scene-setting ones) have no takeaway in the source, so `takeaway` is empty for them and the UI hides it. `transliteration` (IAST) is generated from the Devanagari, except for the 5 original hand-written samples (2.47, 2.14, 4.7, 6.5, 18.66) which keep their own takeaway, themes and transliteration. `themes` is empty for imported verses.
+
+To regenerate from the PDFs see `scripts/import-gita/README.md`.

@@ -20,12 +20,20 @@ export default function VerseCard({ verse, showLife = true }: { verse: Verse; sh
         <p className="font-deva leading-relaxed">{verse.hindi}</p>
         <p className="leading-relaxed text-fg-muted">{verse.english}</p>
       </div>
-      {showLife && (
+      {showLife && (verse.takeaway.en || verse.takeaway.hi) && (
         <div className="rounded-2xl bg-marigold/15 p-4 ring-1 ring-marigold/30">
           <p className="mb-1 text-xs font-semibold tracking-widest text-marigold-light uppercase">Life takeaway</p>
-          <p className="text-sm leading-relaxed">{verse.takeaway.en}</p>
-          <p className="font-deva mt-2 text-sm leading-relaxed text-fg-muted">{verse.takeaway.hi}</p>
+          {verse.takeaway.en && <p className="text-sm leading-relaxed">{verse.takeaway.en}</p>}
+          {verse.takeaway.hi && <p className="font-deva mt-2 text-sm leading-relaxed text-fg-muted">{verse.takeaway.hi}</p>}
         </div>
+      )}
+      {verse.commentary && (
+        <details className="group text-sm">
+          <summary className="cursor-pointer text-xs font-semibold tracking-widest text-marigold-light uppercase select-none">
+            Reflection
+          </summary>
+          <p className="mt-2 leading-relaxed text-fg-muted">{verse.commentary}</p>
+        </details>
       )}
     </motion.article>
   );
