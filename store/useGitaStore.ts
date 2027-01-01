@@ -19,6 +19,14 @@ type Data = {
   streak: { count: number; last: string | null };
   lang: Lang;
   readerPrefs: ReaderPrefs;
+  /** The verse the reader last opened or marked read, for the Home "Continue" card. */
+  lastVerse: string | null;
+  /** Days (YYYY-MM-DD) on which the daily sankalp was done. */
+  sankalpDays: string[];
+  /** Journey id -> completed day numbers (1-based). */
+  journeyDone: Record<string, number[]>;
+  /** Day on which today's challenge was answered. */
+  challengeDay: string | null;
 };
 
 type Actions = {
@@ -29,11 +37,20 @@ type Actions = {
   touchStreak: () => void;
   setLang: (lang: Lang) => void;
   toggleReaderPref: (key: keyof ReaderPrefs) => void;
+  setLastVerse: (id: string) => void;
+  completeSankalp: (day: string) => void;
+  completeJourneyDay: (id: string, day: number) => void;
+  completeChallenge: (day: string) => void;
 };
 
 export type GitaState = Data & Actions & { hydrated: boolean };
 
 export const XP_PER_READ = 5;
+export const XP_SANKALP = 5;
+export const XP_JOURNEY_DAY = 10;
+
+/** Local date as YYYY-MM-DD, the key used for every daily thing. */
+export const todayKey = () => dayKey();
 
 const dayKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 
@@ -76,6 +93,10 @@ export const useGitaStore = create<GitaState>()(
       streak: { count: 0, last: null },
       lang: "sanskrit",
       readerPrefs: DEFAULT_PREFS,
+      lastVerse: null,
+      sankalpDays: [],
+      journeyDone: {},
+      challengeDay: null,
       hydrated: false,
 
       toggleBookmark: (id) => set((s) => ({ bookmarks: s.bookmarks.includes(id) ? s.bookmarks.filter((x) => x !== id) : [id, ...s.bookmarks] })),
@@ -84,6 +105,7 @@ export const useGitaStore = create<GitaState>()(
           const read = s.readIds.includes(id);
           return {
             readIds: read ? s.readIds.filter((x) => x !== id) : [id, ...s.readIds],
+            lastVerse: read ? s.lastVerse : id,
             // Un-reading takes the XP back, so toggling can't be farmed.
             xp: Math.max(0, s.xp + (read ? -XP_PER_READ : XP_PER_READ)),
           };
@@ -98,6 +120,16 @@ export const useGitaStore = create<GitaState>()(
         set({ streak: { count: streak.last === dayKey(y) ? streak.count + 1 : 1, last: today } });
       },
       setLang: (lang) => set({ lang }),
+      setLastVerse: (id) => set((s) => (s.lastVerse === id ? s : { lastVerse: id })),
+      completeSankalp: (day) =>
+        set((s) => (s.sankalpDays.includes(day) ? s : { sankalpDays: [day, ...s.sankalpDays].slice(0, 400), xp: s.xp + XP_SANKALP })),
+      completeJourneyDay: (id, day) =>
+        set((s) => {
+          const done = s.journeyDone[id] ?? [];
+          if (done.includes(day)) return s;
+          return { journeyDone: { ...s.journeyDone, [id]: [...done, day] }, xp: s.xp + XP_JOURNEY_DAY };
+        }),
+      completeChallenge: (day) => set({ challengeDay: day }),
       toggleReaderPref: (key) => set((s) => ({ readerPrefs: { ...s.readerPrefs, [key]: !s.readerPrefs[key] } })),
     }),
     {
@@ -106,7 +138,7 @@ export const useGitaStore = create<GitaState>()(
       storage: createJSONStorage(() => storage),
       // Server and first client render must match, so the saved data is applied after mount (see StoreHydrator).
       skipHydration: true,
-      partialize: ({ bookmarks, readIds, xp, streak, lang, readerPrefs }) => ({ bookmarks, readIds, xp, streak, lang, readerPrefs }),
+      partialize: ({ bookmarks, readIds, xp, streak, lang, readerPrefs, lastVerse, sankalpDays, journeyDone, challengeDay }) => ({ bookmarks, readIds, xp, streak, lang, readerPrefs, lastVerse, sankalpDays, journeyDone, challengeDay }),
       onRehydrateStorage: () => () => useGitaStore.setState({ hydrated: true }),
     },
   ),
