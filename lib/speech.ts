@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { pulseMouth, setMouthMode } from "./mouth";
+import { neuralReady, speakNeural, stopNeural } from "./neuralVoice";
 
 export type SpeechPart = { text: string; lang: "hi-IN" | "en-IN" };
 
@@ -85,37 +86,54 @@ export function useSpeech() {
   const stop = useCallback(() => {
     token.current++;
     if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
+    stopNeural();
     setMouthMode("off");
     setActive(false);
   }, []);
 
-  const speak = useCallback((parts: SpeechPart[]) => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    const synth = window.speechSynthesis;
-    synth.cancel();
-    const mine = ++token.current;
+  const speak = useCallback(async (parts: SpeechPart[]) => {
+    const synth = typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : null;
     const queue = parts.filter((p) => p.text.trim());
     if (!queue.length) return;
-    const voices = synth.getVoices();
-    setMouthMode("synthetic");
+    synth?.cancel();
+    stopNeural();
+    const mine = ++token.current;
+    const alive = () => token.current === mine;
     setActive(true);
-    queue.forEach((part, i) => {
-      const u = new SpeechSynthesisUtterance(part.text);
-      u.lang = part.lang;
-      u.voice = pickVoice(voices, part.lang);
-      u.rate = part.lang === "hi-IN" ? 0.8 : 0.85;
-      u.pitch = 0.85;
-      u.onboundary = () => pulseMouth();
-      const done = () => {
-        if (token.current === mine && i === queue.length - 1) {
-          setMouthMode("off");
-          setActive(false);
+
+    // Speaks one part with the device voice; resolves when it ends. Lip-sync here is the synthetic rhythm.
+    const webSpeech = (part: SpeechPart) =>
+      new Promise<void>((resolve) => {
+        if (!synth) return resolve();
+        setMouthMode("synthetic");
+        const u = new SpeechSynthesisUtterance(part.text);
+        u.lang = part.lang;
+        u.voice = pickVoice(synth.getVoices(), part.lang);
+        u.rate = part.lang === "hi-IN" ? 0.8 : 0.85;
+        u.pitch = 0.85;
+        u.onboundary = () => pulseMouth();
+        u.onend = () => resolve();
+        u.onerror = () => resolve();
+        synth.speak(u);
+      });
+
+    for (const part of queue) {
+      if (!alive()) return;
+      if (part.lang === "en-IN" && neuralReady()) {
+        try {
+          setMouthMode("engine"); // true amplitude lip-sync from the analyser
+          await speakNeural(part.text, alive);
+        } catch {
+          if (alive()) await webSpeech(part); // model failed: fall back to the device voice
         }
-      };
-      u.onend = done;
-      u.onerror = done;
-      synth.speak(u);
-    });
+      } else {
+        await webSpeech(part);
+      }
+    }
+    if (alive()) {
+      setMouthMode("off");
+      setActive(false);
+    }
   }, []);
 
   return { supported, speaking, hasHindiVoice, speak, stop };

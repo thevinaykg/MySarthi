@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Music, SlidersHorizontal, VolumeX } from "lucide-react";
 import { duckMusic, setMusicOn, setMusicVolume, syncMusic, useMusic } from "@/lib/music";
 import { useSpeechActivity } from "@/lib/speech";
+import { loadNeural, setNeuralEnabled, useNeural } from "@/lib/neuralVoice";
 
 /**
  * Floating lofi control: tap the note to mute or unmute, open it for a volume slider.
@@ -13,6 +14,12 @@ export default function AudioControls() {
   const { on, volume } = useMusic();
   const [open, setOpen] = useState(false);
   const speaking = useSpeechActivity();
+  const neural = useNeural();
+
+  useEffect(() => {
+    // Returning visitors who opted in: the model is already in the browser cache, so this is quick.
+    if (neural.enabled && neural.status === "off") void loadNeural().catch(() => {});
+  }, [neural.enabled, neural.status]);
 
   useEffect(() => {
     duckMusic(speaking);
@@ -39,6 +46,14 @@ export default function AudioControls() {
           className="w-24 accent-[var(--color-marigold)]"
         />
       </div>
+      <button
+        onClick={() => void setNeuralEnabled(!neural.enabled)}
+        aria-pressed={neural.enabled}
+        title="Natural English voice (one-time ~90 MB download)"
+        className={`glass h-10 rounded-full px-3 text-xs font-medium transition active:scale-95 ${neural.enabled ? "text-marigold-light" : "text-fg-muted"} ${open ? "" : "hidden sm:block"}`}
+      >
+        {!neural.enabled ? "Natural voice" : neural.status === "loading" ? `Loading ${neural.progress}%` : neural.status === "error" ? "Voice failed" : "Natural voice ✓"}
+      </button>
       <button
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
