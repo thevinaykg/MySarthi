@@ -3,7 +3,7 @@
  *   cached by transformers.js in its own Cache API store) is never touched, so voice caching is unaffected.
  * - Hashed /_next/static assets and icons: cache-first. Pages: network-first with cached / offline fallback.
  */
-const VERSION = "v1";
+const VERSION = "v2";
 const STATIC = `mysarthi-static-${VERSION}`;
 const PAGES = `mysarthi-pages-${VERSION}`;
 const PRECACHE = ["/", "/explore", "/saved", "/krishna", "/play", "/offline", "/icons/icon-192.png", "/icons/icon.svg"];

@@ -1,9 +1,12 @@
 "use client";
 
-import { TapButton } from "@/components/Tap";
 import { useCallback, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { Sparkles } from "lucide-react";
+import Link from "next/link";
+import { HeroAura } from "@/components/AmbientPeacockBackground";
+import SeekButton from "@/components/SeekButton";
+import StreakBar from "@/components/StreakBar";
+import { pulseAmbient } from "@/lib/ambient";
 import KrishnaCenterpiece from "@/components/KrishnaCenterpiece";
 import PageHeader from "@/components/PageHeader";
 import VerseReader from "@/components/VerseReader";
@@ -27,22 +30,23 @@ export default function Home() {
     setVerse(next);
     setIsDaily(false);
     setBusy(false);
+    pulseAmbient();
   }, [verse?.id]);
 
   return (
     <>
       <PageHeader title="Daily Darshan" hi="आज का दर्शन" subtitle="Today's verse, with Krishna's guidance." />
-      <KrishnaCenterpiece speaking={speaking} />
+      <div className="relative">
+        <HeroAura />
+        <KrishnaCenterpiece speaking={speaking} />
+      </div>
 
       <div className="mt-5 flex items-center justify-between gap-3">
-        <p className="text-xs font-semibold tracking-widest text-fg-muted uppercase">{isDaily ? "Verse of the day" : "Guidance for you"}</p>
-        <TapButton
-          onClick={seek}
-          disabled={busy}
-          className="flex h-11 items-center gap-2 rounded-full bg-teal-700 px-5 text-sm font-semibold text-white disabled:opacity-60"
-        >
-          <Sparkles className="size-4" /> Seek Guidance
-        </TapButton>
+        <div>
+          <p className="font-display text-xl">{isDaily ? "Verse of the day" : "Guidance for you"}</p>
+          <StreakBar className="mt-1.5 md:hidden" />
+        </div>
+        <SeekButton onClick={seek} disabled={busy} />
       </div>
 
       <div className="mt-3" aria-live="polite">
@@ -53,15 +57,21 @@ export default function Home() {
               initial={{ opacity: 0, x: 48 }}
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -48 }}
-              transition={{ type: "spring", stiffness: 260, damping: 30 }}
+              transition={{ type: "spring", stiffness: 180, damping: 24 }}
             >
               <VerseReader verse={verse} onSpeakingChange={setSpeaking} />
             </motion.div>
           </AnimatePresence>
         ) : (
-          <div className="glass h-96 animate-pulse" aria-hidden />
+          <div className="glass skeleton h-96" aria-hidden />
         )}
       </div>
+      <p className="mt-6 text-center text-sm text-fg-muted">
+        Prefer a guided lesson?{" "}
+        <Link href="/krishna" className="text-accent underline underline-offset-4">
+          Let Krishna teach you a verse
+        </Link>
+      </p>
     </>
   );
 }

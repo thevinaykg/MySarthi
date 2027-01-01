@@ -8,9 +8,8 @@ import type { Verse } from "@/types/verse";
 const W = 1080;
 const H = 1350;
 const PAD = 90;
-const DEVA = '"Noto Sans Devanagari", "Noto Serif Devanagari", "Kohinoor Devanagari", "Devanagari Sangam MN", "Mangal", sans-serif';
-const SANS = 'ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", "Noto Sans", sans-serif';
-const SERIF = 'ui-serif, "New York", Georgia, "Noto Serif", serif';
+const DEVA = '"Noto Sans Devanagari Variable", "Noto Sans Devanagari", "Noto Serif Devanagari", "Kohinoor Devanagari", "Devanagari Sangam MN", "Mangal", sans-serif';
+const SERIF = '"Instrument Serif", ui-serif, "New York", Georgia, "Noto Serif", serif';
 
 export type CardLang = "en" | "hi";
 
@@ -57,6 +56,12 @@ function drawLines(ctx: Ctx, lines: string[], x: number, y: number, size: number
 
 export async function renderVerseCard(verse: Verse, lang: CardLang): Promise<Blob> {
   // Make sure any system/web fonts are resolved before measuring.
+  if (document.fonts?.load) {
+    await Promise.allSettled([
+      document.fonts.load('400 40px "Instrument Serif"', verse.english),
+      document.fonts.load('500 40px "Noto Sans Devanagari Variable"', verse.sanskrit + verse.hindi),
+    ]);
+  }
   if (document.fonts?.ready) await document.fonts.ready;
 
   const canvas = document.createElement("canvas");
@@ -66,15 +71,16 @@ export async function renderVerseCard(verse: Verse, lang: CardLang): Promise<Blo
   ctx.textBaseline = "alphabetic";
   ctx.textAlign = "center";
 
-  // Background: brand midnight -> twilight with teal and marigold glows.
+  // Background: midnight slate with a quiet teal and lotus glow, like a feather at twilight.
   const bg = ctx.createLinearGradient(0, 0, 0, H);
-  bg.addColorStop(0, "#0b1026");
-  bg.addColorStop(1, "#1b1646");
+  bg.addColorStop(0, "#0f172a");
+  bg.addColorStop(1, "#131b2e");
   ctx.fillStyle = bg;
   ctx.fillRect(0, 0, W, H);
   for (const [cx, cy, r, color] of [
-    [140, 60, 700, "rgba(13,148,136,0.38)"],
-    [W - 60, 200, 620, "rgba(245,158,11,0.24)"],
+    [160, 120, 720, "rgba(43,138,126,0.22)"],
+    [W - 80, H - 140, 640, "rgba(201,140,155,0.12)"],
+    [W - 120, 260, 420, "rgba(233,168,76,0.08)"],
   ] as const) {
     const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, r);
     g.addColorStop(0, color);
@@ -87,28 +93,26 @@ export async function renderVerseCard(verse: Verse, lang: CardLang): Promise<Blo
   const px = 48, py = 48, pw = W - 96, ph = H - 96;
   ctx.beginPath();
   ctx.roundRect(px, py, pw, ph, 56);
-  ctx.fillStyle = "rgba(255,255,255,0.07)";
+  ctx.fillStyle = "rgba(255,255,255,0.045)";
   ctx.fill();
-  ctx.lineWidth = 2;
-  ctx.strokeStyle = "rgba(255,255,255,0.18)";
+  ctx.lineWidth = 1.5;
+  ctx.strokeStyle = "rgba(94,234,212,0.14)";
   ctx.stroke();
 
   const cx = W / 2;
   const textW = W - PAD * 2 - 40;
 
   // Header label.
-  ctx.fillStyle = "#fbbf24";
-  ctx.font = `600 34px ${SANS}`;
-  ctx.letterSpacing = "8px";
-  ctx.fillText(`BHAGAVAD GITA · ${verse.chapter}.${verse.verse}`, cx, 150);
-  ctx.letterSpacing = "0px";
+  ctx.fillStyle = "#e9a84c";
+  ctx.font = `400 46px ${SERIF}`;
+  ctx.fillText(`Bhagavad Gita · ${verse.chapter}.${verse.verse}`, cx, 156);
 
   // Divider.
-  ctx.fillStyle = "rgba(251,191,36,0.6)";
-  ctx.fillRect(cx - 40, 184, 80, 3);
+  ctx.fillStyle = "rgba(233,168,76,0.55)";
+  ctx.fillRect(cx - 40, 188, 80, 2);
 
   // Sanskrit.
-  ctx.fillStyle = "#fdf8ec";
+  ctx.fillStyle = "#f6ebd4";
   const sa = fit(ctx, verse.sanskrit, DEVA, "500", 54, 30, 1.6, textW, 470);
   // Lay the Sanskrit + translation block out first so it can be centred between header and footer.
   const hi = lang === "hi";
@@ -120,33 +124,47 @@ export async function renderVerseCard(verse: Verse, lang: CardLang): Promise<Blo
   const blockH = saH + 90 + tr.lines.length * tr.size * trLh;
   const top = 230 + Math.max(0, (1000 - blockH) / 2);
   ctx.font = `500 ${sa.size}px ${DEVA}`;
-  ctx.fillStyle = "#fdf8ec";
+  ctx.fillStyle = "#f6ebd4";
   const y = drawLines(ctx, sa.lines, cx, top + sa.size * 1.1, sa.size, 1.6);
 
   // Translation (English or Hindi).
   ctx.fillStyle = "rgba(255,255,255,0.22)";
   ctx.fillRect(cx - 120, y + 20, 240, 2);
-  ctx.fillStyle = "rgba(253,248,236,0.92)";
+  ctx.fillStyle = "rgba(246,235,212,0.92)";
   ctx.font = `400 ${tr.size}px ${hi ? DEVA : SERIF}`;
   drawLines(ctx, tr.lines, cx, y + 70 + tr.size * 0.8, tr.size, trLh);
 
   // Footer brand.
-  ctx.fillStyle = "#fbbf24";
+  ctx.fillStyle = "#e9a84c";
   ctx.font = `600 40px ${DEVA}`;
   ctx.textAlign = "right";
   ctx.fillText("सा", cx - 70, H - 96);
   ctx.textAlign = "left";
-  ctx.fillStyle = "rgba(253,248,236,0.75)";
-  ctx.font = `600 30px ${SANS}`;
-  ctx.letterSpacing = "6px";
-  ctx.fillText("MYSARTHI", cx - 40, H - 98);
+  ctx.fillStyle = "rgba(246,235,212,0.75)";
+  ctx.font = `400 40px ${SERIF}`;
+  ctx.fillText("MySarthi", cx - 40, H - 96);
   ctx.textAlign = "center";
-  ctx.letterSpacing = "0px";
 
   return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("Could not render image"))), "image/png"));
 }
 
 export type ShareResult = "shared" | "downloaded" | "cancelled";
+
+function saveBlob(blob: Blob, name: string) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10_000);
+}
+
+/** Always saves the card as a PNG file. */
+export async function downloadVerseCard(verse: Verse, lang: CardLang) {
+  saveBlob(await renderVerseCard(verse, lang), `mysarthi-gita-${verse.chapter}-${verse.verse}.png`);
+}
 
 /** Share the PNG via the Web Share API (files) when the device supports it, else download it. */
 export async function shareVerseCard(verse: Verse, lang: CardLang): Promise<ShareResult> {
@@ -163,13 +181,6 @@ export async function shareVerseCard(verse: Verse, lang: CardLang): Promise<Shar
       // Any other failure: fall through to download.
     }
   }
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = name;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(url), 10_000);
+  saveBlob(blob, name);
   return "downloaded";
 }
