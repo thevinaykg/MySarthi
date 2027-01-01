@@ -70,7 +70,7 @@ export default function ChapterReader({ chapter, verses }: { chapter: number; ve
             return (
               <li key={v.id} id={`v${v.verse}`} className={`glass space-y-3 p-4 transition ${done ? "opacity-70" : ""}`}>
                 <div className="flex items-center justify-between gap-2">
-                  <Link href={`/explore/${chapter}/${v.verse}`} className="text-xs font-semibold tracking-widest text-marigold-light uppercase">
+                  <Link href={`/explore/${chapter}/${v.verse}`} className="text-xs font-semibold tracking-widest text-label uppercase">
                     {chapter}.{v.verse}
                   </Link>
                   <div className="flex items-center gap-1.5">

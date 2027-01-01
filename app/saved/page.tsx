@@ -1,6 +1,5 @@
 "use client";
 
-import { TapButton } from "@/components/Tap";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Download, Heart, Loader2 } from "lucide-react";
@@ -71,7 +70,7 @@ export default function Saved() {
               return (
                 <li key={id} className="glass space-y-3 p-4">
                   <div className="flex items-center justify-between">
-                    <Link href={`/explore/${c}/${n}`} className="text-xs font-semibold tracking-widest text-marigold-light uppercase">
+                    <Link href={`/explore/${c}/${n}`} className="text-xs font-semibold tracking-widest text-label uppercase">
                       Chapter {c} · Verse {n}
                     </Link>
                     <button onClick={() => toggle(id)} aria-label={`Remove ${id} from saved`} className="grid size-10 place-items-center rounded-full bg-fg/10">
