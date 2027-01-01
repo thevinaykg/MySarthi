@@ -1,5 +1,6 @@
 "use client";
 
+import { TapButton } from "@/components/Tap";
 import { useEffect, useState } from "react";
 import { Music, SlidersHorizontal, VolumeX } from "lucide-react";
 import { duckMusic, setMusicOn, setMusicVolume, syncMusic, useMusic } from "@/lib/music";
@@ -46,30 +47,30 @@ export default function AudioControls() {
           className="w-24 accent-[var(--color-marigold)]"
         />
       </div>
-      <button
+      <TapButton
         onClick={() => void setNeuralEnabled(!neural.enabled)}
         aria-pressed={neural.enabled}
         title="Natural English voice (one-time ~90 MB download)"
-        className={`glass h-10 rounded-full px-3 text-xs font-medium transition active:scale-95 ${neural.enabled ? "text-marigold-light" : "text-fg-muted"} ${open ? "" : "hidden sm:block"}`}
+        className={`glass h-10 rounded-full px-3 text-xs font-medium ${neural.enabled ? "text-label" : "text-fg-muted"} ${open ? "" : "hidden sm:block"}`}
       >
         {!neural.enabled ? "Natural voice" : neural.status === "loading" ? `Loading ${neural.progress}%` : neural.status === "error" ? "Voice failed" : "Natural voice ✓"}
-      </button>
-      <button
+      </TapButton>
+      <TapButton
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-label="Music volume"
-        className="glass grid size-10 place-items-center rounded-full text-fg-muted transition active:scale-90 sm:hidden"
+        className="glass grid size-10 place-items-center rounded-full text-fg-muted sm:hidden"
       >
         <SlidersHorizontal className="size-4" />
-      </button>
-      <button
+      </TapButton>
+      <TapButton
         onClick={() => void setMusicOn(!on)}
         aria-pressed={on}
         aria-label={on ? "Mute lofi music" : "Play lofi music"}
-        className={`glass grid size-10 place-items-center rounded-full transition active:scale-90 ${on ? "text-marigold-light" : "text-fg-muted"}`}
+        className={`glass grid size-10 place-items-center rounded-full ${on ? "text-label" : "text-fg-muted"}`}
       >
         {on ? <Music className="size-5" /> : <VolumeX className="size-5" />}
-      </button>
+      </TapButton>
     </div>
   );
 }
