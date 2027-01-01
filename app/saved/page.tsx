@@ -39,7 +39,7 @@ export default function Saved() {
         await downloadVerseCard(v, lang);
         setNotice(`Quote card for ${v.id} saved to your downloads.`);
       } else if ((await shareVerseCard(v, lang)) === "downloaded") {
-        setNotice(`Quote card for ${v.id} saved to your downloads.`);
+        setNotice(`Quote card for ${v.id} saved to your downloads. Its link was copied, so paste it when you share.`);
       }
     } catch {
       setNotice("Could not create the card on this device. Please try again.");

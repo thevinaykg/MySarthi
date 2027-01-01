@@ -6,9 +6,13 @@ import "@fontsource/instrument-serif/400-italic.css";
 import "./globals.css";
 import splash from "@/lib/splash.json";
 import ThemeProvider, { themeInitScript } from "@/components/ThemeProvider";
+import { SITE_URL } from "@/lib/site";
 import AppShell from "@/components/AppShell";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  openGraph: { type: "website", siteName: "MySarthi", title: "MySarthi · Geeta AI", description: "Read the Bhagavad Gita in Hindi and English, play learning games, and learn from Krishna.", url: "/", images: [{ url: "/icons/icon-512.png", width: 512, height: 512 }] },
+  twitter: { card: "summary", title: "MySarthi · Geeta AI" },
   title: { default: "MySarthi · Geeta AI", template: "%s · MySarthi" },
   description: "Read the Bhagavad Gita in Hindi and English, play learning games, and learn from Krishna.",
   applicationName: "MySarthi",

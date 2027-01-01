@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
+import ShareAppButton from "@/components/ShareAppButton";
 import { HeroAura } from "@/components/AmbientPeacockBackground";
 import SeekButton from "@/components/SeekButton";
 import StreakBar from "@/components/StreakBar";
@@ -108,6 +109,8 @@ export default function Home() {
         <Link href="/meditate" className="text-accent underline underline-offset-4">
           One-minute breathing
         </Link>
+        {" · "}
+        <ShareAppButton />
       </p>
     </>
   );
