@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, MotionConfig, motion, useReducedMotion, type Variants } from "motion/react";
 import { ChevronDown, Volume2 } from "lucide-react";
 import BookmarkButton from "@/components/BookmarkButton";
+import ShareVerseButton from "@/components/ShareVerseButton";
 import GoldRipple from "@/components/GoldRipple";
 import PeacockCard from "@/components/PeacockCard";
 import { useGitaStore, type Lang } from "@/store/useGitaStore";
@@ -83,8 +84,8 @@ export default function VerseReader({ verse, onSpeakingChange, showSpeak = true 
     <MotionConfig reducedMotion="user">
       <PeacockCard layout hoverGlow className="glass-strong space-y-5 p-5 sm:p-6">
         <header className="flex items-center justify-between gap-3">
-          <p className="text-sm font-medium text-label">
-            Chapter {verse.chapter} · Verse {verse.verse}
+          <p className="text-sm font-medium whitespace-nowrap text-label">
+            Gita {verse.chapter}.{verse.verse}
           </p>
           <div className="flex items-center gap-1.5">
             {showSpeak && supported && (
@@ -98,6 +99,7 @@ export default function VerseReader({ verse, onSpeakingChange, showSpeak = true 
                 {speaking ? "Stop" : "Listen"}
               </TapButton>
             )}
+            <ShareVerseButton verse={verse} lang={lang === "english" ? "en" : "hi"} />
             <BookmarkButton id={verse.id} />
           </div>
         </header>

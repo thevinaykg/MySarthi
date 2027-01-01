@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import TrackVerse from "@/components/TrackVerse";
 import VerseCard from "@/components/VerseCard";
 import { chapters } from "@/lib/chapters";
 import { getVerse } from "@/lib/verses";
@@ -40,6 +41,7 @@ export default async function VersePage({ params }: Props) {
       <Link href={`/explore/${ch}`} className="mb-3 inline-flex items-center gap-1 text-sm text-fg-muted">
         <ChevronLeft className="size-4" /> Chapter {ch}
       </Link>
+      <TrackVerse id={verse.id} />
       <VerseCard verse={verse} />
       <nav className="mt-4 flex items-center justify-between gap-3 text-sm" aria-label="Verse navigation">
         {prev ? (
