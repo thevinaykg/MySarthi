@@ -37,7 +37,7 @@ export default function KrishnaCenterpiece({ speaking: speakingProp = false, med
   const [imageFailed, setImageFailed] = useState(false);
 
   return (
-    <PeacockCard role="region" aria-label="Krishna" className={`glass-glow ${className}`} data-speaking={speaking}>
+    <PeacockCard tilt hoverGlow role="region" aria-label="Krishna" className={`glass-glow ${className}`} data-speaking={speaking}>
       <motion.div
         className="relative aspect-[4/3] w-full overflow-hidden [container-type:size] sm:aspect-[16/9]"
         animate={reduce ? undefined : { y: [0, -5, 0] }}

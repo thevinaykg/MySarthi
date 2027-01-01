@@ -1,14 +1,15 @@
 "use client";
 
-import { TapButton } from "@/components/Tap";
 import { useCallback, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
-import { Flame, Sparkles } from "lucide-react";
+import { HeroAura } from "@/components/AmbientPeacockBackground";
+import SeekButton from "@/components/SeekButton";
+import StreakBar from "@/components/StreakBar";
+import { pulseAmbient } from "@/lib/ambient";
 import KrishnaCenterpiece from "@/components/KrishnaCenterpiece";
 import PageHeader from "@/components/PageHeader";
 import VerseReader from "@/components/VerseReader";
-import { useProgress } from "@/lib/storage";
 import { randomVerse, verseOfTheDay } from "@/lib/verses";
 import type { Verse } from "@/types/verse";
 
@@ -17,7 +18,6 @@ export default function Home() {
   const [isDaily, setIsDaily] = useState(true);
   const [speaking, setSpeaking] = useState(false);
   const [busy, setBusy] = useState(false);
-  const { xp, streak } = useProgress();
 
   // Computed on the client so it follows the user's local date.
   useEffect(() => {
@@ -30,29 +30,23 @@ export default function Home() {
     setVerse(next);
     setIsDaily(false);
     setBusy(false);
+    pulseAmbient();
   }, [verse?.id]);
 
   return (
     <>
       <PageHeader title="Daily Darshan" hi="आज का दर्शन" subtitle="Today's verse, with Krishna's guidance." />
-      <KrishnaCenterpiece speaking={speaking} />
+      <div className="relative">
+        <HeroAura />
+        <KrishnaCenterpiece speaking={speaking} />
+      </div>
 
       <div className="mt-5 flex items-center justify-between gap-3">
         <div>
           <p className="font-display text-xl">{isDaily ? "Verse of the day" : "Guidance for you"}</p>
-          {streak > 0 && (
-            <p className="mt-0.5 flex items-center gap-1.5 text-sm text-fg-muted">
-              <Flame className="size-4 text-label" aria-hidden /> {streak}-day streak · {xp} XP
-            </p>
-          )}
+          <StreakBar className="mt-1.5 md:hidden" />
         </div>
-        <TapButton
-          onClick={seek}
-          disabled={busy}
-          className="flex h-11 items-center gap-2 rounded-full bg-teal-peacock px-5 text-sm font-medium text-ivory disabled:opacity-60"
-        >
-          <Sparkles className="size-4" /> Seek Guidance
-        </TapButton>
+        <SeekButton onClick={seek} disabled={busy} />
       </div>
 
       <div className="mt-3" aria-live="polite">

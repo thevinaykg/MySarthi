@@ -10,6 +10,10 @@ type Props = Omit<HTMLMotionProps<"div">, "children"> & {
   children?: ReactNode;
   /** Fade and rise into view the first time the card scrolls on screen. */
   reveal?: boolean;
+  /** Gentle 3D tilt (max ±2.5°) that follows the pointer. Fine pointers only. */
+  tilt?: boolean;
+  /** Soft golden glow while hovered. */
+  hoverGlow?: boolean;
 };
 
 /**
@@ -17,7 +21,7 @@ type Props = Omit<HTMLMotionProps<"div">, "children"> & {
  * The pointer position lives in motion values and is written straight into the gradient, so moving the mouse
  * never re-renders React. Touch-only devices and reduced-motion users get a calm static sheen instead.
  */
-export default function PeacockCard({ reveal = false, className = "", children, onPointerMove, onPointerLeave, ...rest }: Props) {
+export default function PeacockCard({ reveal = false, tilt = false, hoverGlow = false, style, className = "", children, onPointerMove, onPointerLeave, ...rest }: Props) {
   const reduce = useReducedMotion();
   const [fine, setFine] = useState(false);
   useEffect(() => {
@@ -35,10 +39,15 @@ export default function PeacockCard({ reveal = false, className = "", children, 
   const sheen = useMotionTemplate`radial-gradient(420px circle at ${x}px ${y}px, rgba(43, 138, 126, 0.16), rgba(233, 168, 76, 0.06) 40%, transparent 75%)`;
   const tracking = fine && !reduce;
 
+  const tiltX = useSpring(0, SPRING);
+  const tiltY = useSpring(0, SPRING);
+
   return (
     <motion.div
       {...rest}
       className={`glass relative isolate overflow-hidden ${className}`}
+      style={tilt && tracking ? { ...style, rotateX: tiltX, rotateY: tiltY, transformPerspective: 900 } : style}
+      whileHover={hoverGlow && !reduce ? { boxShadow: "0 0 44px -14px rgba(233, 168, 76, 0.3)" } : rest.whileHover}
       initial={reveal && !reduce ? { opacity: 0, y: 14 } : undefined}
       whileInView={reveal && !reduce ? { opacity: 1, y: 0 } : undefined}
       viewport={reveal ? { once: true, margin: "0px 0px -8% 0px" } : undefined}
@@ -49,11 +58,17 @@ export default function PeacockCard({ reveal = false, className = "", children, 
         const r = e.currentTarget.getBoundingClientRect();
         mouseX.set(e.clientX - r.left);
         mouseY.set(e.clientY - r.top);
+        if (tilt) {
+          tiltY.set(((e.clientX - r.left) / r.width - 0.5) * 5);
+          tiltX.set(-((e.clientY - r.top) / r.height - 0.5) * 5);
+        }
       }}
       onPointerLeave={(e) => {
         onPointerLeave?.(e);
         mouseX.set(REST.x);
         mouseY.set(REST.y);
+        tiltX.set(0);
+        tiltY.set(0);
       }}
     >
       <motion.span aria-hidden className="pointer-events-none absolute inset-0 -z-10" style={{ background: sheen }} />

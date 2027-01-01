@@ -50,32 +50,39 @@
 
 :root.light, .light {
   color-scheme: light;
-  --bg: #f6ebd4;
-  --fg: #16202e;
-  --fg-muted: rgb(22 32 46 / 0.74);
-  --accent: #1e6f78; /* 4.9:1 on ivory */
-  --accent-2: #8a5a14;
-  --label: #8a5a14; /* 5.3:1 on ivory; gold flips to bronze for contrast */
-  --glass-bg: rgb(255 255 255 / 0.5);
-  --glass-bg-strong: rgb(255 255 255 / 0.7);
-  --glass-border: rgb(30 111 120 / 0.14);
-  --glass-glow: rgb(43 138 126 / 0.14);
-  --backdrop: linear-gradient(180deg, #faf2df 0%, #f0e3c6 100%);
+  --bg: #faf6ee;
+  --fg: #1e293b;
+  --fg-muted: rgb(30 41 59 / 0.72);
+  --accent: #0f766e; /* rich peacock teal, 5.2:1 on cream */
+  --accent-2: #d97706; /* saffron: fills, icons, glows */
+  --label: #b45309; /* saffron deepened for small text: 4.9:1 on cream */
+  --glass-bg: rgb(255 255 255 / 0.7);
+  --glass-bg-strong: rgb(255 255 255 / 0.8);
+  --glass-border: rgb(120 53 15 / 0.1);
+  --glass-glow: rgb(217 119 6 / 0.16);
 }
 
 html {
   background: var(--bg);
   overflow-x: clip;
   -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.5s;
 }
 
 body {
   min-height: 100dvh;
-  background: var(--backdrop) fixed;
+  background: transparent;
   color: var(--fg);
   font-family: var(--font-sans);
   overscroll-behavior-y: none;
+  transition: color 0.5s;
 }
+
+/* Two fixed gradient layers cross-fade on theme change (gradients can't transition directly). */
+.bg-layer-dark { background: linear-gradient(180deg, #0f172a 0%, #131b2e 100%); opacity: 1; transition: opacity 0.5s; }
+.bg-layer-light { background: linear-gradient(180deg, #faf6ee 0%, #f2e9d8 100%); opacity: 0; transition: opacity 0.5s; }
+.light .bg-layer-dark { opacity: 0; }
+.light .bg-layer-light { opacity: 1; }
 
 /* ---------- Liquid-glass utilities ---------- */
 :where(.glass, .glass-strong) { isolation: isolate; }
@@ -86,6 +93,7 @@ body {
   border-radius: var(--radius-glass);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+  transition: background-color 0.5s, border-color 0.5s;
 }
 
 @utility glass-strong {
@@ -94,6 +102,7 @@ body {
   border-radius: var(--radius-glass);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
+  transition: background-color 0.5s, border-color 0.5s;
 }
 
 /* A whisper of teal light around a surface; apply alongside .glass */
@@ -155,5 +164,12 @@ body {
 
 /* The gold-to-teal gradient washes out on ivory; use bronze to teal in the light theme. */
 .light .text-gradient-gold {
-  background-image: linear-gradient(120deg, #8a5a14, #1e6f78);
+  background-image: linear-gradient(120deg, #b45309, #0f766e);
 }
+
+/* Light sweep across a gold/teal fill. */
+@keyframes sweep { from { transform: translateX(-120%); } to { transform: translateX(320%); } }
+@utility shimmer-sweep { animation: sweep 2.8s ease-in-out infinite; }
+/* Fireflies rise the full height of the viewport. */
+@keyframes rise { 0% { transform: translate3d(0, 0, 0); opacity: 0; } 12% { opacity: var(--o, 0.3); } 85% { opacity: var(--o, 0.3); } 100% { transform: translate3d(var(--dx, 24px), -112vh, 0); opacity: 0; } }
+@utility firefly { animation: rise var(--d, 20s) linear var(--delay, 0s) infinite; }
