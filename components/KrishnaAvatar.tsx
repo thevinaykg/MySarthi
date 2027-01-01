@@ -22,7 +22,7 @@ export default function KrishnaAvatar({ speaking = false }: { speaking?: boolean
         [0, 1, 2].map((i) => (
           <motion.span
             key={i}
-            className="absolute top-[42%] right-2 text-xl text-marigold-light"
+            className="absolute top-[42%] right-2 text-xl text-label"
             initial={{ opacity: 0, x: 0, y: 0 }}
             animate={{ opacity: [0, 1, 0], x: 30 + i * 8, y: -70 - i * 20 }}
             transition={{ duration: 2.6, delay: i * 0.8, repeat: Infinity, ease: "easeOut" }}

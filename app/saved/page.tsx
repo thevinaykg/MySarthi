@@ -1,5 +1,6 @@
 "use client";
 
+import { TapButton } from "@/components/Tap";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Download, Heart, Loader2 } from "lucide-react";

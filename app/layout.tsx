@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
+import "@fontsource-variable/plus-jakarta-sans";
+import "@fontsource-variable/noto-sans-devanagari";
 import "./globals.css";
+import splash from "@/lib/splash.json";
 import ThemeProvider, { themeInitScript } from "@/components/ThemeProvider";
 import AppShell from "@/components/AppShell";
 
@@ -7,7 +10,19 @@ export const metadata: Metadata = {
   title: { default: "MySarthi · Geeta AI", template: "%s · MySarthi" },
   description: "Read the Bhagavad Gita in Hindi and English, play learning games, and learn from Krishna.",
   applicationName: "MySarthi",
-  appleWebApp: { capable: true, title: "MySarthi", statusBarStyle: "black-translucent" },
+  appleWebApp: {
+    capable: true,
+    title: "MySarthi",
+    statusBarStyle: "black-translucent",
+    startupImage: splash.map((s) => ({ url: s.url, media: s.media })),
+  },
+  icons: {
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
+  },
   formatDetection: { telephone: false },
 };
 

@@ -1,5 +1,6 @@
 "use client";
 
+import { TapButton } from "@/components/Tap";
 import { useCallback, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { ChevronRight, RefreshCw, Square, Volume2 } from "lucide-react";
@@ -59,18 +60,18 @@ export default function KrishnaPage() {
         <span className="glass absolute -top-2 left-1/2 size-4 -translate-x-1/2 rotate-45 rounded-none! border-r-0! border-b-0!" aria-hidden />
         {verse ? (
           <>
-            <p className="mb-3 text-xs font-semibold tracking-widest text-marigold-light uppercase">
+            <p className="mb-3 text-xs font-semibold tracking-widest text-label uppercase">
               Chapter {verse.chapter} · Verse {verse.verse}
             </p>
             {supported && (
-              <button
+              <TapButton
                 onClick={listen}
                 aria-pressed={speaking}
-                className={`absolute top-4 right-4 flex h-9 items-center gap-1.5 rounded-full px-3 text-sm font-medium transition active:scale-95 ${speaking ? "bg-marigold text-midnight" : "bg-fg/10 text-fg"}`}
+                className={`absolute top-4 right-4 flex h-9 items-center gap-1.5 rounded-full px-3 text-sm font-medium ${speaking ? "bg-marigold text-midnight" : "bg-fg/10 text-fg"}`}
               >
                 {speaking ? <Square className="size-4 fill-current" /> : <Volume2 className="size-4" />}
                 {speaking ? "Stop" : "Listen"}
-              </button>
+              </TapButton>
             )}
             <AnimatePresence mode="wait">
               <motion.div
@@ -112,13 +113,13 @@ export default function KrishnaPage() {
                 ))}
               </div>
               {last ? (
-                <button onClick={() => { stop(); another(); }} className="flex items-center gap-2 rounded-full bg-teal-peacock px-5 py-2.5 text-sm font-semibold text-white transition active:scale-95">
+                <TapButton onClick={() => { stop(); another(); }} className="flex items-center gap-2 rounded-full bg-teal-700 px-5 py-2.5 text-sm font-semibold text-white">
                   <RefreshCw className="size-4" /> Another verse
-                </button>
+                </TapButton>
               ) : (
-                <button onClick={() => { stop(); setStep((s) => s + 1); }} className="flex items-center gap-1 rounded-full bg-marigold px-5 py-2.5 text-sm font-semibold text-midnight transition active:scale-95">
+                <TapButton onClick={() => { stop(); setStep((s) => s + 1); }} className="flex items-center gap-1 rounded-full bg-marigold px-5 py-2.5 text-sm font-semibold text-midnight">
                   Next <ChevronRight className="size-4" />
-                </button>
+                </TapButton>
               )}
             </div>
           </>
