@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mysarthi.app/schemas/verse.schema.json",
+  "title": "Bhagavad Gita verse collection",
+  "type": "array",
+  "items": { "$ref": "#/$defs/verse" },
+  "$defs": {
+    "bilingual": {
+      "type": "object",
+      "required": ["en", "hi"],
+      "additionalProperties": false,
+      "properties": { "en": { "type": "string", "minLength": 1 }, "hi": { "type": "string", "minLength": 1 } }
+    },
+    "verse": {
+      "type": "object",
+      "required": ["id", "chapter", "verse", "sanskrit", "transliteration", "hindi", "english", "takeaway", "themes"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[0-9]{1,2}\\.[0-9]{1,2}$" },
+        "chapter": { "type": "integer", "minimum": 1, "maximum": 18 },
+        "verse": { "type": "integer", "minimum": 1, "maximum": 78 },
+        "sanskrit": { "type": "string", "description": "Devanagari" },
+        "transliteration": { "type": "string", "description": "IAST" },
+        "hindi": { "type": "string" },
+        "english": { "type": "string" },
+        "takeaway": { "$ref": "#/$defs/bilingual" },
+        "themes": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}
