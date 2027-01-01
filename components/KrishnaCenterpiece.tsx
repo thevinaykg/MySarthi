@@ -4,6 +4,8 @@ import { useState, type ReactNode } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion } from "motion/react";
 import KrishnaAvatar from "./KrishnaAvatar";
+import KrishnaMouth from "./KrishnaMouth";
+import { useSpeechActivity } from "@/lib/speech";
 
 /** Fixed positions so server and client render identically (no Math.random). */
 const PARTICLES = Array.from({ length: 16 }, (_, i) => ({
@@ -26,8 +28,11 @@ type Props = {
   className?: string;
 };
 
-export default function KrishnaCenterpiece({ speaking = false, media, imageSrc = "/krishna/krishna.jpg", className = "" }: Props) {
+export default function KrishnaCenterpiece({ speaking: speakingProp = false, media, imageSrc = "/krishna/krishna.jpg", className = "" }: Props) {
   const reduce = useReducedMotion();
+  const global = useSpeechActivity();
+  const speaking = speakingProp || global;
+  const talking = speaking;
   const [imageFailed, setImageFailed] = useState(false);
 
   return (
@@ -45,7 +50,7 @@ export default function KrishnaCenterpiece({ speaking = false, media, imageSrc =
       />
 
       <motion.div
-        className="relative aspect-[4/3] w-full sm:aspect-[16/9]"
+        className="relative aspect-[4/3] w-full overflow-hidden [container-type:size] sm:aspect-[16/9]"
         animate={reduce ? undefined : { y: [0, -5, 0] }}
         transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
       >
@@ -58,15 +63,26 @@ export default function KrishnaCenterpiece({ speaking = false, media, imageSrc =
             </div>
           </div>
         ) : (
-          <Image
-            src={imageSrc}
-            alt="Krishna seated on a golden chariot, gesturing to an open Gita as glowing Sanskrit letters rise"
-            fill
-            priority
-            sizes="(min-width: 768px) 768px, 100vw"
-            className="scale-110 object-cover object-[72%_30%] sm:scale-100 sm:object-center"
-            onError={() => setImageFailed(true)}
-          />
+          /* The stage reproduces object-cover by hand so the mouth overlay can use the artwork's own percentages. */
+          <div
+            className="absolute aspect-[1344/756] [--px:0.72] sm:[--px:0.5]"
+            style={{
+              width: "max(100cqw, calc(100cqh * 1344 / 756))",
+              left: "calc((100cqw - max(100cqw, calc(100cqh * 1344 / 756))) * var(--px))",
+              top: 0,
+            }}
+          >
+            <Image
+              src={imageSrc}
+              alt="Krishna seated on a golden chariot, gesturing to an open Gita as glowing Sanskrit letters rise"
+              fill
+              priority
+              sizes="(min-width: 768px) 768px, 100vw"
+              className="object-cover"
+              onError={() => setImageFailed(true)}
+            />
+            <KrishnaMouth active={talking && !reduce} />
+          </div>
         )}
         {/* Soft fade into the glass below the art */}
         <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-linear-to-t from-midnight/70 to-transparent" />

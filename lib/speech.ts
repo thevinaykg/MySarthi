@@ -1,17 +1,67 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { pulseMouth, setMouthMode } from "./mouth";
 
 export type SpeechPart = { text: string; lang: "hi-IN" | "en-IN" };
 
+/* ---- shared "is Krishna speaking" flag, so the mouth, aura and music ducking all follow one source ---- */
+let activeSpeech = false;
+const subs = new Set<() => void>();
+const setActive = (v: boolean) => {
+  if (activeSpeech === v) return;
+  activeSpeech = v;
+  subs.forEach((s) => s());
+};
+export const useSpeechActivity = () =>
+  useSyncExternalStore(
+    (l) => {
+      subs.add(l);
+      return () => subs.delete(l);
+    },
+    () => activeSpeech,
+    () => false,
+  );
+
 /**
- * Web Speech API wrapper. Available voices vary a lot by device and browser: many desktops have no Hindi
- * voice at all (the browser then falls back to a default voice that may read Devanagari poorly or stay silent),
- * so we expose `hasHindiVoice` for the UI to hint about it.
+ * Picks the least robotic voice the device offers. Neural/"natural" voices (Microsoft Online, Google, Apple
+ * Enhanced/Premium) sound far more human than the default compact ones; among those we lean towards calm male voices.
+ */
+function pickVoice(voices: SpeechSynthesisVoice[], lang: string): SpeechSynthesisVoice | null {
+  const want = lang.toLowerCase();
+  const base = want.slice(0, 2);
+  const score = (v: SpeechSynthesisVoice) => {
+    const vl = v.lang.replace("_", "-").toLowerCase();
+    if (!vl.startsWith(base)) return -1;
+    let s = vl === want ? 3 : 1;
+    const n = v.name.toLowerCase();
+    if (/natural|neural|online|enhanced|premium|siri/.test(n)) s += 6;
+    if (/google/.test(n)) s += 3;
+    if (/madhur|hemant|prabhat|ryan|guy|davis|daniel|george|rishi|aaron|male/.test(n) && !/female/.test(n)) s += 4;
+    if (/compact|espeak/.test(n)) s -= 3;
+    if (v.localService === false) s += 1;
+    return s;
+  };
+  let best: SpeechSynthesisVoice | null = null;
+  let bestScore = -1;
+  for (const v of voices) {
+    const sc = score(v);
+    if (sc > bestScore) {
+      best = v;
+      bestScore = sc;
+    }
+  }
+  return best;
+}
+
+/**
+ * Web Speech wrapper (the fallback engine). Voices vary a lot by device: many desktops have no Hindi voice, so we
+ * expose `hasHindiVoice` for the UI to hint about it. Speech is slowed and pitched down a touch for a calmer,
+ * Krishna-like delivery. Browsers give no access to this audio, so lip-sync uses the synthetic rhythm in mouth.ts.
  */
 export function useSpeech() {
   const [supported, setSupported] = useState(false);
-  const [speaking, setSpeaking] = useState(false);
+  const speaking = useSpeechActivity();
   const [hasHindiVoice, setHasHindiVoice] = useState(true);
   const token = useRef(0);
 
@@ -35,7 +85,8 @@ export function useSpeech() {
   const stop = useCallback(() => {
     token.current++;
     if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
-    setSpeaking(false);
+    setMouthMode("off");
+    setActive(false);
   }, []);
 
   const speak = useCallback((parts: SpeechPart[]) => {
@@ -46,14 +97,20 @@ export function useSpeech() {
     const queue = parts.filter((p) => p.text.trim());
     if (!queue.length) return;
     const voices = synth.getVoices();
-    setSpeaking(true);
+    setMouthMode("synthetic");
+    setActive(true);
     queue.forEach((part, i) => {
       const u = new SpeechSynthesisUtterance(part.text);
       u.lang = part.lang;
-      u.voice = voices.find((v) => v.lang.replace("_", "-").toLowerCase() === part.lang.toLowerCase()) ?? null;
-      u.rate = 0.92;
+      u.voice = pickVoice(voices, part.lang);
+      u.rate = part.lang === "hi-IN" ? 0.8 : 0.85;
+      u.pitch = 0.85;
+      u.onboundary = () => pulseMouth();
       const done = () => {
-        if (token.current === mine && i === queue.length - 1) setSpeaking(false);
+        if (token.current === mine && i === queue.length - 1) {
+          setMouthMode("off");
+          setActive(false);
+        }
       };
       u.onend = done;
       u.onerror = done;

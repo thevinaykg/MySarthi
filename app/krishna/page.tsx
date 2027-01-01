@@ -2,7 +2,8 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { ChevronRight, RefreshCw } from "lucide-react";
+import { ChevronRight, RefreshCw, Square, Volume2 } from "lucide-react";
+import { useSpeech, type SpeechPart } from "@/lib/speech";
 import KrishnaCenterpiece from "@/components/KrishnaCenterpiece";
 import PageHeader from "@/components/PageHeader";
 import { randomVerse } from "@/lib/verses";
@@ -17,6 +18,7 @@ const stepsFor = (v: Verse | null): Step[] =>
 export default function KrishnaPage() {
   const [verse, setVerse] = useState<Verse | null>(null);
   const [step, setStep] = useState(0);
+  const { supported, speaking, speak, stop } = useSpeech();
 
   useEffect(() => {
     // Random on the client only, to keep server output deterministic.
@@ -29,9 +31,23 @@ export default function KrishnaPage() {
     setStep(0);
   }, [verse?.id]);
 
+  useEffect(() => stop, [stop]);
+
   const steps = stepsFor(verse);
   const last = step === steps.length - 1;
   const current = steps[step];
+
+  const listen = () => {
+    if (speaking) return stop();
+    if (!verse) return;
+    const parts: SpeechPart[] =
+      current === "sanskrit"
+        ? [{ text: verse.sanskrit.replace(/\n/g, ", "), lang: "hi-IN" }]
+        : current === "meaning"
+          ? [{ text: verse.hindi, lang: "hi-IN" }, { text: verse.english, lang: "en-IN" }]
+          : [{ text: verse.takeaway.hi, lang: "hi-IN" }, { text: verse.takeaway.en, lang: "en-IN" }];
+    speak(parts);
+  };
 
   return (
     <>
@@ -46,6 +62,16 @@ export default function KrishnaPage() {
             <p className="mb-3 text-xs font-semibold tracking-widest text-marigold-light uppercase">
               Chapter {verse.chapter} · Verse {verse.verse}
             </p>
+            {supported && (
+              <button
+                onClick={listen}
+                aria-pressed={speaking}
+                className={`absolute top-4 right-4 flex h-9 items-center gap-1.5 rounded-full px-3 text-sm font-medium transition active:scale-95 ${speaking ? "bg-marigold text-midnight" : "bg-fg/10 text-fg"}`}
+              >
+                {speaking ? <Square className="size-4 fill-current" /> : <Volume2 className="size-4" />}
+                {speaking ? "Stop" : "Listen"}
+              </button>
+            )}
             <AnimatePresence mode="wait">
               <motion.div
                 key={`${verse.id}-${current}`}
@@ -86,11 +112,11 @@ export default function KrishnaPage() {
                 ))}
               </div>
               {last ? (
-                <button onClick={another} className="flex items-center gap-2 rounded-full bg-teal-peacock px-5 py-2.5 text-sm font-semibold text-white transition active:scale-95">
+                <button onClick={() => { stop(); another(); }} className="flex items-center gap-2 rounded-full bg-teal-peacock px-5 py-2.5 text-sm font-semibold text-white transition active:scale-95">
                   <RefreshCw className="size-4" /> Another verse
                 </button>
               ) : (
-                <button onClick={() => setStep((s) => s + 1)} className="flex items-center gap-1 rounded-full bg-marigold px-5 py-2.5 text-sm font-semibold text-midnight transition active:scale-95">
+                <button onClick={() => { stop(); setStep((s) => s + 1); }} className="flex items-center gap-1 rounded-full bg-marigold px-5 py-2.5 text-sm font-semibold text-midnight transition active:scale-95">
                   Next <ChevronRight className="size-4" />
                 </button>
               )}
