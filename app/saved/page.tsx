@@ -1,5 +1,6 @@
 "use client";
 
+import { TapButton } from "@/components/Tap";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Heart } from "lucide-react";
@@ -35,19 +36,19 @@ export default function Saved() {
             return (
               <li key={id} className="glass flex items-start gap-3 p-4">
                 <Link href={`/explore/${id.split(".")[0]}/${id.split(".")[1]}`} className="min-w-0 flex-1">
-                  <p className="text-xs font-semibold tracking-widest text-marigold-light uppercase">Chapter {id.split(".")[0]} · Verse {id.split(".")[1]}</p>
+                  <p className="text-xs font-semibold tracking-widest text-label uppercase">Chapter {id.split(".")[0]} · Verse {id.split(".")[1]}</p>
                   {v ? (
                     <>
                       <p className="font-deva mt-2 line-clamp-2 whitespace-pre-line">{v.sanskrit}</p>
                       <p className="mt-1 line-clamp-2 text-sm text-fg-muted">{v.english}</p>
                     </>
                   ) : (
-                    <div className="mt-2 h-10 animate-pulse rounded bg-fg/10" aria-hidden />
+                    <div className="mt-2 space-y-2" aria-hidden><div className="skeleton h-4 w-full" /><div className="skeleton h-4 w-2/3" /></div>
                   )}
                 </Link>
-                <button onClick={() => toggle(id)} aria-label={`Remove ${id} from saved`} className="grid size-10 shrink-0 place-items-center rounded-full bg-fg/10">
+                <TapButton onClick={() => toggle(id)} aria-label={`Remove ${id} from saved`} className="grid size-10 shrink-0 place-items-center rounded-full bg-fg/10">
                   <Heart className="size-5 fill-rose-500 text-rose-500" />
-                </button>
+                </TapButton>
               </li>
             );
           })}

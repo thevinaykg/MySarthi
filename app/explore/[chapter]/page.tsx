@@ -32,7 +32,7 @@ export default async function ChapterPage({ params }: Props) {
         {verses.map((v) => (
           <li key={v.id}>
             <Link href={`/explore/${n}/${v.verse}`} className="glass flex gap-3 p-4 transition active:scale-[0.99]">
-              <span className="font-display w-9 shrink-0 text-sm font-semibold text-marigold-light">{v.verse}</span>
+              <span className="font-display w-9 shrink-0 text-sm font-semibold text-label">{v.verse}</span>
               <div className="min-w-0">
                 <p className="font-deva truncate text-base">{v.sanskrit.split("\n")[0]}</p>
                 <p className="mt-0.5 line-clamp-2 text-sm text-fg-muted">{v.takeaway.en || v.english}</p>
