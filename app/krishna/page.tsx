@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { ChevronRight, RefreshCw, Square, Volume2 } from "lucide-react";
 import { useSpeech, type SpeechPart } from "@/lib/speech";
 import KrishnaCenterpiece from "@/components/KrishnaCenterpiece";
+import PeacockCard from "@/components/PeacockCard";
 import PageHeader from "@/components/PageHeader";
 import { randomVerse } from "@/lib/verses";
 import type { Verse } from "@/types/verse";
@@ -55,12 +56,10 @@ export default function KrishnaPage() {
       <PageHeader title="Krishna" hi="कृष्ण" subtitle="Let Krishna teach you a verse." />
       <KrishnaCenterpiece />
 
-      <div className="glass glass-glow relative mt-6 min-h-64 p-6" aria-live="polite">
-        {/* Speech bubble tail */}
-        <span className="glass absolute -top-2 left-1/2 size-4 -translate-x-1/2 rotate-45 rounded-none! border-r-0! border-b-0!" aria-hidden />
+      <PeacockCard className="relative mt-6 min-h-64 p-6" aria-live="polite">
         {verse ? (
           <>
-            <p className="mb-3 text-xs font-semibold tracking-widest text-label uppercase">
+            <p className="mb-3 text-sm font-medium text-label">
               Chapter {verse.chapter} · Verse {verse.verse}
             </p>
             {supported && (
@@ -113,20 +112,20 @@ export default function KrishnaPage() {
                 ))}
               </div>
               {last ? (
-                <TapButton onClick={() => { stop(); another(); }} className="flex items-center gap-2 rounded-full bg-teal-700 px-5 py-2.5 text-sm font-semibold text-white">
+                <TapButton onClick={() => { stop(); another(); }} className="flex items-center gap-2 rounded-full bg-teal-peacock px-5 py-2.5 text-sm font-medium text-ivory">
                   <RefreshCw className="size-4" /> Another verse
                 </TapButton>
               ) : (
-                <TapButton onClick={() => { stop(); setStep((s) => s + 1); }} className="flex items-center gap-1 rounded-full bg-marigold px-5 py-2.5 text-sm font-semibold text-midnight">
+                <TapButton onClick={() => { stop(); setStep((s) => s + 1); }} className="flex items-center gap-1 rounded-full bg-marigold px-5 py-2.5 text-sm font-medium text-midnight">
                   Next <ChevronRight className="size-4" />
                 </TapButton>
               )}
             </div>
           </>
         ) : (
-          <div className="h-48 animate-pulse" aria-hidden />
+          <div className="skeleton h-48" aria-hidden />
         )}
-      </div>
+      </PeacockCard>
     </>
   );
 }

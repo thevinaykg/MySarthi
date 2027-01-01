@@ -82,7 +82,7 @@ export default function KrishnaAvatar({ speaking = false }: { speaking?: boolean
         </motion.g>
 
         {/* Tilak */}
-        <path d="M120 96 v12" stroke="#fdf8ec" strokeWidth="3" strokeLinecap="round" />
+        <path d="M120 96 v12" stroke="#f6ebd4" strokeWidth="3" strokeLinecap="round" />
         {/* Eyes (blink) */}
         {[100, 140].map((cx) => (
           <motion.ellipse
@@ -91,7 +91,7 @@ export default function KrishnaAvatar({ speaking = false }: { speaking?: boolean
             cy="124"
             rx="6"
             ry="7"
-            fill="#0b1026"
+            fill="#0f172a"
             style={{ originX: `${cx}px`, originY: "124px" }}
             animate={reduce ? undefined : { scaleY: [1, 1, 0.08, 1, 1] }}
             transition={reduce ? undefined : { duration: 4.5, repeat: Infinity, times: [0, 0.9, 0.94, 0.98, 1] }}
@@ -100,7 +100,7 @@ export default function KrishnaAvatar({ speaking = false }: { speaking?: boolean
         {/* Smile / speaking mouth */}
         <motion.path
           d="M106 144 Q120 156 134 144"
-          stroke="#fdf8ec"
+          stroke="#f6ebd4"
           strokeWidth="3.5"
           fill="none"
           strokeLinecap="round"

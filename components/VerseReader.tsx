@@ -3,16 +3,17 @@
 import { TapButton } from "@/components/Tap";
 import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, MotionConfig, motion } from "motion/react";
-import { ChevronDown, Heart, Square, Volume2 } from "lucide-react";
-import { useBookmarks } from "@/lib/storage";
+import { ChevronDown, Square, Volume2 } from "lucide-react";
+import BookmarkButton from "@/components/BookmarkButton";
+import PeacockCard from "@/components/PeacockCard";
+import { useGitaStore, type Lang } from "@/store/useGitaStore";
 import { useSpeech, type SpeechPart } from "@/lib/speech";
 import type { Verse } from "@/types/verse";
 
-type Lang = "sa" | "hi" | "en" | "both";
 const TABS: { id: Lang; label: string }[] = [
-  { id: "sa", label: "Sanskrit" },
-  { id: "hi", label: "Hindi" },
-  { id: "en", label: "English" },
+  { id: "sanskrit", label: "Sanskrit" },
+  { id: "hindi", label: "Hindi" },
+  { id: "english", label: "English" },
   { id: "both", label: "Both" },
 ];
 
@@ -60,23 +61,21 @@ type Props = {
   /** Lets a parent (e.g. the Krishna centerpiece) pulse while the verse is read aloud. */
   onSpeakingChange?: (speaking: boolean) => void;
   showSpeak?: boolean;
-  defaultLang?: Lang;
 };
 
-export default function VerseReader({ verse, reveal = true, onSpeakingChange, showSpeak = true, defaultLang = "sa" }: Props) {
-  const [lang, setLang] = useState<Lang>(defaultLang);
+export default function VerseReader({ verse, reveal = true, onSpeakingChange, showSpeak = true }: Props) {
+  const lang = useGitaStore((st) => st.lang);
+  const setLang = useGitaStore((st) => st.setLang);
   const [typing, setTyping] = useState(reveal);
   const [open, setOpen] = useState(false);
-  const { isBookmarked, toggle } = useBookmarks();
   const { supported, speaking, hasHindiVoice, speak, stop } = useSpeech();
-  const saved = isBookmarked(verse.id);
 
   useEffect(() => onSpeakingChange?.(speaking), [speaking, onSpeakingChange]);
   useEffect(() => stop, [stop]);
 
-  const showSa = lang === "sa";
-  const showHi = lang === "hi" || lang === "both";
-  const showEn = lang === "en" || lang === "both";
+  const showSa = lang === "sanskrit";
+  const showHi = lang === "hindi" || lang === "both";
+  const showEn = lang === "english" || lang === "both";
   const { takeaway } = verse;
   const lifeEn = takeaway.en || verse.commentary || "";
   const lifeHi = takeaway.hi;
@@ -90,16 +89,16 @@ export default function VerseReader({ verse, reveal = true, onSpeakingChange, sh
   const listen = () => {
     if (speaking) return stop();
     const parts: SpeechPart[] = [];
-    if (lang !== "en") parts.push({ text: verse.hindi, lang: "hi-IN" });
-    if (lang !== "hi") parts.push({ text: verse.english, lang: "en-IN" });
+    if (lang !== "english") parts.push({ text: verse.hindi, lang: "hi-IN" });
+    if (lang !== "hindi") parts.push({ text: verse.english, lang: "en-IN" });
     speak(parts);
   };
 
   return (
     <MotionConfig reducedMotion="user">
-      <motion.article layout className="glass glass-strong glass-glow space-y-5 p-5 sm:p-6">
+      <PeacockCard layout className="glass-strong space-y-5 p-5 sm:p-6">
         <header className="flex items-center justify-between gap-3">
-          <p className="text-xs font-semibold tracking-widest text-label uppercase">
+          <p className="text-sm font-medium text-label">
             Chapter {verse.chapter} · Verse {verse.verse}
           </p>
           <div className="flex items-center gap-1.5">
@@ -113,16 +112,7 @@ export default function VerseReader({ verse, reveal = true, onSpeakingChange, sh
                 {speaking ? "Stop" : "Listen"}
               </TapButton>
             )}
-            <motion.button
-              type="button"
-              onClick={() => toggle(verse.id)}
-              whileTap={{ scale: 0.8 }}
-              aria-pressed={saved}
-              aria-label={saved ? "Remove bookmark" : "Bookmark this verse"}
-              className="grid size-10 place-items-center rounded-full bg-fg/10"
-            >
-              <Heart className={`size-5 transition-colors ${saved ? "fill-rose-500 text-rose-500" : "text-fg"}`} />
-            </motion.button>
+            <BookmarkButton id={verse.id} />
           </div>
         </header>
 
@@ -130,7 +120,7 @@ export default function VerseReader({ verse, reveal = true, onSpeakingChange, sh
         <div
           role="tablist"
           aria-label="Language"
-          className="relative grid grid-cols-4 rounded-full bg-fg/10 p-1"
+          className="relative grid grid-cols-4 rounded-full bg-fg/[0.07] p-1"
           onKeyDown={(e) => {
             const i = TABS.findIndex((t) => t.id === lang);
             const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
@@ -153,7 +143,7 @@ export default function VerseReader({ verse, reveal = true, onSpeakingChange, sh
               className={`relative z-10 h-9 rounded-full text-sm font-medium transition-colors ${lang === t.id ? "text-midnight" : "text-fg-muted"}`}
             >
               {lang === t.id && (
-                <motion.span layoutId={`pill-${verse.id}`} className="absolute inset-0 -z-10 rounded-full bg-marigold" transition={{ type: "spring", stiffness: 420, damping: 34 }} />
+                <motion.span layoutId={`pill-${verse.id}`} className="absolute inset-0 -z-10 rounded-full bg-marigold" transition={{ type: "spring", stiffness: 180, damping: 24 }} />
               )}
               {t.label}
             </TapButton>
@@ -185,16 +175,16 @@ export default function VerseReader({ verse, reveal = true, onSpeakingChange, sh
           </motion.div>
         </AnimatePresence>
 
-        {showSpeak && supported && !hasHindiVoice && (lang === "hi" || lang === "both" || lang === "sa") && (
+        {showSpeak && supported && !hasHindiVoice && (lang !== "english") && (
           <p className="text-xs text-fg-muted">This device has no Hindi voice installed, so Hindi may be read poorly. English works everywhere.</p>
         )}
 
         {hasLife && (
-          <div className="rounded-2xl bg-marigold/15 ring-1 ring-marigold/30">
+          <div className="rounded-2xl bg-marigold/[0.08]">
             <TapButton
               onClick={() => setOpen((o) => !o)}
               aria-expanded={open}
-              className="flex min-h-12 w-full items-center justify-between px-4 text-left text-sm font-semibold tracking-wide text-label"
+              className="flex min-h-12 w-full items-center justify-between px-4 text-left text-sm font-medium text-label"
             >
               Practical Life Meaning
               <ChevronDown className={`size-5 transition-transform ${open ? "rotate-180" : ""}`} />
@@ -209,15 +199,15 @@ export default function VerseReader({ verse, reveal = true, onSpeakingChange, sh
                   className="overflow-hidden"
                 >
                   <div className="space-y-2 px-4 pb-4 text-sm leading-relaxed">
-                    {lang !== "en" && lifeHi && <p lang="hi" className="font-deva">{lifeHi}</p>}
-                    {(lang !== "hi" || !lifeHi) && lifeEn && <p>{lifeEn}</p>}
+                    {lang !== "english" && lifeHi && <p lang="hi" className="font-deva">{lifeHi}</p>}
+                    {(lang !== "hindi" || !lifeHi) && lifeEn && <p>{lifeEn}</p>}
                   </div>
                 </motion.div>
               )}
             </AnimatePresence>
           </div>
         )}
-      </motion.article>
+      </PeacockCard>
     </MotionConfig>
   );
 }

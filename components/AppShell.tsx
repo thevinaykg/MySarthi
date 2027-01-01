@@ -3,11 +3,15 @@ import ThemeToggle from "./ThemeToggle";
 import AudioControls from "./AudioControls";
 import PageTransition from "./PageTransition";
 import ServiceWorker from "./ServiceWorker";
+import StoreHydrator from "./StoreHydrator";
+import AmbientBackground from "./AmbientBackground";
 
 export default function AppShell({ children }: { children: React.ReactNode }) {
   return (
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-marigold focus:px-4 focus:py-2 focus:text-midnight">Skip to content</a>
+      <AmbientBackground />
+      <StoreHydrator />
       <ServiceWorker />
       <Navigation />
       <AudioControls />

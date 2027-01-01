@@ -3,13 +3,12 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "motion/react";
-import { BookOpenText, Bookmark, Gamepad2, Sparkles, Sun, type LucideIcon } from "lucide-react";
+import { BookOpenText, Bookmark, Gamepad2, Sun, type LucideIcon } from "lucide-react";
 import ThemeToggle from "./ThemeToggle";
 
 export const tabs: { href: string; label: string; hi: string; icon: LucideIcon }[] = [
   { href: "/", label: "Home", hi: "मुख्य", icon: Sun },
   { href: "/explore", label: "Explore", hi: "अध्याय", icon: BookOpenText },
-  { href: "/krishna", label: "Krishna", hi: "कृष्ण", icon: Sparkles },
   { href: "/play", label: "Play", hi: "खेल", icon: Gamepad2 },
   { href: "/saved", label: "Saved", hi: "सहेजे", icon: Bookmark },
 ];
@@ -25,10 +24,10 @@ export default function Navigation() {
   return (
     <>
       {/* Desktop side rail */}
-      <aside className="fixed inset-y-4 left-4 z-40 hidden w-24 flex-col items-center justify-between py-6 glass-strong glass-glow md:flex">
+      <aside className="fixed inset-y-4 left-4 z-40 hidden w-24 flex-col items-center justify-between rounded-glass border border-teal-300/10 bg-bg/85 py-6 backdrop-blur-xl md:flex">
         <Link href="/" className="flex flex-col items-center gap-1" aria-label="MySarthi home">
           <span className="font-deva text-2xl text-gradient-gold">सा</span>
-          <span className="text-[10px] font-semibold tracking-widest text-fg-muted uppercase">Sarthi</span>
+          <span className="text-[11px] font-medium text-fg-muted">Sarthi</span>
         </Link>
 
         <nav aria-label="Primary" className="flex flex-col gap-2">
@@ -44,8 +43,8 @@ export default function Navigation() {
                 {active && (
                   <motion.span
                     layoutId="rail-pill"
-                    className="absolute inset-0 rounded-2xl bg-teal-peacock/25 ring-1 ring-teal-peacock-light/50"
-                    transition={{ type: "spring", stiffness: 500, damping: 38 }}
+                    className="absolute inset-0 rounded-2xl bg-teal-peacock/35"
+                    transition={{ type: "spring", stiffness: 180, damping: 24 }}
                   />
                 )}
                 <Icon className={`relative size-5 ${active ? "text-accent" : "text-fg-muted"}`} />
@@ -63,7 +62,7 @@ export default function Navigation() {
         aria-label="Primary"
         className="safe-bottom fixed inset-x-0 bottom-0 z-40 flex justify-center px-4 md:hidden"
       >
-        <ul className="glass-strong glass-glow flex w-full max-w-sm items-center justify-between rounded-full! p-1.5">
+        <ul className="flex w-full max-w-sm items-center justify-between rounded-full border border-teal-300/10 bg-bg/85 p-1.5 backdrop-blur-xl">
           {tabs.map(({ href, label, icon: Icon }) => {
             const active = isActive(pathname, href);
             return (
@@ -76,8 +75,8 @@ export default function Navigation() {
                   {active && (
                     <motion.span
                       layoutId="pill"
-                      className="absolute inset-0 rounded-full bg-teal-peacock/30 ring-1 ring-teal-peacock-light/50"
-                      transition={{ type: "spring", stiffness: 500, damping: 38 }}
+                      className="absolute inset-0 rounded-full bg-teal-peacock/35"
+                      transition={{ type: "spring", stiffness: 180, damping: 24 }}
                     />
                   )}
                   <Icon className={`relative size-5 ${active ? "text-accent" : "text-fg-muted"}`} />

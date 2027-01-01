@@ -2,14 +2,16 @@
 
 /* ---------- Brand palette ---------- */
 @theme {
-  --color-teal-peacock: #0d9488;
-  --color-teal-peacock-light: #2dd4bf;
-  --color-marigold: #f59e0b;
-  --color-marigold-light: #fbbf24;
-  --color-midnight: #0b1026;
-  --color-twilight: #1b1646;
-  --color-ivory: #fdf8ec;
-  --color-parchment: #f6ecd6;
+  --color-teal-peacock: #1e6f78;
+  --color-teal-peacock-light: #5fc0b2;
+  --color-emerald: #2b8a7e;
+  --color-marigold: #e9a84c;
+  --color-marigold-light: #f0bf78;
+  --color-lotus: #c98c9b;
+  --color-midnight: #0f172a;
+  --color-twilight: #131b2e;
+  --color-ivory: #f6ebd4;
+  --color-parchment: #f6ebd4;
 
   /* Semantic tokens, swapped by theme (see :root / .light below) */
   --color-bg: var(--bg);
@@ -23,52 +25,47 @@
   --font-deva: var(--font-deva-stack);
   --font-display: var(--font-display-stack);
 
-  --radius-glass: 1.75rem;
-  --shadow-glass: 0 8px 32px -8px rgb(0 0 0 / 0.45), inset 0 1px 0 0 rgb(255 255 255 / 0.12);
+  --radius-glass: 1.5rem;
+  --shadow-glass: none;
 }
 
 /* ---------- Themes ---------- */
 :root {
   color-scheme: dark;
-  --bg: #0b1026;
-  --fg: #fdf8ec;
-  --fg-muted: rgb(253 248 236 / 0.68);
-  --accent: #2dd4bf;
-  --accent-2: #fbbf24;
-  --label: #fbbf24;
-  --glass-bg: rgb(255 255 255 / 0.07);
-  --glass-bg-strong: rgb(255 255 255 / 0.12);
-  --glass-border: rgb(255 255 255 / 0.16);
-  --glass-glow: rgb(45 212 191 / 0.35);
-  --backdrop:
-    radial-gradient(60rem 40rem at 15% -10%, rgb(13 148 136 / 0.35), transparent 60%),
-    radial-gradient(50rem 40rem at 100% 10%, rgb(245 158 11 / 0.22), transparent 60%),
-    linear-gradient(180deg, #0b1026 0%, #1b1646 100%);
+  --bg: #0f172a;
+  --fg: #f6ebd4;
+  --fg-muted: rgb(246 235 212 / 0.7);
+  --accent: #5fc0b2;
+  --accent-2: #e9a84c;
+  --label: #e9a84c;
+  --glass-bg: rgb(255 255 255 / 0.04);
+  --glass-bg-strong: rgb(255 255 255 / 0.06);
+  --glass-border: rgb(94 234 212 / 0.1);
+  --glass-glow: rgb(43 138 126 / 0.18);
+  --backdrop: linear-gradient(180deg, #0f172a 0%, #131b2e 100%);
   --font-sans-stack: "Plus Jakarta Sans Variable", "Noto Sans Devanagari Variable", ui-rounded, system-ui, -apple-system, "Segoe UI", "Noto Sans", sans-serif;
   --font-deva-stack: "Noto Sans Devanagari Variable", "Noto Sans Devanagari", "Noto Serif Devanagari", "Kohinoor Devanagari", "Mangal", sans-serif;
-  --font-display-stack: ui-serif, "New York", Georgia, "Noto Serif", serif;
+  --font-display-stack: "Instrument Serif", ui-serif, "New York", Georgia, "Noto Serif", serif;
 }
 
-.light {
+:root.light, .light {
   color-scheme: light;
-  --bg: #fdf8ec;
-  --fg: #1c1a2e;
-  --fg-muted: rgb(28 26 46 / 0.74);
-  --accent: #0f766e; /* 4.7:1 on parchment */
-  --accent-2: #92400e;
-  --label: #92400e; /* 6:1 on parchment; marigold-light is 1.4:1 */
-  --glass-bg: rgb(255 255 255 / 0.55);
-  --glass-bg-strong: rgb(255 255 255 / 0.8);
-  --glass-border: rgb(120 90 30 / 0.18);
-  --glass-glow: rgb(13 148 136 / 0.3);
-  --backdrop:
-    radial-gradient(60rem 40rem at 15% -10%, rgb(13 148 136 / 0.16), transparent 60%),
-    radial-gradient(50rem 40rem at 100% 10%, rgb(245 158 11 / 0.22), transparent 60%),
-    linear-gradient(180deg, #fdf8ec 0%, #f6ecd6 100%);
+  --bg: #f6ebd4;
+  --fg: #16202e;
+  --fg-muted: rgb(22 32 46 / 0.74);
+  --accent: #1e6f78; /* 4.9:1 on ivory */
+  --accent-2: #8a5a14;
+  --label: #8a5a14; /* 5.3:1 on ivory; gold flips to bronze for contrast */
+  --glass-bg: rgb(255 255 255 / 0.5);
+  --glass-bg-strong: rgb(255 255 255 / 0.7);
+  --glass-border: rgb(30 111 120 / 0.14);
+  --glass-glow: rgb(43 138 126 / 0.14);
+  --backdrop: linear-gradient(180deg, #faf2df 0%, #f0e3c6 100%);
 }
 
 html {
   background: var(--bg);
+  overflow-x: clip;
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -81,34 +78,31 @@ body {
 }
 
 /* ---------- Liquid-glass utilities ---------- */
+:where(.glass, .glass-strong) { isolation: isolate; }
+
 @utility glass {
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-glass);
-  box-shadow: var(--shadow-glass);
-  backdrop-filter: blur(24px) saturate(160%);
-  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
 @utility glass-strong {
   background: var(--glass-bg-strong);
   border: 1px solid var(--glass-border);
   border-radius: var(--radius-glass);
-  box-shadow: var(--shadow-glass);
-  backdrop-filter: blur(32px) saturate(180%);
-  -webkit-backdrop-filter: blur(32px) saturate(180%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
 
-/* Soft glowing rim, apply alongside .glass */
+/* A whisper of teal light around a surface; apply alongside .glass */
 @utility glass-glow {
-  box-shadow:
-    var(--shadow-glass),
-    0 0 0 1px var(--glass-border),
-    0 0 28px -6px var(--glass-glow);
+  box-shadow: 0 0 60px -28px var(--glass-glow);
 }
 
 @utility text-gradient-gold {
-  background: linear-gradient(120deg, #fbbf24, #f59e0b 50%, #2dd4bf);
+  background: linear-gradient(120deg, #f0bf78, #e9a84c 55%, #5fc0b2);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -119,6 +113,14 @@ body {
 }
 
 .font-deva { font-family: var(--font-deva); }
+/* Instrument Serif ships a single weight: never fake a bold. */
+.font-display { font-synthesis-weight: none; font-weight: 400; letter-spacing: -0.005em; }
+
+/* Ultra-slow ambient drift behind everything (transform-only, so it costs no layout or paint). */
+@keyframes drift-a { 0%,100% { transform: translate3d(-6%, -4%, 0) scale(1); } 50% { transform: translate3d(6%, 5%, 0) scale(1.12); } }
+@keyframes drift-b { 0%,100% { transform: translate3d(5%, 4%, 0) scale(1.08); } 50% { transform: translate3d(-6%, -5%, 0) scale(1); } }
+@utility ambient-a { animation: drift-a 48s ease-in-out infinite; }
+@utility ambient-b { animation: drift-b 62s ease-in-out infinite; }
 
 :focus-visible {
   outline: 2px solid var(--accent);
@@ -149,4 +151,9 @@ body {
     background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--fg) 12%, transparent), transparent);
     animation: shimmer 1.4s infinite;
   }
+}
+
+/* The gold-to-teal gradient washes out on ivory; use bronze to teal in the light theme. */
+.light .text-gradient-gold {
+  background-image: linear-gradient(120deg, #8a5a14, #1e6f78);
 }
