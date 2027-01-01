@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { ChevronRight, RefreshCw } from "lucide-react";
-import KrishnaAvatar from "@/components/KrishnaAvatar";
+import KrishnaCenterpiece from "@/components/KrishnaCenterpiece";
 import PageHeader from "@/components/PageHeader";
 import { randomVerse } from "@/lib/verses";
 import type { Verse } from "@/types/verse";
@@ -36,7 +36,7 @@ export default function KrishnaPage() {
   return (
     <>
       <PageHeader title="Krishna" hi="कृष्ण" subtitle="Let Krishna teach you a verse." />
-      <KrishnaAvatar speaking={!!verse} />
+      <KrishnaCenterpiece />
 
       <div className="glass glass-glow relative mt-6 min-h-64 p-6" aria-live="polite">
         {/* Speech bubble tail */}
