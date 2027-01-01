@@ -1,5 +1,6 @@
 "use client";
 
+import { TapButton } from "@/components/Tap";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Download, Heart, Loader2 } from "lucide-react";
@@ -54,9 +55,9 @@ export default function Saved() {
             <span className="text-fg-muted">Card language</span>
             <div role="group" aria-label="Card language" className="grid grid-cols-2 rounded-full bg-fg/10 p-1">
               {(["en", "hi"] as const).map((l) => (
-                <button key={l} aria-pressed={lang === l} onClick={() => setLang(l)} className={`h-8 rounded-full px-4 font-medium ${lang === l ? "bg-marigold text-midnight" : "text-fg-muted"}`}>
+                <TapButton key={l} aria-pressed={lang === l} onClick={() => setLang(l)} className={`h-8 rounded-full px-4 font-medium ${lang === l ? "bg-marigold text-midnight" : "text-fg-muted"}`}>
                   {l === "en" ? "English" : "हिन्दी"}
-                </button>
+                </TapButton>
               ))}
             </div>
           </div>
@@ -73,22 +74,22 @@ export default function Saved() {
                     <Link href={`/explore/${c}/${n}`} className="text-xs font-semibold tracking-widest text-label uppercase">
                       Chapter {c} · Verse {n}
                     </Link>
-                    <button onClick={() => toggle(id)} aria-label={`Remove ${id} from saved`} className="grid size-10 place-items-center rounded-full bg-fg/10">
+                    <TapButton onClick={() => toggle(id)} aria-label={`Remove ${id} from saved`} className="grid size-10 place-items-center rounded-full bg-fg/10">
                       <Heart className="size-5 fill-rose-500 text-rose-500" />
-                    </button>
+                    </TapButton>
                   </div>
                   {v ? (
                     <>
                       <p className="font-deva text-lg leading-relaxed whitespace-pre-line">{v.sanskrit}</p>
                       <p className="text-sm leading-relaxed text-fg-muted">{lang === "hi" ? v.hindi : v.english}</p>
-                      <button
+                      <TapButton
                         onClick={() => share(v)}
                         disabled={busy === v.id}
                         className="flex h-11 w-full items-center justify-center gap-2 rounded-full bg-marigold text-sm font-semibold text-midnight transition active:scale-[0.98] disabled:opacity-60"
                       >
                         {busy === v.id ? <Loader2 className="size-4 animate-spin" /> : <Download className="size-4" />}
                         Share as image card
-                      </button>
+                      </TapButton>
                     </>
                   ) : (
                     <div className="h-24 animate-pulse rounded bg-fg/10" aria-hidden />

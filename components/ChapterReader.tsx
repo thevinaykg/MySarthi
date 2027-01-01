@@ -1,5 +1,6 @@
 "use client";
 
+import { TapButton } from "@/components/Tap";
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { Check, Heart } from "lucide-react";
@@ -15,7 +16,7 @@ const TOGGLES: { key: keyof ReaderPrefs; label: string }[] = [
 ];
 
 const chip = (on: boolean) =>
-  `h-9 shrink-0 rounded-full px-3.5 text-sm font-medium transition active:scale-95 ${on ? "bg-marigold text-midnight" : "bg-fg/10 text-fg"}`;
+  `h-9 shrink-0 rounded-full px-3.5 text-sm font-medium ${on ? "bg-marigold text-midnight" : "bg-fg/10 text-fg"}`;
 
 export default function ChapterReader({ chapter, verses }: { chapter: number; verses: Verse[] }) {
   const { prefs, toggle: togglePref } = useReaderPrefs();
@@ -43,19 +44,19 @@ export default function ChapterReader({ chapter, verses }: { chapter: number; ve
       <div className="sticky top-[4.25rem] z-20 -mx-5 mb-4 space-y-2 bg-bg/70 px-5 py-2 backdrop-blur-xl">
         <div role="group" aria-label="Show in verses" className="flex gap-2 overflow-x-auto">
           {TOGGLES.map((t) => (
-            <button key={t.key} aria-pressed={prefs[t.key]} onClick={() => togglePref(t.key)} className={chip(prefs[t.key])}>
+            <TapButton key={t.key} aria-pressed={prefs[t.key]} onClick={() => togglePref(t.key)} className={chip(prefs[t.key])}>
               {t.label}
-            </button>
+            </TapButton>
           ))}
         </div>
         <div role="group" aria-label="Filter by life theme" className="flex gap-2 overflow-x-auto pb-1">
-          <button aria-pressed={!theme} onClick={() => setThemeId(null)} className={chip(!theme)}>
+          <TapButton aria-pressed={!theme} onClick={() => setThemeId(null)} className={chip(!theme)}>
             All
-          </button>
+          </TapButton>
           {available.map((t) => (
-            <button key={t.id} aria-pressed={themeId === t.id} onClick={() => setThemeId(themeId === t.id ? null : t.id)} className={chip(themeId === t.id)}>
+            <TapButton key={t.id} aria-pressed={themeId === t.id} onClick={() => setThemeId(themeId === t.id ? null : t.id)} className={chip(themeId === t.id)}>
               {t.label}
-            </button>
+            </TapButton>
           ))}
         </div>
       </div>
@@ -74,21 +75,21 @@ export default function ChapterReader({ chapter, verses }: { chapter: number; ve
                     {chapter}.{v.verse}
                   </Link>
                   <div className="flex items-center gap-1.5">
-                    <button
+                    <TapButton
                       onClick={() => toggleBookmark(v.id)}
                       aria-pressed={saved}
                       aria-label={saved ? `Remove ${v.id} from saved` : `Save ${v.id}`}
                       className="grid size-10 place-items-center rounded-full bg-fg/10"
                     >
                       <Heart className={`size-5 ${saved ? "fill-rose-500 text-rose-500" : ""}`} />
-                    </button>
-                    <button
+                    </TapButton>
+                    <TapButton
                       onClick={() => toggleRead(v.id)}
                       aria-pressed={done}
-                      className={`flex h-10 items-center gap-1.5 rounded-full px-3.5 text-sm font-medium transition active:scale-95 ${done ? "bg-teal-peacock text-white" : "bg-fg/10"}`}
+                      className={`flex h-10 items-center gap-1.5 rounded-full px-3.5 text-sm font-medium ${done ? "bg-teal-peacock text-white" : "bg-fg/10"}`}
                     >
                       <Check className="size-4" /> {done ? "Read" : "Mark read"}
-                    </button>
+                    </TapButton>
                   </div>
                 </div>
                 <p className="font-deva text-xl leading-relaxed whitespace-pre-line">{v.sanskrit}</p>
