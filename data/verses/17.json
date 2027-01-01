@@ -11,7 +11,11 @@
    "en": "Sincere faith without a rulebook still deserves an honest question: where does it lead?",
    "hi": "बिना नियमों के भी सच्ची श्रद्धा पर सवाल पूछना ठीक है, वह तुम्हें कहाँ ले जाती है?"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty",
+   "overcoming-doubt"
+  ],
   "commentary": "Arjuna asks about those who worship with faith but ignore scriptural rules—what's their status? This practical question addresses real-world spirituality where people follow their hearts but not always texts."
  },
  {
@@ -26,7 +30,9 @@
    "en": "What you believe in is shaped by who you are inside.",
    "hi": "तुम्हारी श्रद्धा वैसी ही होती है, जैसा तुम्हारा स्वभाव है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Faith itself has three types based on one's nature: sattvic, rajasic, and tamasic. Even sincere belief gets colored by your dominant quality. Understanding this helps you refine your faith."
  },
  {
@@ -41,7 +47,10 @@
    "en": "You become what you truly believe in, so choose your faith wisely.",
    "hi": "तुम जिस पर सच्चा विश्वास करते हो, वैसे ही बन जाते हो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "wisdom"
+  ],
   "commentary": "Everyone's faith matches their inner nature. A person is made of their faith—you become what you believe in. This powerful statement shows how beliefs shape identity and destiny."
  },
  {
@@ -56,7 +65,9 @@
    "en": "What you look up to reveals who you are becoming.",
    "hi": "तुम जिसे पूजते हो, वही बताता है कि तुम क्या बन रहे हो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "The sattvic worship gods, the rajasic worship power-beings, the tamasic worship ghosts and spirits. What you worship reveals your nature and reinforces it. Choose your objects of devotion wisely."
  },
  {
@@ -71,7 +82,11 @@
    "en": "Harsh self-punishment driven by ego isn't growth. Intensity isn't wisdom.",
    "hi": "अहंकार से खुद को कष्ट देना तरक्की नहीं है, कठोरता समझदारी नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "wisdom",
+   "self-mastery"
+  ],
   "commentary": "Some perform terrible austerities not prescribed by wisdom, driven by hypocrisy, ego, desire, and attachment. Such practices harm the body and the divine within—intensity isn't the same as spirituality."
  },
  {
@@ -86,7 +101,9 @@
    "en": "Hurting your body is never holiness; the divine lives within you.",
    "hi": "अपने शरीर को सताना साधना नहीं है, ईश्वर तुम्हारे भीतर ही बसता है।"
   },
-  "themes": [],
+  "themes": [
+   "courage"
+  ],
   "commentary": "Such people torture the body's elements and the divine dwelling within—know them to be of demoniac resolve. Self-harm disguised as spirituality is still self-harm."
  },
  {
@@ -101,7 +118,10 @@
    "en": "What you eat, give, and practice quietly reveals who you are becoming.",
    "hi": "तुम क्या खाते हो, क्या देते हो, कैसे साधते हो, यही तुम्हें दिखाता है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "duty"
+  ],
   "commentary": "Food preferences, sacrifice, austerity, and charity each come in three types based on the gunas. Understanding these distinctions helps you recognize what quality your choices express."
  },
  {
@@ -116,7 +136,9 @@
    "en": "Choose food that leaves you stronger, clearer and quietly happy.",
    "hi": "वो खाना चुनो जो तुम्हें ताकत, सुकून और खुशी दे।"
   },
-  "themes": [],
+  "themes": [
+   "courage"
+  ],
   "commentary": "Sattvic food promotes life, purity, strength, health, happiness, and satisfaction—it's juicy, nourishing, and pleasing to the heart. What you eat affects not just your body but your mind and spirit."
  },
  {
@@ -131,7 +153,11 @@
    "en": "Food that excites you in extremes often leaves pain behind.",
    "hi": "जो खाना ज़रूरत से ज़्यादा तीखा और जलता हुआ हो, वह अक्सर दुख और बीमारी छोड़ जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "resilience",
+   "overcoming-doubt",
+   "peace"
+  ],
   "commentary": "Rajasic food is bitter, sour, salty, very hot, pungent, dry, and burning—it produces pain, grief, and disease. These extreme flavors agitate the system and create imbalance."
  },
  {
@@ -146,7 +172,9 @@
    "en": "Stale, lifeless food leaves you feeling dull and drained.",
    "hi": "बासी और बेजान खाना तुम्हें भी सुस्त और थका देता है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery"
+  ],
   "commentary": "Tamasic food is stale, tasteless, putrid, leftover, and impure. Such food dulls the mind and depletes energy. Diet directly impacts your capacity for clarity and spiritual growth."
  },
  {
@@ -161,7 +189,11 @@
    "en": "Do what's right simply because it's right, expecting nothing back.",
    "hi": "जो सही है, वो बस इसलिए करो कि वो सही है, बदले में कुछ चाहे बिना।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "devotion",
+   "detachment"
+  ],
   "commentary": "Sattvic worship is performed according to principles, without desire for reward, simply because it's right. This pure motivation—doing what should be done without expectation—defines sattvic action."
  },
  {
@@ -176,7 +208,10 @@
    "en": "Good done for reward or applause stays shallow. Notice your why.",
    "hi": "जो अच्छाई इनाम या दिखावे के लिए हो, वह गहरी नहीं होती। अपना कारण देखो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty"
+  ],
   "commentary": "Rajasic worship is performed for reward or display. When spiritual practice becomes about what you'll get or how you'll look, it loses its transformative power."
  },
  {
@@ -191,7 +226,9 @@
    "en": "Going through the motions without care, giving, or faith leaves you empty.",
    "hi": "बिना श्रद्धा, बिना बाँटे और बिना समझ के किया काम तुम्हें खाली ही छोड़ता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Tamasic worship ignores proper method, gives nothing, involves no sacred words or offerings, and lacks faith. Going through empty motions without heart or understanding accomplishes nothing."
  },
  {
@@ -206,7 +243,11 @@
    "en": "Honor your teachers, stay clean, be honest, restrained, and harm no one.",
    "hi": "गुरुओं का आदर करो, सरल और शुद्ध रहो, संयम रखो, किसी को चोट मत पहुँचाओ।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "focus",
+   "wisdom"
+  ],
   "commentary": "Bodily austerity includes honoring teachers and the wise, maintaining purity, being straightforward, practicing celibacy, and non-violence. These physical disciplines create the foundation for deeper practice."
  },
  {
@@ -221,7 +262,10 @@
    "en": "Speak words that are true, kind, helpful, and never hurtful.",
    "hi": "ऐसा बोलो जो सच हो, मीठा हो, भला करे और किसी को चोट न पहुँचाए।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "focus"
+  ],
   "commentary": "Austerity of speech: words that don't agitate, that are truthful, pleasant, and beneficial, plus regular study of wisdom texts. How you speak shapes your inner world and your relationships."
  },
  {
@@ -236,7 +280,11 @@
    "en": "A calm mind, a gentle heart, honest intentions — that's real inner discipline.",
    "hi": "शांत मन, कोमल दिल और साफ़ इरादे — यही असली भीतरी साधना है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "peace",
+   "focus"
+  ],
   "commentary": "Mental austerity includes serenity, gentleness, silence, self-control, and purity of intention. Training your mind is harder than training your body, but it's where real transformation happens."
  },
  {
@@ -251,7 +299,11 @@
    "en": "Discipline done with deep faith, not for rewards, becomes truly pure.",
    "hi": "गहरी श्रद्धा से, बिना फल की चाह के किया अभ्यास ही सच्चा और पवित्र होता है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "devotion",
+   "self-mastery"
+  ],
   "commentary": "When these three austerities—of body, speech, and mind—are practiced with supreme faith and without desire for reward, they become sattvic. Pure motivation elevates any discipline."
  },
  {
@@ -266,7 +318,10 @@
    "en": "Discipline done for applause fades as fast as the applause does.",
    "hi": "तारीफ़ पाने के लिए की गई साधना, तारीफ़ की तरह ही जल्दी मिट जाती है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery"
+  ],
   "commentary": "Austerity performed for respect, honor, and recognition, or done with hypocrisy, is rajasic—unstable and short-lived. When spiritual practice serves ego, its benefits evaporate quickly."
  },
  {
@@ -281,7 +336,10 @@
    "en": "Discipline that hurts you or harms others isn't discipline at all.",
    "hi": "जो अनुशासन तुम्हें चोट पहुँचाए या दूसरों को नुकसान दे, वह अनुशासन नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery"
+  ],
   "commentary": "Austerity practiced foolishly to torture yourself or harm others is tamasic. Self-punishment or weaponizing spirituality against others perverts the entire purpose of discipline."
  },
  {
@@ -296,7 +354,9 @@
    "en": "Give because it's right, to the right person, expecting nothing back.",
    "hi": "देना सही है, इसलिए दो—सही समय पर, सही इंसान को, बदले में कुछ चाहे बिना।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery"
+  ],
   "commentary": "Sattvic giving: give because it's right, at the right time and place, to worthy recipients, expecting nothing in return. This unconditional generosity purifies both giver and gift."
  },
  {
@@ -311,7 +371,9 @@
    "en": "A gift given grudgingly or for something back is just a trade.",
    "hi": "बदले की उम्मीद या मन मारकर दिया गया दान, बस एक सौदा है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery"
+  ],
   "commentary": "Rajasic giving expects something back—return favors, rewards, or recognition—and is given reluctantly. When generosity becomes a transaction, it loses its transformative power."
  },
  {
@@ -326,7 +388,9 @@
    "en": "A gift given carelessly or with contempt helps no one.",
    "hi": "बेमन से या अपमान के साथ दिया गया दान किसी का भला नहीं करता।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery"
+  ],
   "commentary": "Tamasic giving: wrong place, wrong time, to unworthy recipients, without respect or even with contempt. Such giving helps no one and may even cause harm."
  },
  {
@@ -341,7 +405,10 @@
    "en": "Everything you do can be linked back to its sacred source.",
    "hi": "तुम्हारा हर काम उसी पवित्र स्रोत से जुड़ सकता है, जहाँ से सब कुछ आया।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "duty"
+  ],
   "commentary": "Om Tat Sat—three sacred syllables designating ultimate reality. These words connect your actions to the infinite source from which all wisdom, ritual, and creation emerged."
  },
  {
@@ -356,7 +423,10 @@
    "en": "Begin your work with a sacred pause, and it becomes an offering.",
    "hi": "हर काम एक पवित्र ठहराव से शुरू करो, वह अर्पण बन जाएगा।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "devotion"
+  ],
   "commentary": "Beginning sacred acts with Om connects them to the ultimate. This simple practice transforms ordinary actions into offerings, reminding you of the larger context in which you act."
  },
  {
@@ -371,7 +441,10 @@
    "en": "Give and work without chasing rewards; it sets your heart free.",
    "hi": "बदले की चाह छोड़कर दो और कर्म करो, मन मुक्त हो जाएगा।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "Saying 'Tat' (That) while acting without concern for results is the practice of seekers of liberation. Pointing beyond the immediate to the transcendent frees you from petty concerns."
  },
  {
@@ -386,7 +459,9 @@
    "en": "What is true, good, and kindly done all share one name: real.",
    "hi": "जो सच है, जो अच्छा है, जो नेक काम है, वही असली है।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery"
+  ],
   "commentary": "Sat means truth, goodness, and auspicious action. Using this word sanctifies your acts, connecting them to eternal reality and genuine virtue."
  },
  {
@@ -401,7 +476,10 @@
    "en": "Staying steady in giving and effort makes your work truly good.",
    "hi": "देने और मेहनत में टिके रहना ही तुम्हारे कर्म को सच्चा बनाता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus"
+  ],
   "commentary": "Steadfastness in sacrifice, austerity, and giving is also called Sat. Actions done for the sake of the Supreme are Sat. Dedication and purpose transform ordinary doing into sacred being."
  },
  {
@@ -416,7 +494,10 @@
    "en": "Done without faith, even good deeds lose their meaning. मोक्षसंन्यासयोग",
    "hi": "बिना श्रद्धा के किया गया अच्छा काम भी खोखला रह जाता है। अध्याय 17 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। मोक्षसंन्यासयोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty"
+  ],
   "commentary": "Anything done without faith—sacrifice, giving, austerity, action—is called Asat (unreal/non-good) and bears no fruit here or hereafter. Faith is the essential ingredient that makes practice effective. CHAPTER 18 The longest chapter gathers the whole Gita into its conclusion. Krishna distinguishes renunciation of action (sannyasa) from renunciation of its fruits (tyaga), praising the second as the path for an active life. He revisits the three gunas one last time — sorting knowledge, action, the doer, understanding and even happiness into their three kinds — and affirms that doing one's own duty imperfectly is better than doing another's well. Then comes the Gita's ultimate counsel: give up all lesser supports and take refuge in the divine alone. Arjuna's confusion is gone; he stands ready to act. The dialogue ends with a blessing: where there is skill in action joined to the divine, there victory and well-being are sure."
  }
 ]

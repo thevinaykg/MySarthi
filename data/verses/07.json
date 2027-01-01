@@ -11,7 +11,11 @@
    "en": "Keep your heart anchored in the Divine, and doubt gives way to understanding.",
    "hi": "मन को ईश्वर में टिकाए रखो, संदेह मिटेगा और समझ पूरी होगी।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt",
+   "devotion",
+   "focus"
+  ],
   "commentary": "Krishna begins a new chapter: with mind attached to Him, practicing yoga while taking refuge in Him, one can know Him completely without doubt. This sets the direction—devotional focus combined with disciplined practice leads to full knowledge of the Divine."
  },
  {
@@ -26,7 +30,9 @@
    "en": "Seek understanding you can live, not just facts you can collect.",
    "hi": "सिर्फ़ जानकारी मत जुटाओ, ऐसी समझ खोजो जो जीवन बदल दे।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Krishna promises to teach knowledge complete with realization, after knowing which nothing else remains to be known. This is the ultimate knowledge—not information but transformative understanding that fulfills all seeking. One teaching to end all questions."
  },
  {
@@ -41,7 +47,9 @@
    "en": "Few even begin the search; that you're seeking already matters.",
    "hi": "बहुत कम लोग यह खोज शुरू करते हैं, तुम्हारा खोजना ही बहुत मायने रखता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Among thousands of people, perhaps one strives for perfection; among those who strive, perhaps one truly knows Krishna in essence. This honest assessment acknowledges that genuine spiritual realization is rare—but not impossible. You're in select company even to be seeking."
  },
  {
@@ -56,7 +64,9 @@
    "en": "Your mind and ego are nature too, so you can understand them.",
    "hi": "तुम्हारा मन और अहंकार भी प्रकृति का हिस्सा हैं, इन्हें समझ सकते हो।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "Earth, water, fire, air, space, mind, intellect, and ego—these eight comprise Krishna's material nature. Understanding what you're made of helps you work with it skillfully. You're navigating these elements whether you know it or not; knowing helps."
  },
  {
@@ -71,7 +81,9 @@
    "en": "You are more than body and mind—you are living, sustaining life itself.",
    "hi": "तुम सिर्फ़ शरीर और मन नहीं, वह जीवन हो जो सबको थामे है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Beyond this lower material nature exists Krishna's higher nature—the life principle that sustains the entire universe. You are not just matter; there's a conscious, living essence animating your form. This higher nature is your true identity."
  },
  {
@@ -86,7 +98,9 @@
    "en": "Everything you love comes from one source and returns there.",
    "hi": "सब कुछ एक ही स्रोत से आता है और वहीं लौट जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "All beings have their origin in these two natures—therefore Krishna is the source and dissolution of the entire universe. Everything comes from and returns to the same source. Understanding this gives perspective on birth, death, and everything between."
  },
  {
@@ -101,7 +115,9 @@
    "en": "Like pearls on one thread, everything is quietly held together.",
    "hi": "मोतियों की माला की तरह, सब कुछ एक ही धागे में पिरोया है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Nothing exists beyond Krishna—everything is strung on Him like pearls on a thread. This beautiful image reveals the hidden unity: the thread is invisible but holds everything together. Look for the connecting thread in the diversity around you."
  },
  {
@@ -116,7 +132,9 @@
    "en": "The divine lives in ordinary things: water's taste, sunlight, your own strength.",
    "hi": "पानी के स्वाद में, धूप की रोशनी में, तुम्हारी ताकत में, ईश्वर हर साधारण चीज़ में है।"
   },
-  "themes": [],
+  "themes": [
+   "courage"
+  ],
   "commentary": "Krishna is the taste in water, the light in sun and moon, the sacred syllable Om in scriptures, sound in space, and virility in humans. The Divine isn't separate from ordinary experience—it's the essential quality that makes each thing what it is."
  },
  {
@@ -131,7 +149,9 @@
    "en": "The sacred hides in ordinary things: rain-soaked earth, firelight, your breath.",
    "hi": "भीगी मिट्टी की खुशबू, आग की रौशनी, तुम्हारी साँस, हर साधारण चीज़ में पवित्रता छिपी है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Krishna is the pure fragrance of earth, the brilliance of fire, the life in all beings, and the austerity of ascetics. Wherever you encounter essence—the defining quality of anything—you're encountering the Divine. Sacredness pervades the ordinary."
  },
  {
@@ -146,7 +166,9 @@
    "en": "The brilliance you admire in others comes from one shared source.",
    "hi": "जो चमक तुम्हें दूसरों में दिखती है, वह एक ही स्रोत से आती है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Know Krishna as the eternal seed of all beings, the intelligence of the intelligent, the brilliance of the brilliant. Whatever excellence you see anywhere is a reflection of the Divine. Appreciate greatness in others as glimpses of the ultimate source."
  },
  {
@@ -161,7 +183,11 @@
    "en": "True strength is free of craving; wanting what's right is sacred too.",
    "hi": "सच्ची ताकत लालच से मुक्त होती है, और सही चीज़ की चाह भी पवित्र है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "courage",
+   "duty"
+  ],
   "commentary": "Krishna is the strength of the strong that is free from desire and attachment, and the desire in beings that doesn't oppose dharma. Even desire itself, when aligned with righteousness, is divine. You don't have to suppress all wanting—just purify it."
  },
  {
@@ -176,7 +202,9 @@
    "en": "Calm, restless or heavy, every mood rests in something deeper than it.",
    "hi": "शांति हो, बेचैनी हो या भारीपन, हर भाव किसी गहरे सहारे में टिका है।"
   },
-  "themes": [],
+  "themes": [
+   "peace"
+  ],
   "commentary": "All states—pure, active, and inert—arise from Krishna, yet Krishna isn't in them; they are in Krishna. This subtle distinction matters: the source transcends its expressions. The ocean contains waves, but waves don't contain the ocean."
  },
  {
@@ -191,7 +219,9 @@
    "en": "Your moods change constantly; something deeper in you does not.",
    "hi": "तुम्हारे मूड बदलते रहते हैं, पर तुम्हारे भीतर कुछ है जो कभी नहीं बदलता।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Deluded by the three qualities of nature, the world doesn't recognize Krishna as beyond them and unchanging. When you identify only with your moods and mental states, you miss the unchanging awareness that witnesses them all. Step back from the gunas to see clearly."
  },
  {
@@ -206,7 +236,10 @@
    "en": "Some confusions you can't think your way out of — surrender instead.",
    "hi": "हर उलझन सोचकर नहीं सुलझती, कभी-कभी समर्पण ही रास्ता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "overcoming-doubt"
+  ],
   "commentary": "This divine illusion made of the three qualities is difficult to overcome, but those who take refuge in Krishna cross beyond it. The solution isn't figuring out maya intellectually but surrendering to its source. Devotion accomplishes what analysis cannot."
  },
  {
@@ -221,7 +254,9 @@
    "en": "When illusion clouds your mind, you stop seeking what truly matters.",
    "hi": "जब भ्रम मन पर छा जाता है, तुम सच की तलाश ही छोड़ देते हो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Evil-doers, the deluded, and the lowest among people don't seek Krishna—their knowledge is stolen by illusion and they follow demonic ways. This isn't condemnation but diagnosis: certain patterns of living make spiritual vision impossible. The path requires ethical foundation."
  },
  {
@@ -236,7 +271,11 @@
    "en": "Whether pain, curiosity, need, or wisdom brings you, you're welcome.",
    "hi": "दुख, जिज्ञासा, ज़रूरत या समझ, जो भी तुम्हें यहाँ लाए, वह सही है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "devotion",
+   "resilience"
+  ],
   "commentary": "Four types of virtuous people worship Krishna: the distressed, the seeker of knowledge, the seeker of wealth, and the wise. All four are honored as good people. Whatever initially brings you to spiritual life is valid—refine your motivation as you grow."
  },
  {
@@ -251,7 +290,11 @@
    "en": "Love that understands, steady and undivided, is always returned.",
    "hi": "जो प्रेम समझ से जन्मे और अडिग रहे, वह हमेशा लौटकर आता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "wisdom",
+   "focus"
+  ],
   "commentary": "Among these four, the wise devotee—ever united, devoted to the One alone—is the best. Krishna is exceedingly dear to the wise, and they are dear to Krishna. This mutual love between knower and known is the highest spiritual relationship."
  },
  {
@@ -266,7 +309,11 @@
    "en": "Every sincere seeking is noble; steady love makes you one with it.",
    "hi": "हर सच्ची खोज सुंदर है, पर स्थिर प्रेम तुम्हें उसी का हिस्सा बना देता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "focus",
+   "wisdom"
+  ],
   "commentary": "All four types of devotees are noble, but Krishna considers the wise as His very Self—established in Him as the supreme goal. The relationship deepens until distinction dissolves: the devotee doesn't just love God but becomes one with God."
  },
  {
@@ -281,7 +328,10 @@
    "en": "Seeing the divine in everything is a lifetime's ripening, rare and precious.",
    "hi": "हर चीज़ में ई श्वर को देख पाना लंबी यात्रा का फल है, बहुत दुर्लभ।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "devotion"
+  ],
   "commentary": "After many births, the wise one realizes that everything is Krishna and surrenders completely—such a great soul is extremely rare. This perspective takes lifetimes to mature. The recognition that 'all is Divine' isn't a concept but a lived realization attained by very few."
  },
  {
@@ -296,7 +346,11 @@
    "en": "Notice when your wants, not your wisdom, decide where you turn.",
    "hi": "देखो, कहीं तुम्हारी चाहतें तो तय नहीं कर रहीं कि तुम किस ओर झुको।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "detachment",
+   "devotion"
+  ],
   "commentary": "Those whose wisdom is carried away by various desires worship other deities, following different rituals as their nature dictates. Desire shapes belief. When you want specific things, you naturally seek gods who promise those things. Desire-free worship is rare."
  },
  {
@@ -311,7 +365,10 @@
    "en": "Whatever you sincerely put your faith in, the Divine helps it grow steady.",
    "hi": "तुम जिस पर भी सच्चे मन से श्रद्धा रखते हो, ईश्वर उसे अटल बना देते हैं।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "focus"
+  ],
   "commentary": "Whatever form a devotee wishes to worship with faith, Krishna makes that faith steady and unwavering. Even worship of other deities is ultimately supported by the one Divine. Your sincere faith is honored, wherever it's directed—it's still connecting you to the source."
  },
  {
@@ -326,7 +383,10 @@
    "en": "Every good thing that reaches you flows from one deeper source.",
    "hi": "तुम्हें जो भी अच्छा मिलता है, वह एक ही गहरे स्रोत से आता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "detachment"
+  ],
   "commentary": "Endowed with faith, the devotee worships that form and receives desires—which are actually granted by Krishna alone. The deities are administrators; the ultimate source is one. Whatever blessings come through any channel ultimately flow from the same origin."
  },
  {
@@ -341,7 +401,10 @@
    "en": "What you devote yourself to shapes where you end up.",
    "hi": "तुम जिसके प्रति समर्पित होते हो, वही तुम्हारी मंज़िल बनता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "detachment"
+  ],
   "commentary": "But the results obtained by those of small understanding are temporary. Worshippers of deities go to those deities; Krishna's devotees come to Krishna. Choose your destination wisely—temporary heavens or permanent liberation. The object of devotion determines the outcome."
  },
  {
@@ -356,7 +419,9 @@
    "en": "What you see is never the whole of what is real.",
    "hi": "जो तुम्हें दिखता है, वह पूरा सच कभी नहीं होता।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "The unintelligent think Krishna is unmanifest that has taken manifest form, not knowing His supreme, imperishable nature. Confusing the infinite with the limited is a common error. The Divine accommodates human perception without being limited to human forms."
  },
  {
@@ -371,7 +436,10 @@
    "en": "The sacred is always here; seeing it depends on your inner eyes.",
    "hi": "दिव्य हमेशा पास है, बस उसे देखने वाली नज़र तुम्हारे भीतर जगनी है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "focus"
+  ],
   "commentary": "Veiled by yoga-maya, Krishna isn't manifest to everyone. The deluded world doesn't recognize Him as unborn and eternal. The Divine is always present but not always perceived. Recognition depends on your inner preparation, not just outer circumstances."
  },
  {
@@ -386,7 +454,9 @@
    "en": "You are fully known, even when the Divine stays beyond your grasp.",
    "hi": "तुम पूरी तरह जाने जाते हो, भले ईश्वर तुम्हारी समझ से परे रहे।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Krishna knows all beings—past, present, and future—but no one knows Krishna completely. This asymmetry reflects the relationship between finite and infinite. You can know the Divine increasingly, but never exhaustively. Mystery remains even in deep intimacy."
  },
  {
@@ -401,7 +471,10 @@
    "en": "Constant wanting and resisting clouds your mind; notice the pull, see clearly.",
    "hi": "चाहना और नफ़रत का खिंचाव ही तुम्हारी नज़र धुंधला करता है।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt",
+   "detachment"
+  ],
   "commentary": "From birth, all beings fall into delusion through the duality of desire and aversion. These twin reactions to experience create the veil that hides reality. Wanting and not-wanting keep the mind churning, preventing clear seeing. Peace comes when this duality subsides."
  },
  {
@@ -416,7 +489,11 @@
    "en": "As you stop swinging between extremes, steady devotion comes naturally.",
    "hi": "जब तुम सुख-दुख के झूलों से छूटते हो, मन अपने आप स्थिर होकर समर्पित हो जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "focus",
+   "overcoming-doubt"
+  ],
   "commentary": "Those whose sins have ended, who are freed from the delusion of opposites, worship Krishna with firm resolve. When negative karma clears and dualistic thinking subsides, devotion becomes natural and steady. Inner purification enables genuine devotion."
  },
  {
@@ -431,7 +508,11 @@
    "en": "Let your fear of loss lead you inward, toward what truly lasts.",
    "hi": "खोने का डर तुम्हें भीतर ले जाए, उस ओर जो सच में टिकता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "devotion",
+   "courage"
+  ],
   "commentary": "Those who take refuge in Krishna to be free from old age and death come to know Brahman, the Self, and all action completely. Seeking liberation motivates deep learning. The desire to be free from suffering, properly directed, leads to complete spiritual knowledge."
  },
  {
@@ -446,7 +527,11 @@
    "en": "See the sacred in everything, and your mind stays steady even at the end. अक्षरब्रह्मयोग",
    "hi": "हर चीज़ में ई श्वर को देखो, तो अंत समय में भी मन स्थिर रहेगा। अध्याय 7 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। अक्षरब्रह्मयोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Those who know Krishna along with the material realm, the divine realm, and the realm of sacrifice— they know Him even at the time of death, with minds absorbed in Him. Death tests everything. Knowledge that remains steady at life's end is truly integrated. This complete knowing brings peace even in the final transition. CHAPTER 8 Arjuna asks a series of questions about Brahman, the self, action, and what happens at death — and Chapter 8 answers. Krishna teaches that whatever state of mind one holds at the final moment shapes what follows, and so counsels remembering the divine at all times, not only at the end. He describes the imperishable Absolute beyond the changing world, and the yogi's steady departure from the body, and contemplates the vast cycles of creation and dissolution. It is a meditation on impermanence and the deathless, and on the one goal from which there is no return."
  }
 ]
