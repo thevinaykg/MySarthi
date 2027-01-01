@@ -1,0 +1,711 @@
+[
+ {
+  "id": "6.1",
+  "chapter": 6,
+  "verse": 1,
+  "sanskrit": "श्रीभगवानुवाच ।\nअनाश्रितः कर्मफलं कार्यं कर्म करोति यः ।\nस संन्यासी च योगी च न निरग्निर्न चाक्रियः ॥",
+  "transliteration": "śrībhagavānuvāca\nanāśritaḥ karmaphalaṃ kāryaṃ karma karoti yaḥ\nsa saṃnyāsī ca yogī ca na niragnirna cākriyaḥ",
+  "hindi": "कृष्ण सच्चे संन्यासी और योगी को परिभाषित करते हैं: जो परिणामों पर निर्भर हुए बिना कर्तव्य करता है। यह अग्नि अनुष्ठान छोड़ने या सभी गतिविधि रोकने के बारे में नहीं—यह कर्म से आंतरिक संबंध के बारे में है। आप गृहस्थ होकर भी सच्चे संन्यासी हो सकते हैं",
+  "english": "The Blessed Lord said — He who performs his bounden duty without depending on the fruits of his actions — he is a Sannyasi and a Yogi; not he who is without fire and without action.",
+  "takeaway": {
+   "en": "Real letting go isn't quitting; it's doing your part without clinging to results.",
+   "hi": "सच्चा त्याग काम छोड़ना नहीं, फल की पकड़ छोड़कर अपना काम करना है।"
+  },
+  "themes": [],
+  "commentary": "Krishna defines the true renunciate and yogi: one who performs duty without depending on results. It's not about giving up fire rituals or stopping all activity—it's about the internal relationship with action. You can be a householder and still be a true sannyasi."
+ },
+ {
+  "id": "6.2",
+  "chapter": 6,
+  "verse": 2,
+  "sanskrit": "यं संन्यासमिति प्राहुर्योगं तं विद्धि पाण्डव ।\nन ह्यसंन्यस्तसङ्कल्पो योगी भवति कश्चन ॥",
+  "transliteration": "yaṃ saṃnyāsamiti prāhuryogaṃ taṃ viddhi pāṇḍava\nna hyasaṃnyastasaṅkalpo yogī bhavati kaścana",
+  "hindi": "जिसे वे संन्यास कहते हैं, उसी को योग जानो—क्योंकि मानसिक योजना और षड्यंत्र त्यागे बिना कोई योगी नहीं बनता। समान सूत्र है स्वार्थी गणना छोड़ना। चाहे आप इसे संन्यास कहें या योग, मूल साधना एक ही है",
+  "english": "Do thou, O Arjuna, know Yoga to be that which they call renunciation; no one verily becomes a Yogi who has not renounced thoughts.",
+  "takeaway": {
+   "en": "Real peace begins when you stop scheming for what you want.",
+   "hi": "सच्ची शांति तब शुरू होती है, जब तुम अपने स्वार्थ के हिसाब-किताब छोड़ देते हो।"
+  },
+  "themes": [],
+  "commentary": "What they call renunciation, know that to be yoga—because no one becomes a yogi without renouncing mental planning and scheming. The common thread is giving up selfish calculation. Whether you call it renunciation or yoga, the core practice is the same."
+ },
+ {
+  "id": "6.3",
+  "chapter": 6,
+  "verse": 3,
+  "sanskrit": "आरुरुक्षोर्मुनेर्योगं कर्म कारणमुच्यते ।\nयोगारूढस्य तस्यैव शमः कारणमुच्यते ॥",
+  "transliteration": "ārurukṣormuneryogaṃ karma kāraṇamucyate\nyogārūḍhasya tasyaiva śamaḥ kāraṇamucyate",
+  "hindi": "योग चाहने वाले शुरुआती के लिए कर्म साधन है। योग में स्थित व्यक्ति के लिए शांति साधन बन जाती है। यह विभिन्न चरणों को मान्यता देता है: पहले आप संलग्न कर्म से शुद्ध होते हैं, फिर स्वाभाविक रूप से शांति में स्थिर होते हैं। कदम न छोड़ें या गलत चरण पर जबरदस्ती न करें",
+  "english": "For a sage who wishes to attain to Yoga, action is said to be the means; for the same sage who has attained to Yoga, inaction (quiescence) is said to be the means.",
+  "takeaway": {
+   "en": "Begin by doing the work; stillness comes once you've grown into it.",
+   "hi": "पहले कर्म से राह बनाओ, शांति अपने समय पर आएगी।"
+  },
+  "themes": [],
+  "commentary": "For the beginner seeking yoga, action is the means. For one established in yoga, stillness becomes the means. This acknowledges different stages: first you purify through engaged action, then you naturally settle into tranquility. Don't skip steps or force the wrong stage."
+ },
+ {
+  "id": "6.4",
+  "chapter": 6,
+  "verse": 4,
+  "sanskrit": "यदा हि नेन्द्रियार्थेषु न कर्मस्वनुषज्जते ।\nसर्वसङ्कल्पसंन्यासी योगारूढस्तदोच्यते ॥",
+  "transliteration": "yadā hi nendriyārtheṣu na karmasvanuṣajjate\nsarvasaṅkalpasaṃnyāsī yogārūḍhastadocyate",
+  "hindi": "जब आप न इंद्रिय विषयों से न कर्मों से आसक्त रहते हैं, सभी मानसिक योजनाओं को त्यागकर—तब आपको योगारूढ़ कहा जाता है। यह वास्तविक प्रगति का संकेत है: केवल कभी-कभार शांति नहीं बल्कि इच्छाओं और करने से जुड़ने के तरीके में मौलिक बदलाव",
+  "english": "When a man is not attached to the sense-objects or to actions, having renounced all thoughts, then he is said to have attained to Yoga.",
+  "takeaway": {
+   "en": "Real peace begins when cravings and outcomes stop pulling you around.",
+   "hi": "सच्ची शांति तब आती है जब चाहतें और नतीजे तुम्हें खींचना छोड़ दें।"
+  },
+  "themes": [],
+  "commentary": "When you're no longer attached to sense objects or to actions, having renounced all mental planning— then you're called established in yoga. This is the marker of real progress: not just occasional peace but a fundamental shift in how you relate to desires and doing."
+ },
+ {
+  "id": "6.5",
+  "chapter": 6,
+  "verse": 5,
+  "sanskrit": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥",
+  "transliteration": "uddhared ātmanātmānaṁ nātmānam avasādayet\nātmaiva hy ātmano bandhur ātmaiva ripur ātmanaḥ",
+  "hindi": "अपने द्वारा अपना उद्धार करो; अपना पतन मत करो। तुम अपने मित्र हो और अपने शत्रु भी। यह शक्तिशाली शिक्षा जिम्मेदारी सीधे आप पर रखती है—कोई और आपका आंतरिक कार्य नहीं कर सकता। लेकिन इसका अर्थ यह भी है कि आपके पास खुद को बदलने की शक्ति है",
+  "english": "One should raise oneself by one's Self alone; let not one lower oneself; for the Self alone is the friend of oneself, and the Self alone is the enemy of oneself.",
+  "takeaway": {
+   "en": "Your own mind can be your best ally or your worst critic. Speak to yourself the way you would to a friend you want to see grow.",
+   "hi": "आपका मन आपका सबसे अच्छा मित्र भी हो सकता है और सबसे बड़ा आलोचक भी। स्वयं से वैसे बात कीजिए जैसे उस मित्र से जिसे आप आगे बढ़ते देखना चाहते हैं।"
+  },
+  "themes": [
+   "self-mastery",
+   "mindset",
+   "growth"
+  ],
+  "commentary": "Lift yourself by yourself; don't degrade yourself. You are your own friend and your own enemy. This powerful teaching places responsibility squarely on you—no one else can do your inner work. But it also means you have the power to transform yourself."
+ },
+ {
+  "id": "6.6",
+  "chapter": 6,
+  "verse": 6,
+  "sanskrit": "बन्धुरात्मात्मनस्तस्य येनात्मैवात्मना जितः ।\nअनात्मनस्तु शत्रुत्वे वर्तेतात्मैव शत्रुवत् ॥",
+  "transliteration": "bandhurātmātmanastasya yenātmaivātmanā jitaḥ\nanātmanastu śatrutve vartetātmaiva śatruvat",
+  "hindi": "जिसने निम्न स्व को जीता है, उसके लिए आत्मा मित्र बन जाती है। जिसने नहीं जीता, उसके लिए आत्मा शत्रु की तरह काम करती है। आपका अपना स्वभाव आपका समर्थन कर सकता है या तोड़फोड़, यह इस पर निर्भर करता है कि आपने महारत हासिल की है या नहीं। आत्म-अनुशासन तय करता है कि आप खुद से मदद पाते हैं या नुकसान",
+  "english": "The Self is the friend of the self of him by whom the self has been conquered by the Self, but to the unconquered self, this Self stands in the position of an enemy, like an (external) foe.",
+  "takeaway": {
+   "en": "Master your own mind, and it becomes your truest friend.",
+   "hi": "अपने मन को साध लो, वही तुम्हारा सबसे सच्चा दोस्त बन जाएगा।"
+  },
+  "themes": [],
+  "commentary": "For one who has conquered the lower self, the Self becomes a friend. For one who hasn't, the Self acts like an enemy. Your own nature can support or sabotage you depending on whether you've gained mastery. Self-discipline determines whether you're helped or harmed by yourself."
+ },
+ {
+  "id": "6.7",
+  "chapter": 6,
+  "verse": 7,
+  "sanskrit": "जितात्मनः प्रशान्तस्य परमात्मा समाहितः ।\nशीतोष्णसुखदुःखेषु तथा मानापमानयोः ॥",
+  "transliteration": "jitātmanaḥ praśāntasya paramātmā samāhitaḥ\nśītoṣṇasukhaduḥkheṣu tathā mānāpamānayoḥ",
+  "hindi": "जितात्मा और शांत व्यक्ति के लिए, परमात्मा स्थिर है—शीत और उष्ण, सुख और दुख, मान और अपमान में समान रूप से उपस्थित। विपरीतों में समभाव प्रगति का संकेत भी है और गहरे साक्षात्कार की शर्त भी। संतुलन परमात्मा को करीब आमंत्रित करता है",
+  "english": "The Supreme Self of him who is self-controlled and peaceful is balanced in cold and heat, pleasure and pain, as also in honour and dishonour.",
+  "takeaway": {
+   "en": "A calm, steady mind stays balanced through praise, insult, pleasure and pain.",
+   "hi": "शांत और संयमित मन तारीफ़-अपमान, सुख-दुख में भी स्थिर रहता है।"
+  },
+  "themes": [],
+  "commentary": "For the self-controlled and peaceful person, the Supreme Self is steady—equally present in cold and heat, pleasure and pain, honor and dishonor. Equanimity across opposites is both the sign of progress and the condition for deeper realization. Balance invites the Divine closer."
+ },
+ {
+  "id": "6.8",
+  "chapter": 6,
+  "verse": 8,
+  "sanskrit": "ज्ञानविज्ञानतृप्तात्मा कूटस्थो विजितेन्द्रियः ।\nयुक्त इत्युच्यते योगी समलोष्टाश्मकाञ्चनः ॥",
+  "transliteration": "jñānavijñānatṛptātmā kūṭastho vijitendriyaḥ\nyukta ityucyate yogī samaloṣṭāśmakāñcanaḥ",
+  "hindi": "ज्ञान और विज्ञान से तृप्त, अविचल, इंद्रियों को जीते, मिट्टी के ढेले, पत्थर और सोने को समान देखने वाला योगी—वही सच में युक्त है। यह मौलिक अप्राथमिकता परवाह न करना नहीं बल्कि भौतिक मूल्यों से नियंत्रित न होना है",
+  "english": "The Yogi who is satisfied with the knowledge and the wisdom (of the Self), who has conquered the senses, and to whom a clod of earth, a piece of stone and gold are the same, is said to be harmonised (i.e., is said to have attained Nirvikalpa Samadhi).",
+  "takeaway": {
+   "en": "When you're content within, gold and stone stop ruling you.",
+   "hi": "जब तुम भीतर से संतुष्ट हो, तो सोना और पत्थर तुम्हें नहीं चलाते।"
+  },
+  "themes": [],
+  "commentary": "The yogi satisfied with knowledge and wisdom, unshakable, with senses mastered, seeing a clod of earth, stone, and gold as equal—such a one is truly united. This radical non-preference isn't about not caring but about not being controlled by material values."
+ },
+ {
+  "id": "6.9",
+  "chapter": 6,
+  "verse": 9,
+  "sanskrit": "सुहृन्मित्रार्युदासीनमध्यस्थद्वेष्यबन्धुषु ।\nसाधुष्वपि च पापेषु समबुद्धिर्विशिष्यते ॥",
+  "transliteration": "suhṛnmitrāryudāsīnamadhyasthadveṣyabandhuṣu\nsādhuṣvapi ca pāpeṣu samabuddhirviśiṣyate",
+  "hindi": "जो सुहृद, मित्र, शत्रु, उदासीन, मध्यस्थ, द्वेषी, बंधु, संत और पापियों के प्रति समान भाव रखता है, वह श्रेष्ठ है। यह व्यापक सूची सभी संभावित संबंधों को कवर करती है—सच्ची समता किसी को बाहर नहीं छोड़ती",
+  "english": "He who is of the same mind to the good-hearted, friends, enemies, the indifferent, the neutral, the hateful, the relatives, the righteous and the unrighteous, excels.",
+  "takeaway": {
+   "en": "Hold the same steady heart toward friends, rivals, and strangers alike.",
+   "hi": "दोस्त हो या विरोधी, सबके लिए अपना मन एक-सा रखो।"
+  },
+  "themes": [],
+  "commentary": "The one who maintains equal regard toward well-wishers, friends, enemies, neutrals, mediators, hateful ones, relatives, saints, and sinners excels among people. This comprehensive list covers all possible relationships—true equanimity leaves no one out."
+ },
+ {
+  "id": "6.10",
+  "chapter": 6,
+  "verse": 10,
+  "sanskrit": "योगी युञ्जीत सततमात्मानं रहसि स्थितः ।\nएकाकी यतचित्तात्मा निराशीरपरिग्रहः ॥",
+  "transliteration": "yogī yuñjīta satatamātmānaṃ rahasi sthitaḥ\nekākī yatacittātmā nirāśīraparigrahaḥ",
+  "hindi": "योगी को निरंतर मन स्थिर करने का अभ्यास करना चाहिए, एकांत में रहते हुए, अकेले, शरीर और मन संयमित, आशाओं और संग्रह से मुक्त। ये बाहरी स्थितियां हैं जो आंतरिक कार्य का समर्थन करती हैं: सादगी, एकांत, और संचय से स्वतंत्रता",
+  "english": "Let the Yogi try constantly to keep the mind steady, remaining in solitude, alone, with the mind and the body controlled, and free from hope and covetousness.",
+  "takeaway": {
+   "en": "Make quiet time alone, want less, and keep steadying your mind.",
+   "hi": "थोड़ा समय अकेले शांति में बिताओ, कम चाहो, और मन को रोज़ स्थिर करते रहो।"
+  },
+  "themes": [],
+  "commentary": "The yogi should constantly practice steadying the mind, dwelling in solitude, alone, with body and mind controlled, free from hopes and possessions. These are the external conditions that support inner work: simplicity, solitude, and freedom from accumulation."
+ },
+ {
+  "id": "6.11",
+  "chapter": 6,
+  "verse": 11,
+  "sanskrit": "शुचौ देशे प्रतिष्ठाप्य स्थिरमासनमात्मनः ।\nनात्युच्छ्रितं नातिनीचं चैलाजिनकुशोत्तरम् ॥",
+  "transliteration": "śucau deśe pratiṣṭhāpya sthiramāsanamātmanaḥ\nnātyucchritaṃ nātinīcaṃ cailājinakuśottaram",
+  "hindi": "स्वच्छ स्थान में एक स्थिर आसन स्थापित करें, न बहुत ऊंचा न बहुत नीचा, कपड़े, चमड़े और कुश से ढका हुआ। ये व्यावहारिक ध्यान निर्देश दिखाते हैं कि भौतिक व्यवस्था मायने रखती है—एक समर्पित, आरामदायक स्थान बनाएं जो निरंतर अभ्यास का समर्थन करे",
+  "english": "In a clean spot, having established a firm seat of his own, neither too high nor too low, made of a cloth, a skin and Kusa-grass, one over the other.",
+  "takeaway": {
+   "en": "Make a clean, steady space for stillness; your surroundings shape your calm.",
+   "hi": "शांति के लिए एक साफ़, स्थिर जगह बनाओ; माहौल मन को संभालता है।"
+  },
+  "themes": [],
+  "commentary": "Establish a firm seat in a clean place, neither too high nor too low, covered with cloth, skin, and grass. These practical meditation instructions show that the physical setup matters—create a dedicated, comfortable space that supports consistent practice."
+ },
+ {
+  "id": "6.12",
+  "chapter": 6,
+  "verse": 12,
+  "sanskrit": "तत्रैकाग्रं मनः कृत्वा यतचित्तेन्द्रियक्रियः ।\nउपविश्यासने युञ्ज्याद्योगमात्मविशुद्धये ॥",
+  "transliteration": "tatraikāgraṃ manaḥ kṛtvā yatacittendriyakriyaḥ\nupaviśyāsane yuñjyādyogamātmaviśuddhaye",
+  "hindi": "वहां बैठकर, मन को एकाग्र करके, मन और इंद्रियों की क्रियाओं को नियंत्रित करके, आत्मशुद्धि के लिए योग का अभ्यास करें। ध्यान का उद्देश्य स्पष्ट रूप से बताया गया है: अलौकिक शक्तियां या पलायन नहीं, बल्कि अपने को शुद्ध करना। यह एक व्यावहारिक, प्राप्य लक्ष्य है",
+  "english": "There, having made the mind one-pointed, with the actions of the mind and the senses controlled, let him, seated on the seat, practise Yoga for the purification of the self.",
+  "takeaway": {
+   "en": "Sit still, gather your scattered mind, and let it make you clearer.",
+   "hi": "शांत बैठो, बिखरे मन को एक जगह लाओ, भीतर से निखरते जाओगे।"
+  },
+  "themes": [],
+  "commentary": "Seated there, making the mind one-pointed, controlling the activities of mind and senses, practice yoga for self-purification. The purpose of meditation is clearly stated: not supernatural powers or escape, but purifying yourself. That's a grounded, achievable goal."
+ },
+ {
+  "id": "6.13",
+  "chapter": 6,
+  "verse": 13,
+  "sanskrit": "समं कायशिरोग्रीवं धारयन्नचलं स्थिरः ।\nसम्प्रेक्ष्य नासिकाग्रं स्वं दिशश्चानवलोकयन् ॥",
+  "transliteration": "samaṃ kāyaśirogrīvaṃ dhārayannacalaṃ sthiraḥ\nsamprekṣya nāsikāgraṃ svaṃ diśaścānavalokayan",
+  "hindi": "शरीर, सिर और गर्दन को सीधा और स्थिर रखें, अपनी नासिका के अग्र भाग को देखते हुए इधर-उधर न देखें। उचित मुद्रा मनमानी नहीं—यह शांति बनाए रखते हुए सतर्कता का समर्थन करती है। तनाव और ढीलेपन के बीच यह मध्य मार्ग वह जगह है जहां ध्यान होता है",
+  "english": "Let him firmly hold his body, head and neck erect and still, gazing at the tip of his nose, without looking around.",
+  "takeaway": {
+   "en": "Sit tall and still, eyes softly settled; let the world wait.",
+   "hi": "सीधे और स्थिर बैठो, नज़र को ठहरने दो; दुनिया थोड़ा इंतज़ार कर सकती है।"
+  },
+  "themes": [],
+  "commentary": "Hold the body, head, and neck erect and still, gazing at the tip of your nose without looking around. Proper posture isn't arbitrary—it supports alertness while maintaining calm. This middle path between tension and collapse is where meditation happens."
+ },
+ {
+  "id": "6.14",
+  "chapter": 6,
+  "verse": 14,
+  "sanskrit": "प्रशान्तात्मा विगतभीर्ब्रह्मचारिव्रते स्थितः ।\nमनः संयम्य मच्चित्तो युक्त आसीत मत्परः ॥",
+  "transliteration": "praśāntātmā vigatabhīrbrahmacārivrate sthitaḥ\nmanaḥ saṃyamya maccitto yukta āsīta matparaḥ",
+  "hindi": "प्रशांत मन से, निर्भय, ब्रह्मचर्य में स्थित, मन को नियंत्रित करते हुए, परमात्मा को परम लक्ष्य मानकर—इस प्रकार बैठें। आंतरिक गुण बाहरी मुद्रा जितने ही मायने रखते हैं: शांति, साहस, आत्म-संयम, और जो वास्तव में मायने रखता है उस पर स्पष्ट ध्यान",
+  "english": "Serene-minded, fearless, firm in the vow of a Brahmachari, having controlled the mind, thinking of Me and balanced in mind, let him sit, having Me as his supreme goal.",
+  "takeaway": {
+   "en": "Sit calm and unafraid, your mind gathered on what matters most.",
+   "hi": "शांत और निडर होकर बैठो, मन को उस पर टिकाओ जो सबसे ज़रूरी है।"
+  },
+  "themes": [],
+  "commentary": "With a serene mind, fearless, established in celibacy, controlling the mind, thinking of the Divine as the supreme goal—sit thus. The inner qualities matter as much as the outer posture: peace, courage, self-control, and clear focus on what ultimately matters."
+ },
+ {
+  "id": "6.15",
+  "chapter": 6,
+  "verse": 15,
+  "sanskrit": "युञ्जन्नेवं सदात्मानं योगी नियतमानसः ।\nशान्तिं निर्वाणपरमां मत्संस्थामधिगच्छति ॥",
+  "transliteration": "yuñjannevaṃ sadātmānaṃ yogī niyatamānasaḥ\nśāntiṃ nirvāṇaparamāṃ matsaṃsthāmadhigacchati",
+  "hindi": "इस प्रकार सदा मन को संतुलित रखते हुए, संयमित मन वाला योगी परमात्मा में स्थित शांति को प्राप्त करता है, जो मोक्ष में परिणत होती है। निरंतर अभ्यास स्थायी शांति की ओर ले जाता है—केवल ध्यान के दौरान नहीं बल्कि परम सत्य में निहित निरंतर अवस्था के रूप में",
+  "english": "Thus always keeping the mind balanced, the Yogi, with the mind controlled, attains to the peace abiding in Me, which culminates in liberation.",
+  "takeaway": {
+   "en": "Steady your mind daily, and a deep, lasting peace becomes home.",
+   "hi": "रोज़ मन को थामे रखो, गहरी और स्थायी शांति तुम्हारा घर बन जाएगी।"
+  },
+  "themes": [],
+  "commentary": "Thus always keeping the mind balanced, the yogi with controlled mind attains the peace established in the Divine, culminating in liberation. Consistent practice leads to permanent peace—not just during meditation but as an ongoing state rooted in the ultimate reality."
+ },
+ {
+  "id": "6.16",
+  "chapter": 6,
+  "verse": 16,
+  "sanskrit": "नात्यश्नतस्तु योगोऽस्ति न चैकान्तमनश्नतः ।\nन चातिस्वप्नशीलस्य जाग्रतो नैव चार्जुन ॥",
+  "transliteration": "nātyaśnatastu yogo'sti na caikāntamanaśnataḥ\nna cātisvapnaśīlasya jāgrato naiva cārjuna",
+  "hindi": "योग न उनके लिए है जो बहुत खाते हैं न जो बहुत कम, न जो बहुत सोते हैं न जो बहुत जागते हैं। अतिरेक अभ्यास को नष्ट करते हैं। यह व्यावहारिक ज्ञान मानता है कि आध्यात्मिक प्रगति के लिए शरीर की उचित देखभाल होनी चाहिए—न लाड़-प्यार न दंड",
+  "english": "Verily Yoga is not possible for him who eats too much, nor for him who does not eat at all, nor for him who sleeps too much, nor for him who is (always) awake, O Arjuna.",
+  "takeaway": {
+   "en": "Not too much, not too little — balance in food and sleep steadies you.",
+   "hi": "न ज़्यादा, न बहुत कम — खाने और सोने में संतुलन ही तुम्हें स्थिर रखता है।"
+  },
+  "themes": [],
+  "commentary": "Yoga is not for those who eat too much or too little, nor for those who sleep too much or stay awake too much. Extremes sabotage practice. This practical wisdom recognizes that the body must be properly cared for—neither indulged nor punished—for spiritual progress."
+ },
+ {
+  "id": "6.17",
+  "chapter": 6,
+  "verse": 17,
+  "sanskrit": "युक्ताहारविहारस्य युक्तचेष्टस्य कर्मसु ।\nयुक्तस्वप्नावबोधस्य योगो भवति दुःखहा ॥",
+  "transliteration": "yuktāhāravihārasya yuktaceṣṭasya karmasu\nyuktasvapnāvabodhasya yogo bhavati duḥkhahā",
+  "hindi": "जो आहार, विहार, कर्म में प्रयास, और नींद व जागने में संतुलित है, उसके लिए योग दुख का नाशक बन जाता है। दैनिक आदतों में संतुलन आंतरिक रूपांतरण की नींव बनाता है। संयम प्रतिबंध नहीं—यह ज्ञान है जो शांति की बाधाएं हटाता है",
+  "english": "Yoga becomes the destroyer of pain for him who is moderate in eating and recreation (such as walking, etc.), who is moderate in exertion in actions, who is moderate in sleep and wakefulness.",
+  "takeaway": {
+   "en": "Balance your eating, rest, work and play, and peace follows.",
+   "hi": "खाने, सोने, काम और आराम में संतुलन रखो, सुकून खुद आएगा।"
+  },
+  "themes": [],
+  "commentary": "For one moderate in eating, recreation, effort in work, and sleep and waking, yoga becomes the destroyer of suffering. Balance in daily habits creates the foundation for inner transformation. Moderation isn't restriction—it's wisdom that removes obstacles to peace."
+ },
+ {
+  "id": "6.18",
+  "chapter": 6,
+  "verse": 18,
+  "sanskrit": "यदा विनियतं चित्तमात्मन्येवावतिष्ठते ।\nनिःस्पृहः सर्वकामेभ्यो युक्त इत्युच्यते तदा ॥",
+  "transliteration": "yadā viniyataṃ cittamātmanyevāvatiṣṭhate\nniḥspṛhaḥ sarvakāmebhyo yukta ityucyate tadā",
+  "hindi": "जब संयमित मन केवल आत्मा में स्थित हो जाता है, सभी इच्छित वस्तुओं की लालसा से मुक्त—तब व्यक्ति 'युक्त' कहलाता है। यह प्राप्त योग की परिभाषा है: मन स्वाभाविक रूप से घर रहता है, बाहरी वस्तुओं का पीछा नहीं करता। बेचैनी समाप्त होती है",
+  "english": "When the perfectly controlled mind rests in the Self only, free from longing for all the objects of desires, then it is said, 'He is united'.",
+  "takeaway": {
+   "en": "When your mind stops chasing and rests within, you are whole.",
+   "hi": "जब मन भागना छोड़कर भीतर ठहर जाए, तब तुम पूरे हो।"
+  },
+  "themes": [],
+  "commentary": "When the controlled mind rests in the Self alone, free from longing for all objects of desire—then one is called 'united.' This is the definition of yoga achieved: the mind naturally stays home, no longer chasing external objects. Restlessness ends."
+ },
+ {
+  "id": "6.19",
+  "chapter": 6,
+  "verse": 19,
+  "sanskrit": "यथा दीपो निवातस्थो नेङ्गते सोपमा स्मृता ।\nयोगिनो यतचित्तस्य युञ्जतो योगमात्मनः ॥",
+  "transliteration": "yathā dīpo nivātastho neṅgate sopamā smṛtā\nyogino yatacittasya yuñjato yogamātmanaḥ",
+  "hindi": "जैसे वायुरहित स्थान में दीपक नहीं हिलता—यही तुलना है आत्म-ध्यान में लीन योगी के संयमित मन की। यह सुंदर छवि पूर्ण स्थिरता को पकड़ती है: कठोर नहीं लेकिन स्थिर, जबरदस्ती नहीं लेकिन स्वाभाविक रूप से अचल",
+  "english": "As a lamp placed in a windless spot does not flicker — to such is compared the Yogi of controlled mind, practising Yoga in the Self (or absorbed in the Yoga of the Self).",
+  "takeaway": {
+   "en": "Like a flame where no wind reaches, your mind can rest steady.",
+   "hi": "जैसे बिना हवा के दीया नहीं डगमगाता, वैसे ही तुम्हारा मन भी स्थिर हो सकता है।"
+  },
+  "themes": [],
+  "commentary": "Like a lamp in a windless place that doesn't flicker—that's the comparison for the controlled mind of a yogi absorbed in meditation on the Self. This beautiful image captures perfect stillness: not rigid but stable, not forced but naturally steady."
+ },
+ {
+  "id": "6.20",
+  "chapter": 6,
+  "verse": 20,
+  "sanskrit": "यत्रोपरमते चित्तं निरुद्धं योगसेवया ।\nयत्र चैवात्मनात्मानं पश्यन्नात्मनि तुष्यति ॥",
+  "transliteration": "yatroparamate cittaṃ niruddhaṃ yogasevayā\nyatra caivātmanātmānaṃ paśyannātmani tuṣyati",
+  "hindi": "जब मन, योग अभ्यास से संयमित, स्थिर हो जाता है, और जब स्वयं द्वारा आत्मा को देखते हुए, व्यक्ति आत्मा में संतुष्ट हो जाता है— यही वर्णित अवस्था है। आत्मनिर्भरता अहंकार नहीं; यह खोजना है कि जो आपको चाहिए वह हमेशा भीतर था",
+  "english": "When the mind, restrained by the practice of Yoga attains to quietude and when seeing the Self by the self, he is satisfied in his own Self.",
+  "takeaway": {
+   "en": "When your mind grows still, you find contentment already within you.",
+   "hi": "जब मन शांत होता है, तुम अपने भीतर ही संतोष पा लेते हो।"
+  },
+  "themes": [],
+  "commentary": "When the mind, restrained by yoga practice, becomes still, and when seeing the Self by the self, one is satisfied in the Self—this is the state being described. Self-sufficiency isn't arrogance; it's discovering that what you need has always been within."
+ },
+ {
+  "id": "6.21",
+  "chapter": 6,
+  "verse": 21,
+  "sanskrit": "सुखमात्यन्तिकं यत्तद् बुद्धिग्राह्यमतीन्द्रियम् ।\nवेत्ति यत्र न चैवायं स्थितश्चलति तत्त्वतः ॥",
+  "transliteration": "sukhamātyantikaṃ yattad buddhigrāhyamatīndriyam\nvetti yatra na caivāyaṃ sthitaścalati tattvataḥ",
+  "hindi": "वह अनंत आनंद, शुद्ध बुद्धि द्वारा ग्राह्य, इंद्रियों से परे—जब योगी इसे जानता है और वहां स्थित होकर कभी सत्य से नहीं हिलता। यह परम फल है: एक सुख जो कभी समाप्त नहीं होता, सीधे जाना जाता है, आपके अस्तित्व की अचल नींव बन जाता है",
+  "english": "When he (the Yogi) feels that Infinite Bliss which can be grasped by the (pure) intellect and which transcends the senses, and established wherein he never moves from the Reality.",
+  "takeaway": {
+   "en": "The deepest joy isn't found through the senses, and once found, it holds you steady.",
+   "hi": "सबसे गहरा सुख इंद्रियों से परे है, और उसे पाकर तुम कभी डगमगाते नहीं।"
+  },
+  "themes": [],
+  "commentary": "That infinite bliss, grasped by purified intellect, beyond the senses—when the yogi knows it and established there never moves from truth. This is the ultimate fruit: a happiness that never ends, known directly, becoming the unshakeable ground of your being."
+ },
+ {
+  "id": "6.22",
+  "chapter": 6,
+  "verse": 22,
+  "sanskrit": "यं लब्ध्वा चापरं लाभं मन्यते नाधिकं ततः ।\nयस्मिन्स्थितो न दुःखेन गुरुणापि विचाल्यते ॥",
+  "transliteration": "yaṃ labdhvā cāparaṃ lābhaṃ manyate nādhikaṃ tataḥ\nyasminsthito na duḥkhena guruṇāpi vicālyate",
+  "hindi": "जिसे पाकर, व्यक्ति कोई अन्य लाभ बड़ा नहीं मानता; जिसमें स्थित होकर, भारी दुख से भी विचलित नहीं होता। यह परम सुरक्षा का वर्णन है: इतनी पूर्ण अवस्था कि कुछ तुलनीय नहीं, इतनी स्थिर कि कुछ इसे हिला नहीं सकता",
+  "english": "Which, having obtained, he thinks there is no other gain superior to it; wherein established, he is not moved even by heavy sorrow.",
+  "takeaway": {
+   "en": "Find the peace within, and even heavy sorrow cannot shake you.",
+   "hi": "भीतर की शांति पा लो, तो भारी दुख भी तुम्हें डिगा नहीं पाएगा।"
+  },
+  "themes": [],
+  "commentary": "Having obtained which, one thinks no other gain is greater; established in which, one is not shaken even by heavy sorrow. This describes the ultimate security: a state so fulfilling that nothing compares, so stable that nothing can disturb it."
+ },
+ {
+  "id": "6.23",
+  "chapter": 6,
+  "verse": 23,
+  "sanskrit": "तं विद्याद् दुःखसंयोगवियोगं योगसंज्ञितम् ।\nस निश्चयेन योक्तव्यो योगोऽनिर्विण्णचेतसा ॥",
+  "transliteration": "taṃ vidyād duḥkhasaṃyogaviyogaṃ yogasaṃjñitam\nsa niścayena yoktavyo yogo'nirviṇṇacetasā",
+  "hindi": "जानो कि दुख के संयोग से वियोग को योग कहते हैं। इस योग का अभ्यास दृढ़ संकल्प और निरुत्साहित न होने वाले मन से करना चाहिए। यह स्पष्ट परिभाषा जटिलता को काटती है: योग का अर्थ है दुख से अपने संबंध को समाप्त करना। और इसके लिए निरंतर, धैर्यपूर्ण प्रयास चाहिए",
+  "english": "Let that be known by the name of Yoga, the severance from union with pain. This Yoga should be practised with determination and with an undesponding mind.",
+  "takeaway": {
+   "en": "Freedom from pain is the path; walk it steadily, without losing heart.",
+   "hi": "दुख से जुड़ाव तोड़ना ही योग है, धैर्य से बिना हारे चलते रहो।"
+  },
+  "themes": [],
+  "commentary": "Know that severance from union with pain is called yoga. This yoga should be practiced with determination and an undiscouraged mind. This clear definition cuts through complexity: yoga means ending your connection with suffering. And it requires persistent, patient effort."
+ },
+ {
+  "id": "6.24",
+  "chapter": 6,
+  "verse": 24,
+  "sanskrit": "सङ्कल्पप्रभवान्कामांस्त्यक्त्वा सर्वानशेषतः ।\nमनसैवेन्द्रियग्रामं विनियम्य समन्ततः ॥",
+  "transliteration": "saṅkalpaprabhavānkāmāṃstyaktvā sarvānaśeṣataḥ\nmanasaivendriyagrāmaṃ viniyamya samantataḥ",
+  "hindi": "कल्पना से जन्मी सभी इच्छाओं को पूर्णतः त्यागकर और मन द्वारा सभी इंद्रियों को हर दिशा से पूर्णतः संयमित करके—यह गहरे ध्यान की तैयारी है: मानसिक कल्पनाओं को छोड़ना और बिखरे ध्यान को एकत्र करना",
+  "english": "Abandoning without reserve all desires born of Sankalpa (thought and imagination) and completely restraining the whole group of the senses by the mind from all sides.",
+  "takeaway": {
+   "en": "Let go of imagined wants, and gently gather your scattered attention.",
+   "hi": "कल्पना से जन्मी चाहतें छोड़ो, और बिखरे मन को धीरे से समेटो।"
+  },
+  "themes": [],
+  "commentary": "Completely abandoning all desires born of imagination and thoroughly restraining all the senses with the mind from every direction—this is the preparation for deep meditation: letting go of mental fantasies and gathering scattered attention."
+ },
+ {
+  "id": "6.25",
+  "chapter": 6,
+  "verse": 25,
+  "sanskrit": "शनैः शनैरुपरमेद् बुद्ध्या धृतिगृहीतया ।\nआत्मसंस्थं मनः कृत्वा न किञ्चिदपि चिन्तयेत् ॥",
+  "transliteration": "śanaiḥ śanairuparamed buddhyā dhṛtigṛhītayā\nātmasaṃsthaṃ manaḥ kṛtvā na kiñcidapi cintayet",
+  "hindi": "धीरे-धीरे, कदम दर कदम, दृढ़ विश्वास के साथ, मन को शांत होने दें। मन को आत्मा में स्थापित करके, कुछ और न सोचें। प्रगति धीरे- धीरे होती है—जबरदस्ती न करें। दृढ़ संकल्प के साथ स्थिर धैर्य मन को स्वाभाविक रूप से घर लाता है",
+  "english": "Little by little let him attain to quietude by the intellect held firmly; having made the mind establish itself in the Self, let him not think of anything.",
+  "takeaway": {
+   "en": "Calm comes slowly; be patient and steady, and let your mind settle.",
+   "hi": "शांति धीरे-धीरे आती है, धैर्य रखो और मन को ठहरने दो।"
+  },
+  "themes": [],
+  "commentary": "Gradually, step by step, with firm conviction, let the mind become still. Having established the mind in the Self, think of nothing else. Progress is gradual—don't force it. Steady patience with firm resolve brings the mind home naturally."
+ },
+ {
+  "id": "6.26",
+  "chapter": 6,
+  "verse": 26,
+  "sanskrit": "यतो यतो निश्चरति मनश्चञ्चलमस्थिरम् ।\nततस्ततो नियम्यैतदात्मन्येव वशं नयेत् ॥",
+  "transliteration": "yato yato niścarati manaścañcalamasthiram\ntatastato niyamyaitadātmanyeva vaśaṃ nayet",
+  "hindi": "जब भी चंचल, अस्थिर मन भटके, उसे जहां भी गया वहां से वापस लाकर केवल आत्मा के नियंत्रण में लौटाएं। यह आवश्यक ध्यान निर्देश है: भटकना देखें, धीरे से लौटें। कोई निर्णय नहीं, बस धैर्यपूर्ण पुनर्निर्देशन, बार-बार",
+  "english": "From whatever cause the restless and unsteady mind wanders away, from that let him restrain it and bring it under the control of the Self alone.",
+  "takeaway": {
+   "en": "Each time your mind wanders, gently bring it back home.",
+   "hi": "मन जितनी बार भटके, उतनी बार उसे प्यार से वापस ले आओ।"
+  },
+  "themes": [],
+  "commentary": "Whenever the restless, unsteady mind wanders off, bring it back from wherever it went and return it to the control of the Self alone. This is the essential meditation instruction: notice wandering, gently return. No judgment, just patient redirection, again and again."
+ },
+ {
+  "id": "6.27",
+  "chapter": 6,
+  "verse": 27,
+  "sanskrit": "प्रशान्तमनसं ह्येनं योगिनं सुखमुत्तमम् ।\nउपैति शान्तरजसं ब्रह्मभूतमकल्मषम् ॥",
+  "transliteration": "praśāntamanasaṃ hyenaṃ yoginaṃ sukhamuttamam\nupaiti śāntarajasaṃ brahmabhūtamakalmaṣam",
+  "hindi": "इस योगी को परम सुख प्राप्त होता है जिसका मन शांत है, जिसका रजोगुण शांत हो गया है, जो ब्रह्मरूप हो गया है, और जो दोष से मुक्त है। यह अंतिम अवस्था अतिमानवीय नहीं—जब सभी विक्षेप शांत होते हैं तो यह आपकी स्वाभाविक स्थिति है: शुद्ध, शांत, आनंदमय चेतना",
+  "english": "Supreme Bliss verily comes to this Yogi whose mind is quite peaceful, whose passion is quieted, who has become Brahman and who is free from sin.",
+  "takeaway": {
+   "en": "When your restless mind settles, the deepest joy finds you on its own.",
+   "hi": "जब तुम्हारा बेचैन मन शांत होता है, सबसे गहरा आनंद खुद तुम तक आता है।"
+  },
+  "themes": [],
+  "commentary": "Supreme bliss comes to this yogi whose mind is peaceful, whose passion is quieted, who has become one with Brahman, and who is free from impurity. This final state isn't superhuman—it's your natural condition when all disturbances settle: pure, peaceful, blissful awareness."
+ },
+ {
+  "id": "6.28",
+  "chapter": 6,
+  "verse": 28,
+  "sanskrit": "युञ्जन्नेवं सदात्मानं योगी विगतकल्मषः ।\nसुखेन ब्रह्मसंस्पर्शमत्यन्तं सुखमश्नुते ॥",
+  "transliteration": "yuñjannevaṃ sadātmānaṃ yogī vigatakalmaṣaḥ\nsukhena brahmasaṃsparśamatyantaṃ sukhamaśnute",
+  "hindi": "निरंतर अभ्यास से योगी दोषों से मुक्त होकर सहजता से ब्रह्मस्पर्श का अनंत आनंद पाता है। 'सहजता' शब्द पर ध्यान दें—जो पहले असंभव लगता है, समर्पित अभ्यास से स्वाभाविक हो जाता है। लगाया गया प्रयास अंततः सहज आनंद देता है",
+  "english": "The Yogi, always engaging the mind thus (in the practice of Yoga), freed from sins, easily enjoys the Infinite Bliss of contact with Brahman (the Eternal).",
+  "takeaway": {
+   "en": "Keep practicing gently; what feels hard now becomes effortless joy.",
+   "hi": "धीरे-धीरे अभ्यास करते रहो, जो आज कठिन है वही सहज आनंद बनेगा।"
+  },
+  "themes": [],
+  "commentary": "Through consistent practice, the yogi becomes free from impurities and easily enjoys the infinite bliss of touching Brahman. Notice the word 'easily'—what seems impossible at first becomes natural through dedicated practice. The effort invested eventually yields effortless joy."
+ },
+ {
+  "id": "6.29",
+  "chapter": 6,
+  "verse": 29,
+  "sanskrit": "सर्वभूतस्थमात्मानं सर्वभूतानि चात्मनि ।\nईक्षते योगयुक्तात्मा सर्वत्र समदर्शनः ॥",
+  "transliteration": "sarvabhūtasthamātmānaṃ sarvabhūtāni cātmani\nīkṣate yogayuktātmā sarvatra samadarśanaḥ",
+  "hindi": "समाहित मन वाला योगी सभी प्राणियों में आत्मा और आत्मा में सभी प्राणियों को देखता है—सर्वत्र समान देखता है। यह एकता की दृष्टि है जो अलगाव को घोलती है। जब आप सच में दूसरों में खुद को देखते हैं, करुणा और समझ स्वाभाविक रूप से उभरती है",
+  "english": "With the mind harmonised by Yoga he sees the Self abiding in all beings and all beings in the Self; he sees the same everywhere.",
+  "takeaway": {
+   "en": "A settled mind sees itself in everyone, and everyone in itself.",
+   "hi": "शांत मन हर किसी में खुद को देखता है, और खुद में हर किसी को।"
+  },
+  "themes": [],
+  "commentary": "The yogi with a harmonized mind sees the Self dwelling in all beings and all beings in the Self—seeing the same everywhere. This is the vision of unity that dissolves separation. When you truly see yourself in others, compassion and understanding arise naturally."
+ },
+ {
+  "id": "6.30",
+  "chapter": 6,
+  "verse": 30,
+  "sanskrit": "यो मां पश्यति सर्वत्र सर्वं च मयि पश्यति ।\nतस्याहं न प्रणश्यामि स च मे न प्रणश्यति ॥",
+  "transliteration": "yo māṃ paśyati sarvatra sarvaṃ ca mayi paśyati\ntasyāhaṃ na praṇaśyāmi sa ca me na praṇaśyati",
+  "hindi": "जो कृष्ण को सर्वत्र और सब कुछ कृष्ण में देखता है, वह कभी परमात्मा से संबंध नहीं खोता, और परमात्मा उसे कभी नहीं खोते। यह पारस्परिक, अटूट बंधन वादा है: एक बार यह दृष्टि स्थिर हो जाए, आप फिर कभी सच में अकेले या त्यागे हुए नहीं होते",
+  "english": "He who sees Me everywhere and sees everything in Me, he never becomes separated from Me, nor do I become separated from him.",
+  "takeaway": {
+   "en": "See the divine in everything, and you are never truly alone.",
+   "hi": "हर चीज़ में ई श्वर को देखो, फिर तुम कभी अकेले नहीं हो।"
+  },
+  "themes": [],
+  "commentary": "One who sees Krishna everywhere and everything in Krishna never loses connection with the Divine, and the Divine never loses them. This mutual, unbreakable bond is the promise: once this vision stabilizes, you're never truly alone or abandoned again."
+ },
+ {
+  "id": "6.31",
+  "chapter": 6,
+  "verse": 31,
+  "sanskrit": "सर्वभूतस्थितं यो मां भजत्येकत्वमास्थितः ।\nसर्वथा वर्तमानोऽपि स योगी मयि वर्तते ॥",
+  "transliteration": "sarvabhūtasthitaṃ yo māṃ bhajatyekatvamāsthitaḥ\nsarvathā vartamāno'pi sa yogī mayi vartate",
+  "hindi": "जो भी सभी प्राणियों में बसे परमात्मा को एकत्व में स्थित होकर पूजता है—वह योगी बाहरी जीवनशैली की परवाह किए बिना ईश्वर में रहता है। आपकी परिस्थितियां आपकी आध्यात्मिक स्थिति तय नहीं करतीं; एकता की आपकी आंतरिक पहचान करती है। मुक्ति इस बारे में नहीं कि आप कहां रहते हैं बल्कि कैसे देखते हैं",
+  "english": "He who, being established in unity, worships Me Who dwells in all beings, that Yogi abides in Me, whatever may be his mode of living.",
+  "takeaway": {
+   "en": "See the sacred in everyone, and you're home wherever life takes you.",
+   "hi": "हर किसी में उसी एक को देखो, फिर तुम कहीं भी रहो, उसी में रहते हो।"
+  },
+  "themes": [],
+  "commentary": "Whoever worships the Divine dwelling in all beings, established in unity—that yogi lives in God regardless of their external lifestyle. Your circumstances don't determine your spiritual state; your inner recognition of unity does. Liberation isn't about where you live but how you see."
+ },
+ {
+  "id": "6.32",
+  "chapter": 6,
+  "verse": 32,
+  "sanskrit": "आत्मौपम्येन सर्वत्र समं पश्यति योऽर्जुन ।\nसुखं वा यदि वा दुःखं स योगी परमो मतः ॥",
+  "transliteration": "ātmaupamyena sarvatra samaṃ paśyati yo'rjuna\nsukhaṃ vā yadi vā duḥkhaṃ sa yogī paramo mataḥ",
+  "hindi": "सर्वोच्च योगी अपने अनुभव के माध्यम से सर्वत्र समानता देखता है—दूसरों के सुख-दुख को अपना अनुभव करता है। यह दार्शनिक विरक्ति नहीं बल्कि गहरी सहानुभूति है। सच्ची आध्यात्मिक प्रगति दूसरों के दुख-सुख के प्रति आपकी संवेदनशीलता बढ़ाती है, घटाती नहीं",
+  "english": "He who, through the likeness of the Self, O Arjuna, sees equality everywhere, be it pleasure or pain, he is regarded as the highest Yogi.",
+  "takeaway": {
+   "en": "Feel others' joy and pain as your own—that's the deepest strength.",
+   "hi": "दूसरों का सुख-दुख अपना समझकर महसूस करो, यही सबसे गहरी साधना है।"
+  },
+  "themes": [],
+  "commentary": "The highest yogi sees equality everywhere through the lens of their own experience—feeling others' pleasure and pain as their own. This isn't philosophical detachment but profound empathy. True spiritual advancement increases, not decreases, your sensitivity to others' suffering and joy."
+ },
+ {
+  "id": "6.33",
+  "chapter": 6,
+  "verse": 33,
+  "sanskrit": "अर्जुन उवाच ।\nयोऽयं योगस्त्वया प्रोक्तः साम्येन मधुसूदन ।\nएतस्याहं न पश्यामि चञ्चलत्वात्स्थितिं स्थिराम् ॥",
+  "transliteration": "arjuna uvāca\nyo'yaṃ yogastvayā proktaḥ sāmyena madhusūdana\netasyāhaṃ na paśyāmi cañcalatvātsthitiṃ sthirām",
+  "hindi": "अर्जुन ईमानदारी से स्वीकार करते हैं कि मन की चंचलता को देखते हुए वे नहीं देख पाते कि यह समत्व योग कैसे बनाए रखा जाए। यह परिचित संदेह दिखाता है कि महान योद्धा भी मानसिक नियंत्रण से जूझते हैं। कठिनाई स्वीकारना समाधान खोजने का पहला कदम है",
+  "english": "Arjuna said — This Yoga of equanimity taught by Thee, O Krishna, I do not see its steady continuance, because of the restlessness (of the mind).",
+  "takeaway": {
+   "en": "Struggling to stay calm with a restless mind? Even Arjuna admitted it.",
+   "hi": "मन बेचैन रहता है और शांत रहना मुश्किल लगता है? अर्जुन ने भी यही माना था।"
+  },
+  "themes": [],
+  "commentary": "Arjuna honestly admits he can't see how this yoga of equanimity can be maintained, given the mind's restlessness. This relatable doubt shows that even great warriors struggle with mental control. Acknowledging difficulty is the first step toward finding solutions."
+ },
+ {
+  "id": "6.34",
+  "chapter": 6,
+  "verse": 34,
+  "sanskrit": "चञ्चलं हि मनः कृष्ण प्रमाथि बलवद् दृढम् ।\nतस्याहं निग्रहं मन्ये वायोरिव सुदुष्करम् ॥",
+  "transliteration": "cañcalaṃ hi manaḥ kṛṣṇa pramāthi balavad dṛḍham\ntasyāhaṃ nigrahaṃ manye vāyoriva suduṣkaram",
+  "hindi": "मन चंचल, प्रमथन स्वभाव का, शक्तिशाली और हठी है—इसे नियंत्रित करना वायु को नियंत्रित करने जितना कठिन लगता है। अर्जुन का जीवंत वर्णन वही पकड़ता है जो हम सब अनुभव करते हैं। यह जानना कि एक महान वीर को भी मन चुनौतीपूर्ण लगा, अजीब तरह से सांत्वनादायक है",
+  "english": "The mind verily is restless, turbulent, strong and unyielding, O Krishna: I deem it as difficult to control it as to control the wind.",
+  "takeaway": {
+   "en": "If your mind feels like wild wind, you're not alone.",
+   "hi": "मन हवा-सा बेकाबू लगे, तो तुम अकेले नहीं हो।"
+  },
+  "themes": [],
+  "commentary": "The mind is restless, turbulent, powerful, and obstinate—controlling it seems as difficult as controlling the wind. Arjuna's vivid description captures what we all experience. Knowing that even a great hero found the mind challenging can be oddly comforting."
+ },
+ {
+  "id": "6.35",
+  "chapter": 6,
+  "verse": 35,
+  "sanskrit": "श्रीभगवानुवाच ।\nअसंशयं महाबाहो मनो दुर्निग्रहं चलम् ।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥",
+  "transliteration": "śrībhagavānuvāca\nasaṃśayaṃ mahābāho mano durnigrahaṃ calam\nabhyāsena tu kaunteya vairāgyeṇa ca gṛhyate",
+  "hindi": "कृष्ण सहमत हैं कि मन को नियंत्रित करना कठिन है, लेकिन समाधान देते हैं: अभ्यास और वैराग्य। अभ्यास का अर्थ है समय के साथ निरंतर प्रयास; वैराग्य का अर्थ है परिणामों से आसक्ति कम करना। ये दो पंख मिलकर असंभव को संभव बनाते हैं",
+  "english": "The Blessed Lord said — Undoubtedly, O mighty-armed Arjuna, the mind is difficult to control and restless; but by practice and by dispassion it may be restrained.",
+  "takeaway": {
+   "en": "Your restless mind can be steadied through daily practice and letting go.",
+   "hi": "मन चंचल है, पर रोज़ के अभ्यास और मोह छोड़ने से तुम उसे थाम सकते हो।"
+  },
+  "themes": [],
+  "commentary": "Krishna agrees the mind is difficult to control, but offers the solution: practice and dispassion. Practice means consistent effort over time; dispassion means reducing attachment to outcomes. These two wings together make the impossible possible."
+ },
+ {
+  "id": "6.36",
+  "chapter": 6,
+  "verse": 36,
+  "sanskrit": "असंयतात्मना योगो दुष्प्राप इति मे मतिः ।\nवश्यात्मना तु यतता शक्योऽवाप्तुमुपायतः ॥",
+  "transliteration": "asaṃyatātmanā yogo duṣprāpa iti me matiḥ\nvaśyātmanā tu yatatā śakyo'vāptumupāyataḥ",
+  "hindi": "असंयमित व्यक्ति के लिए योग कठिन है लेकिन सही उपायों से प्रयत्न करने वाले संयमित व्यक्ति के लिए संभव है। यह यथार्थवादी प्रोत्साहन है: सफलता के लिए आत्म-नियंत्रण और सही तकनीक दोनों चाहिए। न केवल इच्छाशक्ति पर्याप्त है न केवल विधि—दोनों चाहिए",
+  "english": "I think Yoga is hard to be attained by one of uncontrolled self, but the self-controlled and striving one can attain to it by the (proper) means.",
+  "takeaway": {
+   "en": "Inner peace is hard alone, but steady effort with the right method gets you there.",
+   "hi": "मन को साधना कठिन है, पर लगन और सही तरीके से तुम ज़रूर पहुँचोगे।"
+  },
+  "themes": [],
+  "commentary": "Yoga is hard for the uncontrolled self but achievable for the self-controlled person who strives using proper methods. This is realistic encouragement: success requires both self-mastery and right technique. Neither willpower alone nor method alone suffices—you need both."
+ },
+ {
+  "id": "6.37",
+  "chapter": 6,
+  "verse": 37,
+  "sanskrit": "अर्जुन उवाच ।\nअयतिः श्रद्धयोपेतो योगाच्चलितमानसः ।\nअप्राप्य योगसंसिद्धिं कां गतिं कृष्ण गच्छति ॥",
+  "transliteration": "arjuna uvāca\nayatiḥ śraddhayopeto yogāccalitamānasaḥ\naprāpya yogasaṃsiddhiṃ kāṃ gatiṃ kṛṣṇa gacchati",
+  "hindi": "अर्जुन एक आम भय उठाते हैं: उसका क्या होता है जिसमें श्रद्धा है और जिसने मार्ग शुरू किया लेकिन जिसका मन भटक गया और जिसने यात्रा पूरी नहीं की? 'आध्यात्मिक विफलता' के बारे में यह प्रश्न एक गहरी चिंता को छूता है जो कई साधक साझा करते हैं",
+  "english": "Arjuna said — He who is unable to control himself though he has the faith, and whose mind wanders away from Yoga, what end does he, having failed to attain perfection in Yoga, meet, O Krishna?",
+  "takeaway": {
+   "en": "It's human to fear that falling short means your effort was wasted.",
+   "hi": "यह डर स्वाभाविक है कि अधूरी कोशिश कहीं बेकार न जाए।"
+  },
+  "themes": [],
+  "commentary": "Arjuna raises a common fear: what happens to someone who has faith and begins the path but whose mind wanders and who doesn't complete the journey? This question about 'spiritual failure' touches a deep anxiety many seekers share."
+ },
+ {
+  "id": "6.38",
+  "chapter": 6,
+  "verse": 38,
+  "sanskrit": "कच्चिन्नोभयविभ्रष्टश्छिन्नाभ्रमिव नश्यति ।\nअप्रतिष्ठो महाबाहो विमूढो ब्रह्मणः पथि ॥",
+  "transliteration": "kaccinnobhayavibhraṣṭaśchinnābhramiva naśyati\napratiṣṭho mahābāho vimūḍho brahmaṇaḥ pathi",
+  "hindi": "क्या असफल योगी छिन्न-भिन्न बादल की तरह नष्ट हो जाता है—सांसारिक सफलता और आध्यात्मिक उपलब्धि दोनों से गिरकर, कुछ भी शेष नहीं? अर्जुन दो लोकों के बीच फंसे रहने से डरते हैं। यह आधे-अधूरे प्रयासों के जोखिम को पकड़ता है जो परिवर्तन के प्रति प्रतिबद्ध होते समय कई महसूस करते हैं",
+  "english": "Swami Sivananda did not comment on this sloka",
+  "takeaway": {
+   "en": "Fearing you'll lose everything by trying to change is deeply human.",
+   "hi": "बदलने की कोशिश में सब खो देने का डर होना, बिल्कुल इंसानी है।"
+  },
+  "themes": [],
+  "commentary": "Does the failed yogi perish like a scattered cloud—falling from both worldly success and spiritual attainment, left with nothing? Arjuna fears being stranded between two worlds. This captures the risk of half-measures that many feel when committing to transformation."
+ },
+ {
+  "id": "6.39",
+  "chapter": 6,
+  "verse": 39,
+  "sanskrit": "एतन्मे संशयं कृष्ण छेत्तुमर्हस्यशेषतः ।\nत्वदन्यः संशयस्यास्य छेत्ता न ह्युपपद्यते ॥",
+  "transliteration": "etanme saṃśayaṃ kṛṣṇa chettumarhasyaśeṣataḥ\ntvadanyaḥ saṃśayasyāsya chettā na hyupapadyate",
+  "hindi": "अर्जुन कृष्ण से इस संदेह को पूर्णतः दूर करने को कहते हैं, क्योंकि कोई और नहीं कर सकता। जब आप गहरे आध्यात्मिक प्रश्नों का सामना करें, सच में जानने वालों से मार्गदर्शन लें। कुछ संदेह केवल प्रामाणिक गुरुओं द्वारा हल हो सकते हैं जिन्होंने स्वयं मार्ग चला है",
+  "english": "This doubt of mine, O Krishna, do Thou dispel completely; because it is not possible for any but Thee to dispel this doubt.",
+  "takeaway": {
+   "en": "When doubt runs deep, bring it to someone who truly knows.",
+   "hi": "जब संदेह गहरा हो, उसे किसी सच्चे जानकार के पास ले जाओ।"
+  },
+  "themes": [],
+  "commentary": "Arjuna asks Krishna to completely dispel this doubt, since no one else can. When you face deep spiritual questions, seek guidance from those who truly know. Some doubts can only be resolved by authentic teachers who have walked the path themselves."
+ },
+ {
+  "id": "6.40",
+  "chapter": 6,
+  "verse": 40,
+  "sanskrit": "श्रीभगवानुवाच ।\nपार्थ नैवेह नामुत्र विनाशस्तस्य विद्यते ।\nन हि कल्याणकृत्कश्चिद् दुर्गतिं तात गच्छति ॥",
+  "transliteration": "śrībhagavānuvāca\npārtha naiveha nāmutra vināśastasya vidyate\nna hi kalyāṇakṛtkaścid durgatiṃ tāta gacchati",
+  "hindi": "कृष्ण सुंदर आश्वासन देते हैं: जो भी शुभ करता है उसका कभी बुरा अंत नहीं होता, न इस लोक में न परलोक में। यह मूल सिद्धांत है —सच्चा आध्यात्मिक प्रयास कभी व्यर्थ नहीं जाता। अधूरी प्रगति भी आगे बढ़ती है और आपकी रक्षा करती है",
+  "english": "The Blessed Lord said — O Arjuna, neither in this world, nor in the next world is there destruction for him; none, verily, who does good, O My son, ever comes to grief.",
+  "takeaway": {
+   "en": "Sincere good effort is never wasted, even if it feels unfinished.",
+   "hi": "सच्चे मन से किया अच्छा प्रयास कभी व्यर्थ नहीं जाता, अधूरा भी नहीं।"
+  },
+  "themes": [],
+  "commentary": "Krishna gives beautiful reassurance: no one who does good ever comes to a bad end, neither in this world nor the next. This is a fundamental principle—sincere spiritual effort is never wasted. Even incomplete progress carries forward and protects you."
+ },
+ {
+  "id": "6.41",
+  "chapter": 6,
+  "verse": 41,
+  "sanskrit": "प्राप्य पुण्यकृतां लोकानुषित्वा शाश्वतीः समाः ।\nशुचीनां श्रीमतां गेहे योगभ्रष्टोऽभिजायते ॥",
+  "transliteration": "prāpya puṇyakṛtāṃ lokānuṣitvā śāśvatīḥ samāḥ\nśucīnāṃ śrīmatāṃ gehe yogabhraṣṭo'bhijāyate",
+  "hindi": "योगभ्रष्ट पहले स्वर्गीय लोकों का आनंद लेता है, फिर शुद्ध, समृद्ध परिवार में जन्म लेता है। यह दंड नहीं बल्कि सहायक पुनरारंभ है— यात्रा जारी रखने के लिए अच्छी परिस्थितियां। आपके प्रयास आपको आगे के विकास के लिए अनुकूल परिस्थितियां दिलाते हैं",
+  "english": "Having attained to the worlds of the righteous and having dwelt there for everlasting years, he who fell from Yoga is born in a house of the pure and wealthy.",
+  "takeaway": {
+   "en": "Even if you fall short, your sincere effort earns you a gentle fresh start.",
+   "hi": "अधूरा रह जाए तब भी, तुम्हारी सच्ची कोशिश तुम्हें एक नई शुरुआत देती है।"
+  },
+  "themes": [],
+  "commentary": "The fallen yogi first enjoys heavenly realms, then takes birth in a pure, prosperous family. This isn't punishment but a supportive restart—good conditions for continuing the journey. Your efforts earn you circumstances favorable to further growth."
+ },
+ {
+  "id": "6.42",
+  "chapter": 6,
+  "verse": 42,
+  "sanskrit": "अथवा योगिनामेव कुले भवति धीमताम् ।\nएतद्धि दुर्लभतरं लोके जन्म यदीदृशम् ॥",
+  "transliteration": "athavā yogināmeva kule bhavati dhīmatām\netaddhi durlabhataraṃ loke janma yadīdṛśam",
+  "hindi": "या योगी ज्ञानवान योगियों के परिवार में जन्म लेता है—इस लोक में अत्यंत दुर्लभ जन्म। यह प्रीमियम पुनरारंभ है: केवल आराम नहीं बल्कि जन्म से आध्यात्मिक मार्गदर्शन। आपका पिछला अभ्यास जितना उन्नत, आपकी अगली शुरुआत उतनी अधिक सहायक",
+  "english": "Or he is born in a family of even the wise Yogis; verily a birth like this is very difficult to obtain in this world.",
+  "takeaway": {
+   "en": "Sincere effort is never wasted; it shapes how well you begin again.",
+   "hi": "सच्ची कोशिश कभी व्यर्थ नहीं जाती, वह तुम्हारी अगली शुरुआत को संवारती है।"
+  },
+  "themes": [],
+  "commentary": "Or the yogi is born into a family of wise yogis—a birth extremely rare in this world. This is the premium restart: not just comfort but spiritual guidance from birth. The more advanced your previous practice, the more supportive your next beginning."
+ },
+ {
+  "id": "6.43",
+  "chapter": 6,
+  "verse": 43,
+  "sanskrit": "तत्र तं बुद्धिसंयोगं लभते पौर्वदेहिकम् ।\nयतते च ततो भूयः संसिद्धौ कुरुनन्दन ॥",
+  "transliteration": "tatra taṃ buddhisaṃyogaṃ labhate paurvadehikam\nyatate ca tato bhūyaḥ saṃsiddhau kurunandana",
+  "hindi": "उस नए जीवन में, साधक अपने पूर्व शरीर का ज्ञान पुनः प्राप्त करता है और पूर्णता के लिए और भी अधिक प्रयत्न करता है। प्रगति खोती नहीं—आगे बढ़ती है, अक्सर अचेतन रूप से। जो अव्याख्येय आध्यात्मिक झुकाव आप महसूस करते हैं वे पिछले जन्मों के अभ्यास की गूंज हो सकते हैं",
+  "english": "Thee he comes in touch with the knowledge acquired in his former body and strives more than before for perfection, O Arjuna.",
+  "takeaway": {
+   "en": "Your past effort is never lost; you pick up and grow further.",
+   "hi": "तुम्हारी पिछली मेहनत कभी व्यर्थ नहीं जाती, तुम वहीं से और आगे बढ़ते हो।"
+  },
+  "themes": [],
+  "commentary": "In that new life, the seeker regains the wisdom of their previous body and strives even more earnestly for perfection. Progress isn't lost—it's carried forward, often unconsciously. Those inexplicable spiritual inclinations you feel may be echoes of previous lives' practice."
+ },
+ {
+  "id": "6.44",
+  "chapter": 6,
+  "verse": 44,
+  "sanskrit": "पूर्वाभ्यासेन तेनैव ह्रियते ह्यवशोऽपि सः ।\nजिज्ञासुरपि योगस्य शब्दब्रह्मातिवर्तते ॥",
+  "transliteration": "pūrvābhyāsena tenaiva hriyate hyavaśo'pi saḥ\njijñāsurapi yogasya śabdabrahmātivartate",
+  "hindi": "उसी पूर्वाभ्यास से, व्यक्ति लगभग अनायास ही योग की ओर खिंचता है। जो केवल योग के बारे में जिज्ञासु है वह भी सामान्य धार्मिक कर्मकांड से आगे निकल जाता है। आध्यात्मिक विकास की ओर जो खिंचाव आप महसूस करते हैं वह यादृच्छिक नहीं—यह पिछले प्रयासों की गति है जो अपना काम जारी रखती है",
+  "english": "By that very former practice he is borne on in spite of himself. Even he who merely wishes to know Yoga goes beyond the Brahmic word.",
+  "takeaway": {
+   "en": "Your past efforts still carry you, even when you feel lost.",
+   "hi": "तुम्हारी पुरानी मेहनत अब भी तुम्हें आगे ले जा रही है, भटकने पर भी।"
+  },
+  "themes": [],
+  "commentary": "By that previous practice, one is drawn to yoga almost involuntarily. Even someone merely curious about yoga transcends ordinary religious rituals. The pull you feel toward spiritual growth isn't random —it's the momentum of past efforts continuing their work."
+ },
+ {
+  "id": "6.45",
+  "chapter": 6,
+  "verse": 45,
+  "sanskrit": "प्रयत्नाद्यतमानस्तु योगी संशुद्धकिल्बिषः ।\nअनेकजन्मसंसिद्धस्ततो याति परां गतिम् ॥",
+  "transliteration": "prayatnādyatamānastu yogī saṃśuddhakilbiṣaḥ\nanekajanmasaṃsiddhastato yāti parāṃ gatim",
+  "hindi": "परिश्रम से प्रयत्न करने वाला योगी, पापों से शुद्ध, अनेक जन्मों में धीरे-धीरे सिद्ध होकर, अंततः परम गति को प्राप्त होता है। यह दीर्घकालिक दृष्टि आश्वस्त करने वाली है: तुरंत पूर्णता की मांग नहीं है। जन्मों में क्रमिक, धैर्यपूर्ण प्रगति अंततः यात्रा पूरी करती है",
+  "english": "But the Yogi who strives with assiduity, purified of sins and perfected gradually through many births, reaches the highest goal.",
+  "takeaway": {
+   "en": "Keep striving patiently; growth is gradual, and it does reach the goal.",
+   "hi": "धैर्य से प्रयास करते रहो, धीरे-धीरे की प्रगति भी मंज़िल तक पहुँचाती है।"
+  },
+  "themes": [],
+  "commentary": "The yogi who strives diligently, purified of sins, perfected over many births, finally reaches the highest goal. This long view is reassuring: perfection isn't demanded immediately. Gradual, patient progress across lifetimes eventually completes the journey."
+ },
+ {
+  "id": "6.46",
+  "chapter": 6,
+  "verse": 46,
+  "sanskrit": "तपस्विभ्योऽधिको योगी ज्ञानिभ्योऽपि मतोऽधिकः ।\nकर्मिभ्यश्चाधिको योगी तस्माद्योगी भवार्जुन ॥",
+  "transliteration": "tapasvibhyo'dhiko yogī jñānibhyo'pi mato'dhikaḥ\nkarmibhyaścādhiko yogī tasmādyogī bhavārjuna",
+  "hindi": "योगी तपस्वियों, विद्वानों और कर्मकांडियों से श्रेष्ठ माना गया है—इसलिए, अर्जुन को योगी बनना चाहिए। यह स्पष्ट निर्देश किस मार्ग पर चलें के भ्रम को काटता है। पूरे व्यक्ति को रूपांतरित करने वाला एकीकृत अभ्यास आंशिक दृष्टिकोणों से श्रेष्ठ है",
+  "english": "The Yogi is thought to be superior to the ascetics and even superior to men of knowledge (obtained through the study of scriptures); he is also superior to men of action; therefore be thou a Yogi, O Arjuna.",
+  "takeaway": {
+   "en": "More than hardship, learning or busy work, inner union transforms you.",
+   "hi": "कठोर तप, किताबी ज्ञान या केवल काम से बढ़कर है भीतर से जुड़ जाना।"
+  },
+  "themes": [],
+  "commentary": "The yogi is considered superior to ascetics, scholars, and ritualists—therefore, Arjuna should become a yogi. This clear directive cuts through confusion about which path to follow. Integrated practice that transforms the whole person surpasses partial approaches."
+ },
+ {
+  "id": "6.47",
+  "chapter": 6,
+  "verse": 47,
+  "sanskrit": "योगिनामपि सर्वेषां मद्गतेनान्तरात्मना ।\nश्रद्धावान्भजते यो मां स मे युक्ततमो मतः ॥",
+  "transliteration": "yogināmapi sarveṣāṃ madgatenāntarātmanā\nśraddhāvānbhajate yo māṃ sa me yuktatamo mataḥ",
+  "hindi": "सभी योगियों में, जो पूर्ण श्रद्धा से कृष्ण को पूजता है, अंतरात्मा उनमें लीन, वह सर्वश्रेष्ठ भक्त माना जाता है। यह अध्याय तकनीक से परे संबंध की ओर इशारा करते हुए समाप्त होता है—सर्वोच्च योग परमात्मा के साथ प्रेमपूर्ण संबंध है अध्याय 7 अध्याय 7 साधना की विधि से हटकर स्वयं ईश्वर के स्वरूप की बात करता है। श्रीकृष्ण अपनी दो प्रकृतियों का वर्णन करते हैं — आठ तत्वों वाला भौतिक संसार, और उसे धारण करने वाली उच्च जीवन-शक्ति — और कहते हैं कि सब कुछ उनमें वैसे ही पिरोया है जैसे धागे में मोती। वे उन तीन गुणों की बात करते हैं जो सत्य को ढक लेते हैं, और उन चार प्रकार के लोगों की जो उनकी ओर मुड़ते हैं; इनमें ज्ञानी को वे सबसे प्रिय बताते हैं। वे कहते हैं, बहुत कम लोग उन्हें उनके बाहरी रूपों से परे सच में जानते हैं। यहीं से गीता भक्ति की ओर मुड़ना शुरू करती है: ज्ञान, जो हर चीज़ के स्रोत के साथ एक जीवंत संबंध में गहरा हो जाता है।",
+  "english": "And among all the Yogis he who, full of faith and with his inner self merged in Me, worships Me is deemed by Me to be the most devout. Knowing the divine",
+  "takeaway": {
+   "en": "Beyond every technique, what matters most is a heart given in trust. ज्ञानविज्ञानयोग",
+   "hi": "हर साधना से ऊपर है, भरोसे से भरा समर्पित दिल। अध्याय 6 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। ज्ञानविज्ञानयोग अध्याय का सार"
+  },
+  "themes": [],
+  "commentary": "Among all yogis, the one who worships Krishna with full faith, their inner self absorbed in Him, is considered the most devoted. This chapter concludes by pointing beyond technique to relationship—the highest yoga is loving connection with the Divine. CHAPTER 7 Chapter 7 shifts from method to the nature of the divine itself. Krishna describes his two natures — the material world of eight elements, and the higher life-force that sustains it — and declares that all things are strung upon him like beads on a thread. He speaks of the three gunas that veil reality, and of the four kinds of people who turn to him, praising the seeker of wisdom as dearest of all. Few, he says, truly know him beyond his outer forms. The chapter begins the Gita's turn toward devotion: knowledge deepened into a living relationship with the source of everything."
+ }
+]

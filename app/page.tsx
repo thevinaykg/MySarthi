@@ -10,8 +10,7 @@ export default function Home() {
   // Computed on the client so it follows the user's local date.
   const [verse, setVerse] = useState<Verse | null>(null);
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    setVerse(verseOfTheDay());
+    verseOfTheDay().then(setVerse);
   }, []);
 
   return (
