@@ -15,7 +15,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
   return (
     <>
       <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-marigold focus:px-4 focus:py-2 focus:text-midnight">Skip to content</a>
-      <AmbientPeacockBackground scene={pathname === "/" ? "full" : "calm"} />
+      <AmbientPeacockBackground glyphs={pathname !== "/"} />
       <StoreHydrator />
       <ServiceWorker />
       <Navigation />

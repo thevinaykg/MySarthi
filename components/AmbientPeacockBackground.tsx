@@ -67,7 +67,7 @@ function Feather({ f, x, y }: { f: (typeof FEATHERS)[number]; x: MotionValue<num
  * (`scene="full"`), floating peacock feathers with pointer parallax and rising fireflies. Everything is
  * pointer-events-none and static under prefers-reduced-motion.
  */
-export default function AmbientPeacockBackground({ scene = "calm" }: { scene?: "calm" | "full" }) {
+export default function AmbientPeacockBackground({ scene = "full", glyphs = false }: { scene?: "calm" | "full"; glyphs?: boolean }) {
   const reduce = useReducedMotion();
   const { x, y } = usePointerParallax();
 
@@ -104,6 +104,8 @@ export default function AmbientPeacockBackground({ scene = "calm" }: { scene?: "
                 }
               />
             ))}
+          {/* Screens without a hero aura get the drifting syllables here, along the margins */}
+          {glyphs && !reduce && <FloatingGlyphs margins />}
         </>
       )}
     </div>
@@ -155,20 +157,28 @@ export function HeroAura() {
         />
       )}
 
-      {!reduce &&
-        GLYPHS.map((g) => (
+      {!reduce && <FloatingGlyphs />}
+    </div>
+  );
+}
+
+/** Faint sacred syllables that drift up and come into focus. `margins` spreads them along the viewport edges. */
+function FloatingGlyphs({ margins = false }: { margins?: boolean }) {
+  return (
+    <>
+      {GLYPHS.map((g, i) => (
           <motion.span
             key={g.g}
             lang="sa"
             className="font-deva absolute text-3xl text-marigold sm:text-4xl"
-            style={{ left: g.left, top: g.top }}
+            style={margins ? { left: ["8%", "88%", "5%", "92%"][i], top: ["70%", "62%", "32%", "26%"][i] } : { left: g.left, top: g.top }}
             initial={{ opacity: 0, y: 0, filter: "blur(8px)" }}
             animate={{ opacity: [0, 0.32, 0.32, 0], y: [0, -30, -70, -110], filter: ["blur(8px)", "blur(0px)", "blur(0px)", "blur(5px)"] }}
             transition={{ duration: g.dur, delay: g.delay, repeat: Infinity, repeatDelay: 5, ease: "easeInOut", times: [0, 0.3, 0.7, 1] }}
           >
             {g.g}
           </motion.span>
-        ))}
-    </div>
+      ))}
+    </>
   );
 }
