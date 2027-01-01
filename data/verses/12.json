@@ -11,7 +11,10 @@
    "en": "It's okay to ask which path truly fits you.",
    "hi": "कौन-सा रास्ता तुम्हारे लिए सही है, यह पूछना ठीक है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "focus"
+  ],
   "commentary": "When choosing a spiritual path, it's natural to wonder which approach is better—abstract contemplation or heartfelt devotion. This genuine questioning shows maturity. There's no shame in asking which way suits you best."
  },
  {
@@ -26,7 +29,10 @@
    "en": "Keep your heart fixed on the Divine, with steady, wholehearted trust.",
    "hi": "मन को ईश्वर में टिकाए रखो, पूरे भरोसे और लगन के साथ।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "focus"
+  ],
   "commentary": "Steady focus combined with deep trust is the most effective spiritual approach. When your mind stays anchored and your heart is full of faith, you naturally align with what matters most. Consistency and sincerity together create transformation."
  },
  {
@@ -41,7 +47,9 @@
    "en": "Some truths can't be pointed to, only quietly sensed. That's okay.",
    "hi": "कुछ सच दिखाए नहीं जा सकते, बस चुपचाप महसूस किए जाते हैं।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Some seek the formless, the indefinable—that which cannot be pointed to or described. This path of contemplating the abstract, unchanging reality is valid, though it requires extraordinary mental discipline and comfort with uncertainty."
  },
  {
@@ -56,7 +64,11 @@
    "en": "Steady your senses, treat everyone fairly, care for all — you'll arrive.",
    "hi": "मन को थामो, सबको बराबर देखो, सबका भला चाहो — राह मिल जाएगी।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "devotion",
+   "focus"
+  ],
   "commentary": "Regardless of which spiritual path you follow, certain qualities lead to the same destination: mastering your senses, treating everyone with fairness, and genuinely caring about others' welfare. These basics apply universally."
  },
  {
@@ -71,7 +83,9 @@
    "en": "Struggling with the abstract isn't failure; you're human, so start with what's real.",
    "hi": "निराकार को पकड़ना कठिन लगे तो यह हार नहीं, तुम इंसान हो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Meditating on something completely abstract and formless is genuinely harder for most people. We live in bodies, in a tangible world. It's okay to acknowledge that relating to something concrete feels more natural—this isn't spiritual failure, it's human reality."
  },
  {
@@ -86,7 +100,11 @@
    "en": "Offer all your work to something higher, and keep your heart undivided.",
    "hi": "अपना हर काम किसी ऊँचे उद्देश्य को सौंप दो, और मन को एक ही ओर टिकाए रखो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty",
+   "focus"
+  ],
   "commentary": "Surrendering your actions to a higher purpose while maintaining undivided focus is a powerful combination. When you dedicate your work and keep your attention steady, you transform ordinary tasks into spiritual practice."
  },
  {
@@ -101,7 +119,9 @@
    "en": "Set your heart on the Divine, and you won't drown alone.",
    "hi": "मन ईश्वर में लगाओ, तो डूबने से पहले ही वह तुम्हें थाम लेगा।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "When you truly give your heart and mind to something worthy, help comes. The ocean of daily struggles and existential anxiety can be crossed—not alone through willpower, but through genuine surrender and connection to what matters most."
  },
  {
@@ -116,7 +136,11 @@
    "en": "Rest your heart and mind in the Divine, and you'll find home.",
    "hi": "अपना मन और बुद्धि ईश्वर में लगा दो, तुम वहीं अपना घर पाओगे।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "devotion",
+   "focus"
+  ],
   "commentary": "The instruction is simple: place your mind and intellect on what truly matters. When both your thoughts and reasoning align with your highest values, you naturally come to dwell in peace. This alignment removes doubt."
  },
  {
@@ -131,7 +155,9 @@
    "en": "Can't stay focused yet? Keep practicing; steadiness grows with repetition.",
    "hi": "मन अभी नहीं टिकता? अभ्यास करते रहो, स्थिरता धीरे-धीरे आएगी।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "Can't maintain steady focus? That's okay—practice. The path isn't only for naturally concentrated minds. Regular, repeated effort builds the stability you currently lack. Don't give up because you can't do it perfectly from day one."
  },
  {
@@ -146,7 +172,11 @@
    "en": "Can't sit still to meditate? Offer your everyday work instead.",
    "hi": "मन ध्यान में नहीं टिकता? तो अपने काम को ही अर्पण बना दो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus",
+   "devotion"
+  ],
   "commentary": "Even if meditation and concentration feel impossible, you can still progress by dedicating your work. Simply doing your actions for a higher purpose—serving others, contributing meaningfully—brings you toward the same goal through a different door."
  },
  {
@@ -161,7 +191,10 @@
    "en": "If everything feels too hard, just loosen your grip on outcomes.",
    "hi": "अगर सब कुछ बहुत कठिन लगे, तो बस नतीजों की पकड़ ढीली कर दो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "The ultimate fallback when all else feels too hard: simply let go of attachment to results. If you can't meditate, can't focus, can't dedicate your actions—at minimum, release your grip on outcomes. This alone brings peace."
  },
  {
@@ -176,7 +209,11 @@
    "en": "Let go of how it turns out, and peace arrives right away.",
    "hi": "नतीजे की पकड़ छोड़ दो, सुकून उसी पल आ जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "focus",
+   "wisdom"
+  ],
   "commentary": "There's a hierarchy of effectiveness: knowledge beats mechanical practice, meditation beats mere knowledge, but letting go of results beats even meditation. And from that letting go, peace follows immediately—not eventually, but right away."
  },
  {
@@ -191,7 +228,10 @@
    "en": "Hold no hate, stay kind, and let forgiveness keep you light.",
    "hi": "किसी से बैर मत रखो, दयालु रहो, और माफ़ करके हल्के हो जाओ।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "self-mastery"
+  ],
   "commentary": "These qualities mark a mature soul: no hatred toward anyone, genuine friendliness and compassion, freedom from possessiveness and ego, equanimity in good and bad times, and the ability to forgive. Cultivate these in daily interactions."
  },
  {
@@ -206,7 +246,11 @@
    "en": "Stay content, steady and resolved, and give your heart to something greater.",
    "hi": "संतुष्ट रहो, अडिग रहो, और अपना मन किसी बड़े उद्देश्य को सौंप दो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "focus",
+   "courage"
+  ],
   "commentary": "Contentment that doesn't waver, self-control, firm resolve, and offering your mental energy to something greater than yourself—these make a person genuinely dear, not just spiritually impressive. These are qualities of true devotion."
  },
  {
@@ -221,7 +265,11 @@
    "en": "Don't unsettle others, and don't let the world unsettle you.",
    "hi": "न किसी को बेचैन करो, न दुनिया को खुद को बेचैन करने दो।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "devotion",
+   "courage"
+  ],
   "commentary": "The ideal is to neither disturb others nor be disturbed by them. Freedom from excessive excitement, resentment, fear, and anxiety creates a stable presence that benefits everyone around you. Your inner peace becomes a gift to the world."
  },
  {
@@ -236,7 +284,10 @@
    "en": "Want less, act cleanly, worry less, and you become deeply loved.",
    "hi": "कम चाहो, साफ़ मन से काम करो, चिंता छोड़ो, तुम प्रिय बन जाओगे।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "peace"
+  ],
   "commentary": "Wanting nothing, staying pure in intention, being capable and efficient, remaining neutral when not needed, free from anxiety, and not starting unnecessary projects—these create a life of simplicity and effectiveness that naturally attracts respect."
  },
  {
@@ -251,7 +302,11 @@
    "en": "Hold wins and losses lightly; a steady, loving heart is deeply cherished.",
    "hi": "जीत-हार को हल्के में थामो, स्थिर और प्रेम भरा मन सबसे प्यारा है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "detachment",
+   "focus"
+  ],
   "commentary": "Not getting overly excited by gains, not hating losses, not grieving over what's gone, not craving what you don't have—and releasing attachment to both 'good' and 'bad' outcomes. This emotional evenness is a sign of deep devotion."
  },
  {
@@ -266,7 +321,10 @@
    "en": "Praise or insult, friend or foe, stay steady within yourself.",
    "hi": "तारीफ़ हो या अपमान, दोस्त हो या दुश्मन, तुम भीतर से शांत रहो।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "focus"
+  ],
   "commentary": "Treating friends and enemies the same, staying balanced through honor and insult, comfort and discomfort, pleasure and pain—and remaining unattached throughout. This verse describes the ultimate emotional freedom we can aspire to."
  },
  {
@@ -281,7 +339,10 @@
    "en": "Let praise and criticism pass alike; your steadiness is your home.",
    "hi": "तारीफ़ हो या आलोचना, सब एक-सा लो; तुम्हारा ठहराव ही तुम्हारा घर है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "focus"
+  ],
   "commentary": "When praise and criticism feel the same to you, when you're content with whatever comes, when you don't need a fixed home base to feel secure, and your mind remains steady—this is spiritual maturity. These qualities can be developed gradually."
  },
  {
@@ -296,7 +357,10 @@
    "en": "Live these qualities with sincere faith, and you are deeply loved. क्षेत्र-क्षेत्रज्ञविभागयोग",
    "hi": "सच्ची श्रद्धा से इन गुणों को जियो, तुम बेहद प्रिय हो। अध्याय 12 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। क्षेत्र-क्षेत्रज्ञविभागयोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "wisdom"
+  ],
   "commentary": "This beautiful chapter conclusion: those who follow this path of balanced, devoted living with faith, considering this their highest goal—they become exceedingly dear. The emphasis on 'exceedingly' shows how much such sincere practitioners are valued. CHAPTER 13 Chapter 13 draws a fundamental distinction: the 'field' (kshetra) — the body, mind and all that can be observed — and the 'knower of the field' (kshetrajna), the consciousness that observes. Confusing the two is the root of bondage; distinguishing them is the beginning of freedom. Krishna lists the qualities that make up real knowledge — humility, non-violence, patience, self-control, steadiness — and describes the supreme self that dwells in all beings, unchanging amid change. Like one sun lighting the whole world, a single awareness illumines every field. It is the Gita's most philosophical chapter, mapping the difference between what we have and what we are."
  }
 ]

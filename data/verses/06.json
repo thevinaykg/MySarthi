@@ -11,7 +11,10 @@
    "en": "Real letting go isn't quitting; it's doing your part without clinging to results.",
    "hi": "सच्चा त्याग काम छोड़ना नहीं, फल की पकड़ छोड़कर अपना काम करना है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "Krishna defines the true renunciate and yogi: one who performs duty without depending on results. It's not about giving up fire rituals or stopping all activity—it's about the internal relationship with action. You can be a householder and still be a true sannyasi."
  },
  {
@@ -26,7 +29,11 @@
    "en": "Real peace begins when you stop scheming for what you want.",
    "hi": "सच्ची शांति तब शुरू होती है, जब तुम अपने स्वार्थ के हिसाब-किताब छोड़ देते हो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "detachment",
+   "peace"
+  ],
   "commentary": "What they call renunciation, know that to be yoga—because no one becomes a yogi without renouncing mental planning and scheming. The common thread is giving up selfish calculation. Whether you call it renunciation or yoga, the core practice is the same."
  },
  {
@@ -41,7 +48,11 @@
    "en": "Begin by doing the work; stillness comes once you've grown into it.",
    "hi": "पहले कर्म से राह बनाओ, शांति अपने समय पर आएगी।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus",
+   "peace"
+  ],
   "commentary": "For the beginner seeking yoga, action is the means. For one established in yoga, stillness becomes the means. This acknowledges different stages: first you purify through engaged action, then you naturally settle into tranquility. Don't skip steps or force the wrong stage."
  },
  {
@@ -56,7 +67,11 @@
    "en": "Real peace begins when cravings and outcomes stop pulling you around.",
    "hi": "सच्ची शांति तब आती है जब चाहतें और नतीजे तुम्हें खींचना छोड़ दें।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "focus",
+   "peace"
+  ],
   "commentary": "When you're no longer attached to sense objects or to actions, having renounced all mental planning— then you're called established in yoga. This is the marker of real progress: not just occasional peace but a fundamental shift in how you relate to desires and doing."
  },
  {
@@ -90,7 +105,10 @@
    "en": "Master your own mind, and it becomes your truest friend.",
    "hi": "अपने मन को साध लो, वही तुम्हारा सबसे सच्चा दोस्त बन जाएगा।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "focus"
+  ],
   "commentary": "For one who has conquered the lower self, the Self becomes a friend. For one who hasn't, the Self acts like an enemy. Your own nature can support or sabotage you depending on whether you've gained mastery. Self-discipline determines whether you're helped or harmed by yourself."
  },
  {
@@ -105,7 +123,11 @@
    "en": "A calm, steady mind stays balanced through praise, insult, pleasure and pain.",
    "hi": "शांत और संयमित मन तारीफ़-अपमान, सुख-दुख में भी स्थिर रहता है।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "focus",
+   "resilience"
+  ],
   "commentary": "For the self-controlled and peaceful person, the Supreme Self is steady—equally present in cold and heat, pleasure and pain, honor and dishonor. Equanimity across opposites is both the sign of progress and the condition for deeper realization. Balance invites the Divine closer."
  },
  {
@@ -120,7 +142,10 @@
    "en": "When you're content within, gold and stone stop ruling you.",
    "hi": "जब तुम भीतर से संतुष्ट हो, तो सोना और पत्थर तुम्हें नहीं चलाते।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "wisdom"
+  ],
   "commentary": "The yogi satisfied with knowledge and wisdom, unshakable, with senses mastered, seeing a clod of earth, stone, and gold as equal—such a one is truly united. This radical non-preference isn't about not caring but about not being controlled by material values."
  },
  {
@@ -135,7 +160,11 @@
    "en": "Hold the same steady heart toward friends, rivals, and strangers alike.",
    "hi": "दोस्त हो या विरोधी, सबके लिए अपना मन एक-सा रखो।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "focus",
+   "duty"
+  ],
   "commentary": "The one who maintains equal regard toward well-wishers, friends, enemies, neutrals, mediators, hateful ones, relatives, saints, and sinners excels among people. This comprehensive list covers all possible relationships—true equanimity leaves no one out."
  },
  {
@@ -150,7 +179,10 @@
    "en": "Make quiet time alone, want less, and keep steadying your mind.",
    "hi": "थोड़ा समय अकेले शांति में बिताओ, कम चाहो, और मन को रोज़ स्थिर करते रहो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "devotion"
+  ],
   "commentary": "The yogi should constantly practice steadying the mind, dwelling in solitude, alone, with body and mind controlled, free from hopes and possessions. These are the external conditions that support inner work: simplicity, solitude, and freedom from accumulation."
  },
  {
@@ -165,7 +197,10 @@
    "en": "Make a clean, steady space for stillness; your surroundings shape your calm.",
    "hi": "शांति के लिए एक साफ़, स्थिर जगह बनाओ; माहौल मन को संभालता है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "peace"
+  ],
   "commentary": "Establish a firm seat in a clean place, neither too high nor too low, covered with cloth, skin, and grass. These practical meditation instructions show that the physical setup matters—create a dedicated, comfortable space that supports consistent practice."
  },
  {
@@ -180,7 +215,10 @@
    "en": "Sit still, gather your scattered mind, and let it make you clearer.",
    "hi": "शांत बैठो, बिखरे मन को एक जगह लाओ, भीतर से निखरते जाओगे।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery"
+  ],
   "commentary": "Seated there, making the mind one-pointed, controlling the activities of mind and senses, practice yoga for self-purification. The purpose of meditation is clearly stated: not supernatural powers or escape, but purifying yourself. That's a grounded, achievable goal."
  },
  {
@@ -195,7 +233,9 @@
    "en": "Sit tall and still, eyes softly settled; let the world wait.",
    "hi": "सीधे और स्थिर बैठो, नज़र को ठहरने दो; दुनिया थोड़ा इंतज़ार कर सकती है।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "Hold the body, head, and neck erect and still, gazing at the tip of your nose without looking around. Proper posture isn't arbitrary—it supports alertness while maintaining calm. This middle path between tension and collapse is where meditation happens."
  },
  {
@@ -210,7 +250,10 @@
    "en": "Sit calm and unafraid, your mind gathered on what matters most.",
    "hi": "शांत और निडर होकर बैठो, मन को उस पर टिकाओ जो सबसे ज़रूरी है।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "courage"
+  ],
   "commentary": "With a serene mind, fearless, established in celibacy, controlling the mind, thinking of the Divine as the supreme goal—sit thus. The inner qualities matter as much as the outer posture: peace, courage, self-control, and clear focus on what ultimately matters."
  },
  {
@@ -225,7 +268,10 @@
    "en": "Steady your mind daily, and a deep, lasting peace becomes home.",
    "hi": "रोज़ मन को थामे रखो, गहरी और स्थायी शांति तुम्हारा घर बन जाएगी।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "focus"
+  ],
   "commentary": "Thus always keeping the mind balanced, the yogi with controlled mind attains the peace established in the Divine, culminating in liberation. Consistent practice leads to permanent peace—not just during meditation but as an ongoing state rooted in the ultimate reality."
  },
  {
@@ -240,7 +286,9 @@
    "en": "Not too much, not too little — balance in food and sleep steadies you.",
    "hi": "न ज़्यादा, न बहुत कम — खाने और सोने में संतुलन ही तुम्हें स्थिर रखता है।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "Yoga is not for those who eat too much or too little, nor for those who sleep too much or stay awake too much. Extremes sabotage practice. This practical wisdom recognizes that the body must be properly cared for—neither indulged nor punished—for spiritual progress."
  },
  {
@@ -255,7 +303,11 @@
    "en": "Balance your eating, rest, work and play, and peace follows.",
    "hi": "खाने, सोने, काम और आराम में संतुलन रखो, सुकून खुद आएगा।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "duty",
+   "focus"
+  ],
   "commentary": "For one moderate in eating, recreation, effort in work, and sleep and waking, yoga becomes the destroyer of suffering. Balance in daily habits creates the foundation for inner transformation. Moderation isn't restriction—it's wisdom that removes obstacles to peace."
  },
  {
@@ -270,7 +322,10 @@
    "en": "When your mind stops chasing and rests within, you are whole.",
    "hi": "जब मन भागना छोड़कर भीतर ठहर जाए, तब तुम पूरे हो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "focus"
+  ],
   "commentary": "When the controlled mind rests in the Self alone, free from longing for all objects of desire—then one is called 'united.' This is the definition of yoga achieved: the mind naturally stays home, no longer chasing external objects. Restlessness ends."
  },
  {
@@ -285,7 +340,10 @@
    "en": "Like a flame where no wind reaches, your mind can rest steady.",
    "hi": "जैसे बिना हवा के दीया नहीं डगमगाता, वैसे ही तुम्हारा मन भी स्थिर हो सकता है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "peace"
+  ],
   "commentary": "Like a lamp in a windless place that doesn't flicker—that's the comparison for the controlled mind of a yogi absorbed in meditation on the Self. This beautiful image captures perfect stillness: not rigid but stable, not forced but naturally steady."
  },
  {
@@ -300,7 +358,11 @@
    "en": "When your mind grows still, you find contentment already within you.",
    "hi": "जब मन शांत होता है, तुम अपने भीतर ही संतोष पा लेते हो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery",
+   "peace"
+  ],
   "commentary": "When the mind, restrained by yoga practice, becomes still, and when seeing the Self by the self, one is satisfied in the Self—this is the state being described. Self-sufficiency isn't arrogance; it's discovering that what you need has always been within."
  },
  {
@@ -315,7 +377,10 @@
    "en": "The deepest joy isn't found through the senses, and once found, it holds you steady.",
    "hi": "सबसे गहरा सुख इंद्रियों से परे है, और उसे पाकर तुम कभी डगमगाते नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery"
+  ],
   "commentary": "That infinite bliss, grasped by purified intellect, beyond the senses—when the yogi knows it and established there never moves from truth. This is the ultimate fruit: a happiness that never ends, known directly, becoming the unshakeable ground of your being."
  },
  {
@@ -330,7 +395,9 @@
    "en": "Find the peace within, and even heavy sorrow cannot shake you.",
    "hi": "भीतर की शांति पा लो, तो भारी दुख भी तुम्हें डिगा नहीं पाएगा।"
   },
-  "themes": [],
+  "themes": [
+   "peace"
+  ],
   "commentary": "Having obtained which, one thinks no other gain is greater; established in which, one is not shaken even by heavy sorrow. This describes the ultimate security: a state so fulfilling that nothing compares, so stable that nothing can disturb it."
  },
  {
@@ -345,7 +412,11 @@
    "en": "Freedom from pain is the path; walk it steadily, without losing heart.",
    "hi": "दुख से जुड़ाव तोड़ना ही योग है, धैर्य से बिना हारे चलते रहो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "resilience",
+   "courage"
+  ],
   "commentary": "Know that severance from union with pain is called yoga. This yoga should be practiced with determination and an undiscouraged mind. This clear definition cuts through complexity: yoga means ending your connection with suffering. And it requires persistent, patient effort."
  },
  {
@@ -360,7 +431,11 @@
    "en": "Let go of imagined wants, and gently gather your scattered attention.",
    "hi": "कल्पना से जन्मी चाहतें छोड़ो, और बिखरे मन को धीरे से समेटो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery",
+   "detachment"
+  ],
   "commentary": "Completely abandoning all desires born of imagination and thoroughly restraining all the senses with the mind from every direction—this is the preparation for deep meditation: letting go of mental fantasies and gathering scattered attention."
  },
  {
@@ -375,7 +450,11 @@
    "en": "Calm comes slowly; be patient and steady, and let your mind settle.",
    "hi": "शांति धीरे-धीरे आती है, धैर्य रखो और मन को ठहरने दो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "resilience",
+   "peace"
+  ],
   "commentary": "Gradually, step by step, with firm conviction, let the mind become still. Having established the mind in the Self, think of nothing else. Progress is gradual—don't force it. Steady patience with firm resolve brings the mind home naturally."
  },
  {
@@ -390,7 +469,10 @@
    "en": "Each time your mind wanders, gently bring it back home.",
    "hi": "मन जितनी बार भटके, उतनी बार उसे प्यार से वापस ले आओ।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery"
+  ],
   "commentary": "Whenever the restless, unsteady mind wanders off, bring it back from wherever it went and return it to the control of the Self alone. This is the essential meditation instruction: notice wandering, gently return. No judgment, just patient redirection, again and again."
  },
  {
@@ -405,7 +487,10 @@
    "en": "When your restless mind settles, the deepest joy finds you on its own.",
    "hi": "जब तुम्हारा बेचैन मन शांत होता है, सबसे गहरा आनंद खुद तुम तक आता है।"
   },
-  "themes": [],
+  "themes": [
+   "peace",
+   "wisdom"
+  ],
   "commentary": "Supreme bliss comes to this yogi whose mind is peaceful, whose passion is quieted, who has become one with Brahman, and who is free from impurity. This final state isn't superhuman—it's your natural condition when all disturbances settle: pure, peaceful, blissful awareness."
  },
  {
@@ -420,7 +505,10 @@
    "en": "Keep practicing gently; what feels hard now becomes effortless joy.",
    "hi": "धीरे-धीरे अभ्यास करते रहो, जो आज कठिन है वही सहज आनंद बनेगा।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "wisdom"
+  ],
   "commentary": "Through consistent practice, the yogi becomes free from impurities and easily enjoys the infinite bliss of touching Brahman. Notice the word 'easily'—what seems impossible at first becomes natural through dedicated practice. The effort invested eventually yields effortless joy."
  },
  {
@@ -435,7 +523,9 @@
    "en": "A settled mind sees itself in everyone, and everyone in itself.",
    "hi": "शांत मन हर किसी में खुद को देखता है, और खुद में हर किसी को।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "The yogi with a harmonized mind sees the Self dwelling in all beings and all beings in the Self—seeing the same everywhere. This is the vision of unity that dissolves separation. When you truly see yourself in others, compassion and understanding arise naturally."
  },
  {
@@ -450,7 +540,9 @@
    "en": "See the divine in everything, and you are never truly alone.",
    "hi": "हर चीज़ में ई श्वर को देखो, फिर तुम कभी अकेले नहीं हो।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "One who sees Krishna everywhere and everything in Krishna never loses connection with the Divine, and the Divine never loses them. This mutual, unbreakable bond is the promise: once this vision stabilizes, you're never truly alone or abandoned again."
  },
  {
@@ -465,7 +557,9 @@
    "en": "See the sacred in everyone, and you're home wherever life takes you.",
    "hi": "हर किसी में उसी एक को देखो, फिर तुम कहीं भी रहो, उसी में रहते हो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion"
+  ],
   "commentary": "Whoever worships the Divine dwelling in all beings, established in unity—that yogi lives in God regardless of their external lifestyle. Your circumstances don't determine your spiritual state; your inner recognition of unity does. Liberation isn't about where you live but how you see."
  },
  {
@@ -480,7 +574,10 @@
    "en": "Feel others' joy and pain as your own—that's the deepest strength.",
    "hi": "दूसरों का सुख-दुख अपना समझकर महसूस करो, यही सबसे गहरी साधना है।"
   },
-  "themes": [],
+  "themes": [
+   "resilience",
+   "courage"
+  ],
   "commentary": "The highest yogi sees equality everywhere through the lens of their own experience—feeling others' pleasure and pain as their own. This isn't philosophical detachment but profound empathy. True spiritual advancement increases, not decreases, your sensitivity to others' suffering and joy."
  },
  {
@@ -495,7 +592,10 @@
    "en": "Struggling to stay calm with a restless mind? Even Arjuna admitted it.",
    "hi": "मन बेचैन रहता है और शांत रहना मुश्किल लगता है? अर्जुन ने भी यही माना था।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "peace"
+  ],
   "commentary": "Arjuna honestly admits he can't see how this yoga of equanimity can be maintained, given the mind's restlessness. This relatable doubt shows that even great warriors struggle with mental control. Acknowledging difficulty is the first step toward finding solutions."
  },
  {
@@ -510,7 +610,10 @@
    "en": "If your mind feels like wild wind, you're not alone.",
    "hi": "मन हवा-सा बेकाबू लगे, तो तुम अकेले नहीं हो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery"
+  ],
   "commentary": "The mind is restless, turbulent, powerful, and obstinate—controlling it seems as difficult as controlling the wind. Arjuna's vivid description captures what we all experience. Knowing that even a great hero found the mind challenging can be oddly comforting."
  },
  {
@@ -525,7 +628,10 @@
    "en": "Your restless mind can be steadied through daily practice and letting go.",
    "hi": "मन चंचल है, पर रोज़ के अभ्यास और मोह छोड़ने से तुम उसे थाम सकते हो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery"
+  ],
   "commentary": "Krishna agrees the mind is difficult to control, but offers the solution: practice and dispassion. Practice means consistent effort over time; dispassion means reducing attachment to outcomes. These two wings together make the impossible possible."
  },
  {
@@ -540,7 +646,11 @@
    "en": "Inner peace is hard alone, but steady effort with the right method gets you there.",
    "hi": "मन को साधना कठिन है, पर लगन और सही तरीके से तुम ज़रूर पहुँचोगे।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "self-mastery",
+   "peace"
+  ],
   "commentary": "Yoga is hard for the uncontrolled self but achievable for the self-controlled person who strives using proper methods. This is realistic encouragement: success requires both self-mastery and right technique. Neither willpower alone nor method alone suffices—you need both."
  },
  {
@@ -555,7 +665,11 @@
    "en": "It's human to fear that falling short means your effort was wasted.",
    "hi": "यह डर स्वाभाविक है कि अधूरी कोशिश कहीं बेकार न जाए।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "courage",
+   "devotion"
+  ],
   "commentary": "Arjuna raises a common fear: what happens to someone who has faith and begins the path but whose mind wanders and who doesn't complete the journey? This question about 'spiritual failure' touches a deep anxiety many seekers share."
  },
  {
@@ -570,7 +684,9 @@
    "en": "Fearing you'll lose everything by trying to change is deeply human.",
    "hi": "बदलने की कोशिश में सब खो देने का डर होना, बिल्कुल इंसानी है।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "Does the failed yogi perish like a scattered cloud—falling from both worldly success and spiritual attainment, left with nothing? Arjuna fears being stranded between two worlds. This captures the risk of half-measures that many feel when committing to transformation."
  },
  {
@@ -585,7 +701,9 @@
    "en": "When doubt runs deep, bring it to someone who truly knows.",
    "hi": "जब संदेह गहरा हो, उसे किसी सच्चे जानकार के पास ले जाओ।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt"
+  ],
   "commentary": "Arjuna asks Krishna to completely dispel this doubt, since no one else can. When you face deep spiritual questions, seek guidance from those who truly know. Some doubts can only be resolved by authentic teachers who have walked the path themselves."
  },
  {
@@ -600,7 +718,9 @@
    "en": "Sincere good effort is never wasted, even if it feels unfinished.",
    "hi": "सच्चे मन से किया अच्छा प्रयास कभी व्यर्थ नहीं जाता, अधूरा भी नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "Krishna gives beautiful reassurance: no one who does good ever comes to a bad end, neither in this world nor the next. This is a fundamental principle—sincere spiritual effort is never wasted. Even incomplete progress carries forward and protects you."
  },
  {
@@ -615,7 +735,9 @@
    "en": "Even if you fall short, your sincere effort earns you a gentle fresh start.",
    "hi": "अधूरा रह जाए तब भी, तुम्हारी सच्ची कोशिश तुम्हें एक नई शुरुआत देती है।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "The fallen yogi first enjoys heavenly realms, then takes birth in a pure, prosperous family. This isn't punishment but a supportive restart—good conditions for continuing the journey. Your efforts earn you circumstances favorable to further growth."
  },
  {
@@ -630,7 +752,10 @@
    "en": "Sincere effort is never wasted; it shapes how well you begin again.",
    "hi": "सच्ची कोशिश कभी व्यर्थ नहीं जाती, वह तुम्हारी अगली शुरुआत को संवारती है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "wisdom"
+  ],
   "commentary": "Or the yogi is born into a family of wise yogis—a birth extremely rare in this world. This is the premium restart: not just comfort but spiritual guidance from birth. The more advanced your previous practice, the more supportive your next beginning."
  },
  {
@@ -645,7 +770,10 @@
    "en": "Your past effort is never lost; you pick up and grow further.",
    "hi": "तुम्हारी पिछली मेहनत कभी व्यर्थ नहीं जाती, तुम वहीं से और आगे बढ़ते हो।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "wisdom"
+  ],
   "commentary": "In that new life, the seeker regains the wisdom of their previous body and strives even more earnestly for perfection. Progress isn't lost—it's carried forward, often unconsciously. Those inexplicable spiritual inclinations you feel may be echoes of previous lives' practice."
  },
  {
@@ -660,7 +788,9 @@
    "en": "Your past efforts still carry you, even when you feel lost.",
    "hi": "तुम्हारी पुरानी मेहनत अब भी तुम्हें आगे ले जा रही है, भटकने पर भी।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "By that previous practice, one is drawn to yoga almost involuntarily. Even someone merely curious about yoga transcends ordinary religious rituals. The pull you feel toward spiritual growth isn't random —it's the momentum of past efforts continuing their work."
  },
  {
@@ -675,7 +805,10 @@
    "en": "Keep striving patiently; growth is gradual, and it does reach the goal.",
    "hi": "धैर्य से प्रयास करते रहो, धीरे-धीरे की प्रगति भी मंज़िल तक पहुँचाती है।"
   },
-  "themes": [],
+  "themes": [
+   "resilience",
+   "self-mastery"
+  ],
   "commentary": "The yogi who strives diligently, purified of sins, perfected over many births, finally reaches the highest goal. This long view is reassuring: perfection isn't demanded immediately. Gradual, patient progress across lifetimes eventually completes the journey."
  },
  {
@@ -690,7 +823,11 @@
    "en": "More than hardship, learning or busy work, inner union transforms you.",
    "hi": "कठोर तप, किताबी ज्ञान या केवल काम से बढ़कर है भीतर से जुड़ जाना।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus",
+   "resilience"
+  ],
   "commentary": "The yogi is considered superior to ascetics, scholars, and ritualists—therefore, Arjuna should become a yogi. This clear directive cuts through confusion about which path to follow. Integrated practice that transforms the whole person surpasses partial approaches."
  },
  {
@@ -705,7 +842,10 @@
    "en": "Beyond every technique, what matters most is a heart given in trust. ज्ञानविज्ञानयोग",
    "hi": "हर साधना से ऊपर है, भरोसे से भरा समर्पित दिल। अध्याय 6 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। ज्ञानविज्ञानयोग अध्याय का सार"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "focus"
+  ],
   "commentary": "Among all yogis, the one who worships Krishna with full faith, their inner self absorbed in Him, is considered the most devoted. This chapter concludes by pointing beyond technique to relationship—the highest yoga is loving connection with the Divine. CHAPTER 7 Chapter 7 shifts from method to the nature of the divine itself. Krishna describes his two natures — the material world of eight elements, and the higher life-force that sustains it — and declares that all things are strung upon him like beads on a thread. He speaks of the three gunas that veil reality, and of the four kinds of people who turn to him, praising the seeker of wisdom as dearest of all. Few, he says, truly know him beyond his outer forms. The chapter begins the Gita's turn toward devotion: knowledge deepened into a living relationship with the source of everything."
  }
 ]

@@ -11,7 +11,9 @@
    "en": "Before you let go, understand what letting go truly means.",
    "hi": "छोड़ने से पहले समझो कि सच में छोड़ना क्या होता है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment"
+  ],
   "commentary": "Arjuna asks for clarity on renunciation versus abandonment—two concepts often confused. This sincere question opens the final chapter, seeking practical understanding of letting go."
  },
  {
@@ -26,7 +28,11 @@
    "en": "Real letting go isn't quitting your work, but releasing your grip on results.",
    "hi": "सच्चा त्याग काम छोड़ना नहीं, नतीजों की पकड़ ढीली करना है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Sages define sannyasa as abandoning desire-motivated actions; the wise define tyaga as abandoning attachment to results. The distinction matters: one abandons certain actions, the other transforms how all actions are done."
  },
  {
@@ -41,7 +47,11 @@
    "en": "Wise people disagree; listen to all sides before deciding your path.",
    "hi": "समझदार लोग भी अलग राय रखते हैं, सबको सुनकर ही अपनी राह चुनो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Philosophers disagree: some say abandon all action as flawed; others say never abandon sacrifice, giving, and austerity. This debate continues, but Krishna will clarify."
  },
  {
@@ -56,7 +66,9 @@
    "en": "Not all letting go is the same; learn which kind frees you.",
    "hi": "हर त्याग एक जैसा नहीं होता, समझो कौन-सा तुम्हें सच में मुक्त करता है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment"
+  ],
   "commentary": "Krishna offers his final verdict on renunciation: it comes in three types. Understanding these distinctions helps you practice the right kind of letting go."
  },
  {
@@ -71,7 +83,11 @@
    "en": "Keep giving, serving, and disciplining yourself; these quietly make you clearer.",
    "hi": "देना, सेवा करना और संयम रखना मत छोड़ो; ये तुम्हें भीतर से निखारते हैं।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment",
+   "self-mastery"
+  ],
   "commentary": "Don't abandon sacrifice, giving, and austerity—they purify the wise. These three practices are duties, not optional extras. They cleanse the practitioner regardless of results."
  },
  {
@@ -86,7 +102,10 @@
    "en": "Do what matters fully, then loosen your grip on how it turns out.",
    "hi": "जो ज़रूरी है, पूरे मन से करो, और नतीजे की पकड़ ढीली छोड़ दो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "Even essential duties should be performed without attachment or desire for reward. This is Krishna's definite, best view: do what must be done, but let go of outcomes."
  },
  {
@@ -101,7 +120,11 @@
    "en": "Walking away from your real duties out of confusion isn't freedom.",
    "hi": "उलझन में अपने ज़रूरी काम छोड़ देना आज़ादी नहीं है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "overcoming-doubt",
+   "detachment"
+  ],
   "commentary": "Abandoning necessary duties is improper. Renouncing them from delusion is tamasic—the worst kind of letting go. Laziness or confusion masquerading as spirituality helps no one."
  },
  {
@@ -116,7 +139,10 @@
    "en": "Quitting because it's hard isn't letting go; it's just avoiding.",
    "hi": "मुश्किल लगने पर छोड़ देना त्याग नहीं, बस बचना है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "Abandoning duty because it's difficult or uncomfortable is rajasic. Such renunciation misses the point entirely—you don't get the benefits of letting go by just avoiding hard things."
  },
  {
@@ -131,7 +157,10 @@
    "en": "Do what's yours to do because it's right, not for the reward.",
    "hi": "जो करना ज़रूरी है, उसे इसलिए करो क्योंकि वह सही है, इनाम के लिए नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "Sattvic renunciation: doing what must be done simply because it's right, without attachment or desire for reward. This is the gold standard—engaged action with inner freedom."
  },
  {
@@ -146,7 +175,10 @@
    "en": "Don't resent the hard tasks or cling to the pleasant ones.",
    "hi": "कठिन काम से नफ़रत मत करो, आसान काम से चिपको मत।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "overcoming-doubt"
+  ],
   "commentary": "The true renouncer doesn't hate unpleasant work or cling to pleasant work. Pervaded by sattva, intelligent, doubts resolved—this balance toward all tasks marks genuine wisdom."
  },
  {
@@ -161,7 +193,10 @@
    "en": "You can't stop acting; you can let go of the outcome.",
    "hi": "कर्म छोड़ना संभव नहीं, पर उसके फल की पकड़ छोड़ सकते हो तुम।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "No embodied being can completely abandon all action. The true renouncer is one who abandons the fruits of action. This practical definition makes renunciation accessible while you're alive."
  },
  {
@@ -176,7 +211,10 @@
    "en": "Let go of clinging to results, and their weight stops following you.",
    "hi": "नतीजों से चिपकना छोड़ दो, फिर उनका बोझ तुम्हारे पीछे नहीं आएगा।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "Non-renouncers experience karma's threefold fruit—pleasant, unpleasant, and mixed—even after death. True renouncers never do. Letting go of results frees you from karmic consequences."
  },
  {
@@ -191,7 +229,10 @@
    "en": "Every outcome has many causes; you are never the only one.",
    "hi": "हर नतीजे के पीछे कई कारण होते हैं, सिर्फ़ तुम नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "Five factors accomplish every action—learn these from Sankhya philosophy. Understanding what actually produces results removes the illusion that you alone are the doer."
  },
  {
@@ -206,7 +247,10 @@
    "en": "Every outcome has many hands in it, not just yours.",
    "hi": "हर काम के पीछे कई कारण होते हैं, सिर्फ़ तुम नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "self-mastery"
+  ],
   "commentary": "The five causes of action: the body (seat), the doer (ego), various senses, different functions, and destiny/providence. Recognizing these factors humbles the sense of personal doership."
  },
  {
@@ -221,7 +265,9 @@
    "en": "Every action has many causes; you are never the only one.",
    "hi": "हर कर्म के पीछे कई कारण होते हैं, सिर्फ़ तुम नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Whatever action—right or wrong—done through body, speech, or mind has these five causes. Understanding this removes the delusion of isolated personal agency."
  },
  {
@@ -236,7 +282,9 @@
    "en": "You're never the only doer; many forces shape every outcome.",
    "hi": "हर काम में सिर्फ़ तुम नहीं, कई चीज़ें मिलकर नतीजा बनाती हैं।"
   },
-  "themes": [],
+  "themes": [
+   "detachment"
+  ],
   "commentary": "Given these five factors, one who thinks the pure self alone is the doer has untrained understanding and doesn't see clearly. The ego claims credit that belongs to a larger system."
  },
  {
@@ -251,7 +299,9 @@
    "en": "Act without ego, and your actions stop binding you.",
    "hi": "अहंकार छोड़कर कर्म करो, तो कर्म तुम्हें बाँधते नहीं।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "One free from ego-sense, whose intellect isn't tainted—even if they slay the whole world, they don't truly slay and aren't bound. This startling verse shows how freedom from ego transforms the meaning of action."
  },
  {
@@ -266,7 +316,10 @@
    "en": "Every action starts with what you know, and how you see it.",
    "hi": "हर कर्म की शुरुआत तुम्हारी समझ और तुम्हारे देखने के ढंग से होती है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Action has two triads: the impulse to act comes from knowledge, knowable, and knower; the basis of action is instrument, action itself, and agent. Understanding these mechanics clarifies how things get done."
  },
  {
@@ -281,7 +334,10 @@
    "en": "How you see, act, and who you are can all be understood.",
    "hi": "तुम कैसे सोचते हो, कैसे करते हो, और कौन हो — सब समझा जा सकता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Knowledge, action, and actor each come in three types according to the gunas. Sankhya philosophy categorizes everything this way. Understanding these distinctions helps you identify what quality is operating."
  },
  {
@@ -296,7 +352,9 @@
    "en": "Look past the differences; the same light lives in everyone.",
    "hi": "फ़र्क़ के पार देखो, हर किसी में वही एक रोशनी है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Sattvic knowledge sees one unchanging reality in all beings—undivided in the divided. This unifying vision perceives the same essence everywhere despite apparent differences."
  },
  {
@@ -311,7 +369,9 @@
    "en": "Seeing only differences between people keeps you from seeing what connects you.",
    "hi": "जब तुम लोगों में सिर्फ़ फ़र्क देखते हो, तो वह नहीं दिखता जो सबको जोड़ता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Rajasic knowledge sees separate, distinct entities everywhere—this is different from that, these beings are fundamentally unlike those. This fragmenting vision misses the underlying unity."
  },
  {
@@ -326,7 +386,9 @@
    "en": "Don't mistake one small piece of life for the whole picture.",
    "hi": "ज़िंदगी के एक छोटे से हिस्से को पूरी ज़िंदगी मत समझ बैठो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Tamasic knowledge fixates on one small thing as if it were everything—unreasonable, without depth, trivial. This narrow vision mistakes a part for the whole and loses all perspective."
  },
  {
@@ -341,7 +403,11 @@
    "en": "Do what's yours to do, free of craving, grudge, or reward-chasing.",
    "hi": "जो तुम्हारा काम है, उसे बिना लालच, बिना द्वेष, बिना फल की चाह के करो।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty",
+   "devotion"
+  ],
   "commentary": "Sattvic action: ordained, free from attachment, done without like or dislike by one not seeking reward. This describes work done purely because it should be done."
  },
  {
@@ -356,7 +422,10 @@
    "en": "Work driven by wanting and proving yourself leaves you exhausted.",
    "hi": "जब काम पाने और खुद को साबित करने के लिए हो, तो वह तुम्हें थका देता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "Rajasic action: done with ego, desiring results, requiring much effort. When work becomes about what you'll get or proving yourself, it drains more energy and binds you to outcomes."
  },
  {
@@ -371,7 +440,11 @@
    "en": "Before you act, pause: weigh the consequences, the harm, your strength.",
    "hi": "कुछ करने से पहले रुको, नतीजे, नुकसान और अपनी ताकत तौल लो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "courage",
+   "overcoming-doubt"
+  ],
   "commentary": "Tamasic action: begun from delusion, ignoring consequences, potential harm, and one's actual capacity. Acting without considering impact or ability leads to disaster."
  },
  {
@@ -386,7 +459,11 @@
    "en": "Work with steady enthusiasm, little ego, and calm through wins and losses.",
    "hi": "जोश और धैर्य से काम करो, अहंकार छोड़ो, जीत-हार में शांत रहो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment",
+   "focus"
+  ],
   "commentary": "The sattvic doer: free from attachment, not claiming 'I did this,' endowed with patience and enthusiasm, unchanged by success or failure. This describes mature, grounded engagement with work."
  },
  {
@@ -401,7 +478,10 @@
    "en": "When you work only for rewards, every win and loss shakes you.",
    "hi": "जब तुम सिर्फ़ फल के लिए काम करते हो, हर जीत-हार तुम्हें हिला देती है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "The rajasic doer: attached, craving results, greedy, capable of harm, impure, swayed by elation and depression. Emotional volatility and selfish motivation characterize this worker."
  },
  {
@@ -416,7 +496,11 @@
    "en": "Laziness, gloom and endless delay quietly sabotage your own work.",
    "hi": "आलस, उदासी और टालमटोल चुपचाप तुम्हारे ही काम को बिगाड़ देते हैं।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus",
+   "overcoming-doubt"
+  ],
   "commentary": "The tamasic doer: undisciplined, crude, stubborn, deceitful, malicious, lazy, despondent, and procrastinating. This describes someone whose very character sabotages their work."
  },
  {
@@ -431,7 +515,9 @@
    "en": "How you think and how you persist both have qualities worth knowing.",
    "hi": "तुम कैसे सोचते हो और कैसे डटे रहते हो, दोनों को समझो।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "Now hear about the threefold division of intellect and determination according to the gunas. These faculties—how you understand and how you persist—also come in three qualities."
  },
  {
@@ -446,7 +532,11 @@
    "en": "A clear mind knows when to act, when to step back.",
    "hi": "साफ़ मन जानता है कब आगे बढ़ना है, कब रुकना है।"
   },
-  "themes": [],
+  "themes": [
+   "courage",
+   "focus",
+   "duty"
+  ],
   "commentary": "Sattvic intellect knows: when to act and when to withdraw, what should and shouldn't be done, what to fear and what not, what binds and what liberates. This discernment navigates life wisely."
  },
  {
@@ -461,7 +551,11 @@
    "en": "When desire is loud, your sense of right and wrong blurs.",
    "hi": "जब चाहतें बहुत तेज़ हों, तो सही-गलत की समझ धुंधली हो जाती है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment",
+   "focus"
+  ],
   "commentary": "Rajasic intellect has distorted understanding of right and wrong, what to do and avoid. It's not completely ignorant but consistently misreads situations—close enough to seem wise, wrong enough to cause problems."
  },
  {
@@ -476,7 +570,11 @@
    "en": "When your mind is clouded, wrong can look right. Pause and see clearly.",
    "hi": "जब मन पर धुंध छाई हो, तो गलत भी सही लगने लगता है। ठहरो, साफ़ देखो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "focus",
+   "overcoming-doubt"
+  ],
   "commentary": "Tamasic intellect, shrouded in darkness, sees wrong as right and everything backward. This complete inversion of understanding leads to consistently harmful choices."
  },
  {
@@ -491,7 +589,11 @@
    "en": "True strength is quietly steadying your mind, breath and senses, day after day.",
    "hi": "सच्ची दृढ़ता वही है जो तुम्हारे मन, साँस और इंद्रियों को रोज़ शांति से थामे रखे।"
   },
-  "themes": [],
+  "themes": [
+   "self-mastery",
+   "focus",
+   "courage"
+  ],
   "commentary": "Sattvic determination holds mind, life-force, and senses steady through yoga practice—unwavering. This firm resolve maintains inner disciplines despite challenges."
  },
  {
@@ -506,7 +608,10 @@
    "en": "Persistence driven only by craving rewards keeps you tied to outcomes.",
    "hi": "जो लगन सिर्फ़ इनाम की चाह से चले, वो तुम्हें नतीजों से बाँधे रखती है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty"
+  ],
   "commentary": "Rajasic determination pursues duty, pleasure, and wealth with excessive attachment, always seeking reward. This persistence serves limited goals and keeps you bound to worldly outcomes."
  },
  {
@@ -521,7 +626,11 @@
    "en": "Holding on to fear and despair isn't strength, it's being stuck.",
    "hi": "डर और निराशा से चिपके रहना दृढ़ता नहीं, बस अटके रहना है।"
   },
-  "themes": [],
+  "themes": [
+   "courage",
+   "detachment",
+   "overcoming-doubt"
+  ],
   "commentary": "Tamasic determination clings to sleep, fear, grief, despair, and arrogance—the dull-witted person won't release these. This 'persistence' is actually attachment to dysfunction."
  },
  {
@@ -536,7 +645,10 @@
    "en": "Real happiness grows with practice, and slowly carries you beyond pain.",
    "hi": "सच्चा सुख अभ्यास से खिलता है, और धीरे-धीरे तुम्हें दुख से पार ले जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "focus",
+   "resilience"
+  ],
   "commentary": "Now hear about threefold happiness—that which through practice leads to the end of sorrow. Understanding what genuine happiness is helps you pursue lasting fulfillment rather than fleeting pleasure."
  },
  {
@@ -551,7 +663,10 @@
    "en": "The joy worth having often feels hard at first, then turns sweet.",
    "hi": "सच्चा सुख अक्सर शुरू में कठिन लगता है, फिर मीठा हो जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "wisdom"
+  ],
   "commentary": "Sattvic happiness feels like poison at first but becomes nectar—it arises from the clarity of self-knowledge. The best things require initial effort and discipline before revealing their sweetness."
  },
  {
@@ -566,7 +681,9 @@
    "en": "What tastes sweet at first can turn bitter later. Choose wisely.",
    "hi": "जो सुख शुरू में मीठा लगे, वह बाद में ज़हर बन सकता है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Rajasic happiness feels like nectar at first—sense pleasures deliver immediate satisfaction—but turns to poison. What begins as excitement often ends in regret, exhaustion, or addiction."
  },
  {
@@ -581,7 +698,9 @@
    "en": "Numbing out with sleep and scrolling isn't joy, just avoiding life.",
    "hi": "नींद, आलस और लापरवाही का सुख असल में सुख नहीं, बस ज़िंदगी से बचना है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Tamasic happiness deludes you from start to finish—arising from sleep, laziness, and carelessness. This 'happiness' is really just numbness, an avoidance of life rather than engagement with it."
  },
  {
@@ -596,7 +715,9 @@
    "en": "Everyone, even the ones you admire, is shaped by the same nature.",
    "hi": "जिन्हें तुम सबसे ऊँचा मानते हो, वे भी उसी प्रकृति से बने हैं जिससे तुम।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "No being anywhere—on earth or in heaven—exists free from nature's three qualities. Even gods are subject to sattva, rajas, and tamas. This universal condition levels the playing field."
  },
  {
@@ -611,7 +732,9 @@
    "en": "Your nature shapes the work you're meant for. Honor it.",
    "hi": "तुम्हारा स्वभाव ही बताता है कि कौन-सा काम तुम्हारा है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Different temperaments naturally suit different roles. The Gita describes four types of work matching four types of nature. Find work aligned with your authentic tendencies rather than forcing yourself into ill-fitting roles."
  },
  {
@@ -626,7 +749,11 @@
    "en": "Calm, honesty, patience and wisdom grow from your truest nature.",
    "hi": "शांति, सच्चाई, धैर्य और ज्ञान तुम्हारे सच्चे स्वभाव से खिलते हैं।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "peace",
+   "resilience"
+  ],
   "commentary": "The contemplative temperament naturally gravitates toward serenity, self-restraint, austerity, purity, patience, honesty, knowledge, wisdom, and faith. These qualities define the spiritual teacher's path."
  },
  {
@@ -641,7 +768,10 @@
    "en": "Courage, steadiness, generosity: let your true nature stand firm, not flee.",
    "hi": "साहस, धैर्य और उदारता तुम्हारे स्वभाव में हैं, मुश्किल से भागो मत।"
   },
-  "themes": [],
+  "themes": [
+   "courage",
+   "duty"
+  ],
   "commentary": "The warrior temperament naturally expresses through courage, vigor, determination, skill, not fleeing from challenges, generosity, and leadership. These qualities define the protector's path."
  },
  {
@@ -656,7 +786,9 @@
    "en": "Work that fits your nature, even humble service, holds real worth.",
    "hi": "जो काम तुम्हारे स्वभाव से उपजे, सेवा भी, वही सच्चा मूल्यवान है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "The merchant temperament naturally engages in agriculture, cattle-rearing, and commerce; the service temperament naturally supports through helpful work. Every honest role contributes to society's functioning."
  },
  {
@@ -671,7 +803,11 @@
    "en": "Give yourself fully to your own work; that is your path.",
    "hi": "अपने काम में पूरे मन से लगो, वही तुम्हारी राह है।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment",
+   "devotion"
+  ],
   "commentary": "Each person attains perfection by being devoted to their own work. Whatever your calling, wholehearted engagement with it becomes your path to fulfillment. Excellence in your sphere is your offering."
  },
  {
@@ -686,7 +822,10 @@
    "en": "Do your own work with devotion, and it becomes your prayer.",
    "hi": "अपना काम मन से करो, वही तुम्हारी पूजा बन जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty"
+  ],
   "commentary": "From that source all beings emerged; by that presence everything is pervaded. Worshiping that through your own duty, you attain perfection. Your work becomes sacred when offered to its ultimate source."
  },
  {
@@ -701,7 +840,9 @@
    "en": "Your own path, walked imperfectly, beats someone else's walked perfectly.",
    "hi": "अपनी राह पर लड़खड़ाते चलना, किसी और की राह पर सधे कदमों से बेहतर है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Better to do your own work imperfectly than someone else's work perfectly. Following your natural path —even with shortcomings—incurs no negative consequence. Authenticity trumps borrowed excellence."
  },
  {
@@ -716,7 +857,10 @@
    "en": "Every path has some smoke. Don't quit yours for being imperfect.",
    "hi": "हर काम में कुछ धुआँ होता है, अधूरेपन की वजह से अपना रास्ता मत छोड़ो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "detachment"
+  ],
   "commentary": "Don't abandon your natural work even though it has flaws—all undertakings are wrapped in imperfection like fire in smoke. Nothing in this world is purely clean. Work through the imperfection rather than seeking a perfect alternative."
  },
  {
@@ -731,7 +875,11 @@
    "en": "Let go of clinging inside, and you'll find freedom even while acting.",
    "hi": "मन की पकड़ ढीली करो, काम करते हुए भी तुम मुक्त रहोगे।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "duty",
+   "focus"
+  ],
   "commentary": "The one whose intellect is unattached everywhere, self-controlled, free from craving—through renunciation attains the supreme state of actionlessness. Inner detachment, not external withdrawal, brings freedom."
  },
  {
@@ -746,7 +894,10 @@
    "en": "Even after real growth, there's a deeper peace still waiting for you.",
    "hi": "सच्ची प्रगति के बाद भी, एक गहरी शांति तुम्हारा इंतज़ार कर रही है।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "peace"
+  ],
   "commentary": "Learn briefly how one who has attained perfection reaches Brahman—the supreme state of knowledge. Krishna now summarizes the final steps of the spiritual journey."
  },
  {
@@ -761,7 +912,11 @@
    "en": "A clear mind and steady will free you from craving and resentment.",
    "hi": "साफ़ मन और दृढ़ संकल्प तुम्हें चाह और द्वेष से मुक्त करते हैं।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "focus",
+   "duty"
+  ],
   "commentary": "With purified intellect, controlling the self through determination, abandoning sense objects, casting off attraction and aversion—this describes the inner preparation for the highest realization."
  },
  {
@@ -776,7 +931,9 @@
    "en": "Quiet time, simple meals, gentle words: small habits that steady your mind.",
    "hi": "थोड़ा एकांत, सादा भोजन, संयमित वाणी—यही आदतें तुम्हारे मन को स्थिर करती हैं।"
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "Living in solitude, eating lightly, controlling speech, body and mind, constantly engaged in meditation, established in dispassion—these outer conditions support inner transformation."
  },
  {
@@ -791,7 +948,11 @@
    "en": "Let go of ego, anger and clinging; peace makes room for something greater.",
    "hi": "अहंकार, क्रोध और 'मेरा' की पकड़ छोड़ो, शांति में ही तुम्हारा सच्चा विस्तार है।"
   },
-  "themes": [],
+  "themes": [
+   "detachment",
+   "peace",
+   "self-mastery"
+  ],
   "commentary": "Having abandoned ego, force, arrogance, desire, anger, and possessiveness—free from 'mine,' peaceful —one becomes fit to be Brahman. This letting go prepares you for ultimate identification."
  },
  {
@@ -806,7 +967,11 @@
    "en": "When your heart is calm, it opens into love for everyone.",
    "hi": "जब मन शांत होता है, तो वह सबके लिए प्रेम से भर जाता है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "peace",
+   "detachment"
+  ],
   "commentary": "Becoming Brahman, serene in self, one neither grieves nor desires. Seeing all beings equally, such a person attains supreme devotion. Knowledge culminates in love, not dry detachment."
  },
  {
@@ -821,7 +986,10 @@
    "en": "Love opens the door to truly knowing, and knowing brings you home.",
    "hi": "प्रेम से ही सच्ची पहचान होती है, और वही पहचान तुम्हें घर ले आती है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "wisdom"
+  ],
   "commentary": "Through devotion one knows the divine in truth—what and who it really is. Then, having truly known, one immediately enters into that. Love leads to knowledge leads to union."
  },
  {
@@ -836,7 +1004,11 @@
    "en": "Keep doing your work; lean on the divine, and grace carries you home.",
    "hi": "अपना काम करते रहो, ईश्वर का सहारा लो, कृपा तुम्हें मंज़िल तक पहुँचाएगी।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "devotion",
+   "wisdom"
+  ],
   "commentary": "Even while always performing all actions, one who takes refuge in the divine attains the eternal, imperishable state through grace. You don't have to stop acting—just act with surrender."
  },
  {
@@ -851,7 +1023,11 @@
    "en": "Offer every action inwardly to the divine, and keep your mind there.",
    "hi": "हर काम मन से ईश्वर को सौंप दो, और मन वहीं टिकाए रखो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty",
+   "detachment"
+  ],
   "commentary": "Mentally surrender all actions to the divine, make that your highest goal, resort to wisdom-yoga, and keep your mind always fixed there. This is the practical instruction for daily spiritual life."
  },
  {
@@ -866,7 +1042,9 @@
    "en": "Keep your mind on the Divine; ego that refuses to listen sinks you.",
    "hi": "मन ईश्वर में टिकाओ, हर मुश्किल पार होगी; अहंकार डुबो देता है।"
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "With mind fixed on the divine, you'll cross all difficulties through grace. But if from ego you won't listen, you'll be destroyed. The choice is stark: surrender and thrive, or resist and suffer."
  },
  {
@@ -881,7 +1059,10 @@
    "en": "Refusing who you truly are won't last; your nature will call you back.",
    "hi": "अहंकार में अपने स्वभाव से भागोगे, तो भी वह तुम्हें वापस खींच लेगा।"
   },
-  "themes": [],
+  "themes": [
+   "courage",
+   "duty"
+  ],
   "commentary": "If from ego you think 'I will not fight,' this resolve is false—your own nature will compel you. You can't escape your dharma by simply refusing; your tendencies will override your resistance."
  },
  {
@@ -896,7 +1077,10 @@
    "en": "Your true nature will move you anyway; walk with it willingly.",
    "hi": "तुम्हारा स्वभाव तुम्हें वैसे भी खींच लेगा, उसके साथ जागकर चलो।"
   },
-  "themes": [],
+  "themes": [
+   "duty",
+   "overcoming-doubt"
+  ],
   "commentary": "Bound by your own karma born from your nature, what you wish to avoid through delusion you'll helplessly do anyway. Better to act consciously than be dragged unconsciously by your conditioning."
  },
  {
@@ -911,7 +1095,9 @@
    "en": "The Divine lives in your heart; you're not steering alone.",
    "hi": "ईश्वर तुम्हारे हृदय में बसते हैं, तुम अकेले सब नहीं चला रहे।"
   },
-  "themes": [],
+  "themes": [
+   "courage"
+  ],
   "commentary": "The Lord dwells in the hearts of all beings, causing them to revolve by divine power as if mounted on a machine. This image shows we're not as independently in control as we imagine."
  },
  {
@@ -926,7 +1112,11 @@
    "en": "Surrender with your whole heart, and grace will bring you lasting peace.",
    "hi": "पूरे मन से शरण में जाओ, कृपा से तुम्हें गहरी शांति मिलेगी।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "peace",
+   "wisdom"
+  ],
   "commentary": "Take refuge in that divine presence with your whole being. Through grace you'll attain supreme peace and the eternal abode. This is the ultimate prescription: complete surrender to what dwells within."
  },
  {
@@ -941,7 +1131,9 @@
    "en": "Reflect deeply on what you've learned, then choose your own path.",
    "hi": "जो सीखा है उस पर गहराई से सोचो, फिर अपनी राह खुद चुनो।"
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Thus the most secret wisdom has been shared. Reflect on it completely, then do as you wish. Krishna gives knowledge but respects Arjuna's freedom—true teaching empowers choice, not obedience."
  },
  {
@@ -956,7 +1148,10 @@
    "en": "The deepest truths are shared out of love, for your good.",
    "hi": "सबसे गहरी बातें प्रेम से कही जाती हैं, तुम्हारे भले के लिए।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "wisdom"
+  ],
   "commentary": "Hear again the most secret of all teachings. Because you are beloved, I speak for your benefit. Love motivates the sharing of truth—the teacher cares about the student's welfare above all."
  },
  {
@@ -971,7 +1166,10 @@
    "en": "Turn your heart toward the Divine; you are dearly loved, and promised home.",
    "hi": "अपना मन ईश्वर में लगाओ, तुम उसके प्रिय हो और उस तक ज़रूर पहुँचोगे।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty"
+  ],
   "commentary": "Fix your mind on me, be devoted, worship, bow down—you will come to me. This is my true promise because you are dear. The most intimate teaching: simply love, and reunion is guaranteed."
  },
  {
@@ -1005,7 +1203,11 @@
    "en": "Share what's precious with those truly open to receiving it.",
    "hi": "जो सच में सुनना चाहे, अपनी अनमोल बात उसी से कहो।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "detachment",
+   "duty"
+  ],
   "commentary": "Don't share this teaching with those lacking discipline, devotion, or willingness to serve, nor with those who criticize the divine. Sacred knowledge requires receptive soil to take root."
  },
  {
@@ -1020,7 +1222,10 @@
    "en": "Sharing what you love with those who are ready brings you closer.",
    "hi": "जो सच तुम्हें प्रिय है, उसे तैयार दिलों से बाँटो, तुम और करीब पहुँचोगे।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "overcoming-doubt"
+  ],
   "commentary": "One who teaches this supreme secret to devotees, having supreme devotion, will undoubtedly come to me. Sharing wisdom with the ready is itself a path to realization."
  },
  {
@@ -1035,7 +1240,11 @@
    "en": "Sharing wisdom with love is the dearest gift you can give.",
    "hi": "प्रेम से सच्चा ज्ञान बाँटना ही तुम्हारी सबसे प्यारी सेवा है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty",
+   "wisdom"
+  ],
   "commentary": "No one does dearer service to the divine than such a teacher, and no one on earth will be more beloved. Teaching truth from love is the highest service possible."
  },
  {
@@ -1050,7 +1259,11 @@
    "en": "Sincerely studying wisdom is itself a quiet act of devotion.",
    "hi": "सच्चे मन से ज्ञान को पढ़ना-समझना भी एक प्रार्थना है।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "wisdom",
+   "duty"
+  ],
   "commentary": "One who studies this sacred dialogue worships through the sacrifice of knowledge—this is Krishna's conviction. Even reading and reflecting on wisdom is a form of devotion and offering."
  },
  {
@@ -1065,7 +1278,10 @@
    "en": "Listen with an open heart, not a critical one, and you change.",
    "hi": "खुले दिल से सुनो, बिना दोष ढूँढे — यही तुम्हें बदल देगा।"
   },
-  "themes": [],
+  "themes": [
+   "devotion",
+   "duty"
+  ],
   "commentary": "Even one who merely listens with faith and without criticism becomes liberated and reaches the happy worlds of the righteous. Simple receptive listening to truth has transformative power."
  },
  {
@@ -1080,7 +1296,9 @@
    "en": "After learning something, pause and ask: has my confusion truly cleared?",
    "hi": "कुछ सीखने के बाद रुककर पूछो, क्या मेरी उलझन सच में मिटी?"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt"
+  ],
   "commentary": "Krishna asks: Have you heard this with focused mind? Has your delusion born of ignorance been destroyed? This check-in invites Arjuna to confirm whether the teaching has landed."
  },
  {
@@ -1095,7 +1313,10 @@
    "en": "When the fog of confusion lifts, you can stand steady and act.",
    "hi": "जब मन का भ्रम छँटता है, तुम स्थिर होकर आगे बढ़ पाते हो।"
   },
-  "themes": [],
+  "themes": [
+   "overcoming-doubt",
+   "focus"
+  ],
   "commentary": "Arjuna responds: My delusion is destroyed, I've gained clarity through your grace. I stand firm, doubts gone. I will do as you say. This is the perfect student's response—clarity, resolution, and readiness to act."
  },
  {
@@ -1110,7 +1331,9 @@
    "en": "",
    "hi": ""
   },
-  "themes": [],
+  "themes": [
+   "wisdom"
+  ],
   "commentary": "Sanjaya reflects: I heard this wonderful dialogue that makes the hair stand on end. The narrator himself is transformed by witnessing this exchange—truth affects all who encounter it."
  },
  {
@@ -1125,7 +1348,9 @@
    "en": "",
    "hi": ""
   },
-  "themes": [],
+  "themes": [
+   "focus"
+  ],
   "commentary": "By Vyasa's grace I heard this supreme secret yoga directly from Krishna, the Lord of Yoga himself. The chain of transmission matters—wisdom flows through grace from teacher to teacher."
  },
  {
@@ -1140,7 +1365,9 @@
    "en": "",
    "hi": ""
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Remembering this wonderful, holy dialogue again and again, I rejoice repeatedly. Sacred memory becomes a source of ongoing joy—you can return to transformative experiences through recollection."
  },
  {
@@ -1155,7 +1382,9 @@
    "en": "",
    "hi": ""
   },
-  "themes": [],
+  "themes": [
+   "duty"
+  ],
   "commentary": "Remembering Krishna's wondrous cosmic form fills Sanjaya with amazement and joy again and again. The vision of divine reality continues to astonish—wonder never exhausts itself."
  },
  {
@@ -1170,7 +1399,10 @@
    "en": "When wisdom guides you and you show up ready, good things follow.",
    "hi": "जब विवेक तुम्हें राह दिखाए और तुम तैयार खड़े रहो, तो जीत तय है। अध्याय 18 पूरा हुआ? हर सुबह एक श्लोक, आपके मन के अनुसार — मुफ़्त Gita Daily ऐप। फ़ोन पर पढ़ रहे हैं? यहाँ टैप करें। कंप्यूटर पर? QR स्कैन करें। आपने पूरी गीता पढ़ ली"
   },
-  "themes": [],
+  "themes": [
+   "wisdom",
+   "focus"
+  ],
   "commentary": "Where Krishna the Lord of Yoga is present, and where Arjuna the archer stands ready—there is prosperity, victory, wellbeing, and unfailing wisdom. This final verse promises that the union of divine guidance and human readiness guarantees success."
  }
 ]
