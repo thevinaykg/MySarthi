@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "motion/react";
 import { Award, Flame, Puzzle, Swords, Zap } from "lucide-react";
 import PeacockCard from "@/components/PeacockCard";
 import MatchShloka from "@/components/games/MatchShloka";
+import DailyChallenge from "@/components/games/DailyChallenge";
 import CompleteVerse from "@/components/games/CompleteVerse";
 import { rankFor } from "@/lib/rank";
 import { useProgress } from "@/lib/storage";
@@ -54,6 +55,8 @@ export default function PlayHub() {
               </div>
             </dl>
           </PeacockCard>
+
+          <DailyChallenge />
 
           <ul className="grid gap-3 sm:grid-cols-2">
             {GAMES.map(({ id, title, hi, blurb, icon: Icon }) => (
