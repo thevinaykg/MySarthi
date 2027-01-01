@@ -148,6 +148,8 @@ export async function renderVerseCard(verse: Verse, lang: CardLang): Promise<Blo
   return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("Could not render image"))), "image/png"));
 }
 
+import { shareMessage, verseUrl } from "@/lib/site";
+
 export type ShareResult = "shared" | "downloaded" | "cancelled";
 
 function saveBlob(blob: Blob, name: string) {
@@ -174,7 +176,12 @@ export async function shareVerseCard(verse: Verse, lang: CardLang): Promise<Shar
 
   if (typeof navigator !== "undefined" && navigator.canShare?.({ files: [file] })) {
     try {
-      await navigator.share({ files: [file], title: `Bhagavad Gita ${verse.chapter}.${verse.verse}` });
+      // The link goes inside `text`: apps like WhatsApp drop a separate `url` when a file is attached.
+      await navigator.share({
+        files: [file],
+        title: `Bhagavad Gita ${verse.chapter}.${verse.verse}`,
+        text: shareMessage(`Bhagavad Gita ${verse.chapter}.${verse.verse} · MySarthi`, verseUrl(verse.chapter, verse.verse)),
+      });
       return "shared";
     } catch (e) {
       if (e instanceof DOMException && e.name === "AbortError") return "cancelled";
@@ -182,5 +189,6 @@ export async function shareVerseCard(verse: Verse, lang: CardLang): Promise<Shar
     }
   }
   saveBlob(blob, name);
+  try { await navigator.clipboard?.writeText(verseUrl(verse.chapter, verse.verse)); } catch { /* clipboard is optional */ }
   return "downloaded";
 }
